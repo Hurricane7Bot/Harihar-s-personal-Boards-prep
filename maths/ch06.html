@@ -1,0 +1,183 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maths · Ch 6 Probability</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab " href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab on" href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Maths units</div><ul><li><a href="ch01.html">Unit 1. Relations and Functions</a></li><li><a href="ch02.html">Unit 2. Algebra</a></li><li><a href="ch03.html">Unit 3. Calculus</a></li><li><a href="ch04.html">Unit 4. Vectors and 3D Geometry</a></li><li><a href="ch05.html">Unit 5. Linear Programming</a></li><li><a href="ch06.html" class="on">Unit 6. Probability</a></li></ul></aside><main><div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Maths</a> / Unit 6</div><h1>Unit 6: Probability</h1><div class="weight"><b>Marks and focus:</b> 8 marks (syllabus map in your source).</div><section class="notes"><h4>Syllabus topics covered (from your source, Unit VI)</h4>
+<ul>
+<li>Conditional probability; P(A | B) = P(A ∩ B)/P(B) <span class="imp tiny blue">Little less important</span> </li>
+<li>Multiplication rule; independent events <span class="imp tiny green">Must learn</span> </li>
+<li>Bayes' theorem and total probability <span class="imp tiny red">Lesser importance</span> </li>
+<li>Random variables; probability distribution; mean (expected value) <span class="imp tiny green">Must learn</span> </li>
+<li>Binomial distribution (if in your syllabus map) <span class="imp tiny blue">Little less important</span> </li>
+</ul>
+<h4>Core concepts</h4>
+<ul>
+<li><strong>Conditional probability:</strong> P(A | B) = P(A ∩ B)/P(B), when P(B) ≠ 0.</li>
+<li><strong>Independent events:</strong> P(A ∩ B) = P(A)P(B). Then P(A | B) = P(A).</li>
+<li><strong>Total probability:</strong> P(A) = Σ P(Bᵢ)P(A | Bᵢ).</li>
+<li><strong>Bayes' theorem:</strong> P(Bᵢ | A) = P(Bᵢ)P(A | Bᵢ) / Σ P(Bⱼ)P(A | Bⱼ).</li>
+<li><strong>Probability distribution:</strong> the probabilities add to 1. Mean E(X) = Σ xᵢP(xᵢ).</li>
+<li><strong>Drawing without replacement:</strong> the probabilities change after each draw. Use combinations.</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">P(A | B) = P(A ∩ B)/P(B);  P(E | F̄) = P(E) when E and F are independent
+E(X) = Σ xᵢ pᵢ;  Σ pᵢ = 1
+Independent: P(A ∩ B) = P(A)·P(B)</pre>
+<h4>Traps (from your source)</h4>
+<ul>
+<li>✕ P(A | B) ≠ P(B | A) in general.</li>
+<li>✕ Independence is not the same as mutually exclusive events.</li>
+<li>✕ Check that the probabilities of a distribution sum to 1 before you find the mean.</li>
+</ul>
+<h4>Worked examples</h4>
+<p><strong>Example 1 (distribution).</strong> X takes 0, 2, 4, 5 with probabilities p, 2p, 3p, p. Sum = 7p = 1, so p = 1/7. Mean = 0 + 4p + 12p + 5p = 21p = 3.</p>
+<p><strong>Example 2 (total probability).</strong> A customer takes a fixed-rate, floating-rate or variable-rate loan with probabilities 0.1, 0.2 and 0.7. Default probabilities are 0.05, 0.03 and 0.01. P(default) = 0.005 + 0.006 + 0.007 = 0.018.</p>
+<h4>Method (write this first)</h4>
+<ol>
+<li>Define the events clearly (A, B, and their complements).</li>
+<li>Use total probability for the overall chance. Use Bayes' theorem for a "given that" question.</li>
+<li>For a distribution, check the sum is 1 before you find the mean.</li>
+</ol>
+<h4>Practice questions (own, not from a board paper)</h4>
+<p><strong>Q1.</strong> A bag has 3 red and 2 blue balls. Two are drawn without replacement. Find P(both red).</p>
+<ul>
+<li><em>Answer:</em> (3/5)(2/4) = 3/10.</li>
+</ul>
+<p><strong>Q2.</strong> P(A) = 0.5, P(B) = 0.4, P(A ∩ B) = 0.2. Find P(A | B).</p>
+<ul>
+<li><em>Answer:</em> 0.2/0.4 = 0.5.</li>
+</ul>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p>Source: official CBSE question papers (cbse.gov.in). 2025 = Set 65/1/1 (80 marks); 2022 = Set 65/1/1 (40 marks). Question text was read from the official PDFs (visually, the 2022 and 2025 PDFs have no text layer). Keys are worked out from the question text and marked "by reasoning"; check them against the printed marking schemes.</p>
+<p><strong>PYQ 6.1 · 2025 · Q7 · 1 M (MCQ).</strong> E, F independent; P(E) = 2/3, P(F) = 3/7. P(E | F̄) = ?  (A) 1/6 (B) 1/2 (C) 2/3 (D) 7/9.</p>
+<ul>
+<li><em>Answer:</em> <strong>(C) 2/3.</strong> Independence gives P(E | F̄) = P(E).</li>
+</ul>
+<p><strong>PYQ 6.2 · 2025 · Q30(a) · 1 + 2 M.</strong> Distribution X = 0, 2, 4, 5 with P(X) = p, 2p, 3p, p. (i) p? (ii) mean?</p>
+<ul>
+<li><em>Working:</em> 7p = 1, p = 1/7; mean = 4p + 12p + 5p = 3.</li>
+<li><em>Answer:</em> <strong>(i) p = 1/7; (ii) mean 3.</strong></li>
+</ul>
+<p><strong>PYQ 6.3 · 2025 · Q30(b) (OR) · 5 M.</strong> 3000 applicants, two-thirds female. P(distinction | male) = 0.4, P(distinction | female) = 0.35. P(random applicant has distinction)?</p>
+<ul>
+<li><em>Working:</em> (1/3)(0.4) + (2/3)(0.35) = 11/30.</li>
+<li><em>Answer:</em> <strong>11/30 (about 0.367).</strong></li>
+</ul>
+<p><strong>PYQ 6.4 · 2025 · Q38(i) · case study (loans) · 2 M.</strong> Loan types: fixed 10%, floating 20%, variable 70%; default 5%, 3%, 1%. P(default)?</p>
+<ul>
+<li><em>Working:</em> 0.005 + 0.006 + 0.007.</li>
+<li><em>Answer:</em> <strong>0.018.</strong></li>
+</ul>
+<p><strong>PYQ 6.5 · 2025 · Q38(ii) · 2 M.</strong> A customer defaulted. P(variable rate)?</p>
+<ul>
+<li><em>Working:</em> 0.007 / 0.018.</li>
+<li><em>Answer:</em> <strong>7/18.</strong></li>
+</ul>
+<p><strong>PYQ 6.6 · 2026 · Q19 · 1 M (Assertion–Reason).</strong> A: for a die, P(prime | odd) = 2/3. R: P(A | B) = P(A ∩ B)/P(B).</p>
+<ul>
+<li><em>Answer:</em> <strong>(A).</strong> Odd {1, 3, 5}, prime among them {3, 5}.</li>
+</ul>
+<p><strong>PYQ 6.7 · 2023 · Q30(a) · 1 + 1 + 2 M.</strong> P(X) = 2k, 3k, 6k for X = 1, 2, 3 (values as extracted). (i) k? (ii) P(1 ≤ X &lt; 3)? (iii) E(X)?</p>
+<ul>
+<li><em>Working:</em> 11k = 1; 5k; 26k.</li>
+<li><em>Answer:</em> <strong>(i) 1/11; (ii) 5/11; (iii) 26/11.</strong> Check the P(X) values against the printed paper.</li>
+</ul>
+<p><strong>PYQ 6.8 · 2022 · Q4 · 2 M.</strong> P(A) = 5/8, P(B) = 1/2, P(A|B) = 3/4. Find P(B|A).</p>
+<ul>
+<li><em>Working:</em> P(A∩B) = 3/8; P(B|A) = (3/8)/(5/8).</li>
+<li><em>Answer:</em> <strong>3/5.</strong></li>
+</ul>
+<p><strong>PYQ 6.9 · 2022 · Q5 · 2 M.</strong> Two balls without replacement from 2 red and 3 blue. X = number of red balls. Distribution.</p>
+<ul>
+<li><em>Answer:</em> <strong>P(0) = 3/10; P(1) = 3/5; P(2) = 1/10.</strong></li>
+</ul>
+<p><strong>PYQ 6.10 · 2022 · Q12 · 4 M.</strong> A card is lost from 52. Two cards drawn from the rest are both aces. P(lost card is an ace)?</p>
+<ul>
+<li><em>Working:</em> Bayes: (4/52)(3/1275) / [(4/52)(3/1275) + (48/52)(6/1275)] = 3/75.</li>
+<li><em>Answer:</em> <strong>1/25.</strong></li>
+</ul>
+</div>
+<h4>Practice bank (own questions, with answers)</h4>
+<p>These are written for practice. They are not board questions.</p>
+<p><strong>P1.</strong> P(A) = 0.3, P(B) = 0.4, and A, B are independent. Find P(A ∪ B).</p>
+<ul>
+<li><em>Answer:</em> 0.3 + 0.4 − 0.12 = 0.58.</li>
+</ul>
+<p><strong>P2.</strong> Two dice are thrown. Find P(sum = 7).</p>
+<ul>
+<li><em>Answer:</em> 6/36 = 1/6.</li>
+</ul>
+<p><strong>P3.</strong> A card is drawn from 52. Find P(king).</p>
+<ul>
+<li><em>Answer:</em> 4/52 = 1/13.</li>
+</ul>
+<p><strong>P4.</strong> A bag has 3 red and 2 blue balls. Two are drawn without replacement. Find P(both red).</p>
+<ul>
+<li><em>Answer:</em> (3/5)(2/4) = 3/10.</li>
+</ul>
+<p><strong>P5.</strong> P(A ∩ B) = 0.2 and P(B) = 0.5. Find P(A | B).</p>
+<ul>
+<li><em>Answer:</em> 0.2/0.5 = 0.4.</li>
+</ul>
+<p><strong>P6.</strong> Box 1 and box 2 are equally likely. Box 1 has P(red) = 0.6 and box 2 has P(red) = 0.2. Given a red ball, find P(box 1).</p>
+<ul>
+<li><em>Answer:</em> Numerator 0.5 × 0.6 = 0.3. Denominator 0.3 + 0.1 = 0.4. Answer 0.75.</li>
+</ul>
+<p><strong>P7.</strong> Find the mean of X with P(0) = 0.1, P(1) = 0.3, P(2) = 0.4, P(3) = 0.2.</p>
+<ul>
+<li><em>Answer:</em> 0 + 0.3 + 0.8 + 0.6 = 1.7.</li>
+</ul>
+<p><strong>P8.</strong> For the same X, find the variance.</p>
+<ul>
+<li><em>Answer:</em> E(X²) = 0 + 0.3 + 1.6 + 1.8 = 3.7. Variance = 3.7 − 1.7² = 0.81.</li>
+</ul>
+<p><strong>P9.</strong> A fair coin is tossed 3 times. Find P(exactly 2 heads).</p>
+<ul>
+<li><em>Answer:</em> 3/8.</li>
+</ul>
+<p><strong>P10.</strong> For X ~ B(4, 1/2), find P(X = 2).</p>
+<ul>
+<li><em>Answer:</em> 6/16 = 3/8.</li>
+</ul>
+<p><strong>P11.</strong> For X ~ B(10, 0.3), find the mean and variance.</p>
+<ul>
+<li><em>Answer:</em> Mean 3; variance 10 × 0.3 × 0.7 = 2.1.</li>
+</ul>
+<p><strong>P12.</strong> If P(A) = 0.35, find P(A′).</p>
+<ul>
+<li><em>Answer:</em> 0.65.</li>
+</ul>
+<p><strong>P13.</strong> If A and B are mutually exclusive with P(A) = 0.2 and P(B) = 0.3, find P(A ∪ B).</p>
+<ul>
+<li><em>Answer:</em> 0.5.</li>
+</ul>
+<p><strong>P14.</strong> Two dice are thrown. Find P(sum &gt; 9).</p>
+<ul>
+<li><em>Answer:</em> Sums 10, 11, 12 have 3 + 2 + 1 = 6 outcomes. Answer 6/36 = 1/6.</li>
+</ul>
+<p><strong>P15.</strong> Two cards are drawn without replacement. Find P(both aces).</p>
+<ul>
+<li><em>Answer:</em> (4/52)(3/51) = 1/221.</li>
+</ul>
+<p><strong>P16.</strong> P(X = k) = k/6 for k = 1, 2, 3. Check it is a distribution and find the mean.</p>
+<ul>
+<li><em>Answer:</em> Sum of probabilities = 1/6 + 2/6 + 3/6 = 1. Mean = (1 + 4 + 9)/6 = 7/3.</li>
+</ul>
+<p><strong>P17.</strong> If P(E ∩ F) = 0.12 and P(F) = 0.4, find P(E | F).</p>
+<ul>
+<li><em>Answer:</em> 0.12/0.4 = 0.3.</li>
+</ul>
+<p><strong>P18.</strong> Three unbiased coins are tossed. Find P(all heads).</p>
+<ul>
+<li><em>Answer:</em> 1/8.</li>
+</ul>
+<p><strong>P19.</strong> A disease has 1% prevalence. A test is positive for 90% of the sick and 5% of the healthy. Find P(sick | positive).</p>
+<ul>
+<li><em>Answer:</em> 0.009 / (0.009 + 0.0495) = 0.009/0.0585 = 2/13 ≈ 0.154.</li>
+</ul>
+<p><strong>P20.</strong> A game pays ₹10 with probability 0.2 and costs ₹2 with probability 0.8. Find the expected gain.</p>
+<ul>
+<li><em>Answer:</em> E = 10(0.2) − 2(0.8) = 2 − 1.6 = ₹0.40.</li>
+</ul></section></main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>
