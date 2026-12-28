@@ -1,0 +1,152 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ch 7: Alternating Current · Physics</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab on" href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab " href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Physics chapters</div><ul><li><a href="ch01.html" class="">01. Electric Charges and Fields</a></li><li><a href="ch02.html" class="">02. Electrostatic Potential and Capacitance</a></li><li><a href="ch03.html" class="">03. Current Electricity</a></li><li><a href="ch04.html" class="">04. Moving Charges and Magnetism</a></li><li><a href="ch05.html" class="">05. Magnetism and Matter</a></li><li><a href="ch06.html" class="">06. Electromagnetic Induction</a></li><li><a href="ch07.html" class="on">07. Alternating Current</a></li><li><a href="ch08.html" class="">08. Electromagnetic Waves</a></li><li><a href="ch09.html" class="">09. Ray Optics and Optical Instruments</a></li><li><a href="ch10.html" class="">10. Wave Optics</a></li><li><a href="ch11.html" class="">11. Dual Nature of Radiation and Matter</a></li><li><a href="ch12.html" class="">12. Atoms</a></li><li><a href="ch13.html" class="">13. Nuclei</a></li><li><a href="ch14.html" class="">14. Semiconductor Electronics</a></li></ul><div class="sideh">Physics extras</div><ul><li><a href="../physics/quick-revision.html">Quick revision (PPT content)</a></li><li><a href="../physics/front.html">Exam pattern &amp; notes front</a></li><li><a href="../physics/back.html">Notes check &amp; skipped topics</a></li><li><a href="../physics/coverage.html">Syllabus coverage</a></li></ul></aside><main>
+<div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Physics</a> / Chapter 7</div>
+<h1>Chapter 7: Alternating Current</h1>
+<div class="weight"><b>Board weightage:</b> Unit III + IV: 17 marks in the 70-mark theory paper (shared with the other chapters in that unit).
+<br><b>Past-paper average:</b> about 3.4 marks per paper for this chapter (boardprep, 8 papers; approximate).</div>
+<section class="notes"><h4>Syllabus topics covered</h4>
+<ul>
+<li><span class="imp tiny green">Must learn</span> Alternating voltage and current: peak, rms and average values</li>
+<li><span class="imp tiny green">Must learn</span> AC voltage applied to a resistor, an inductor, a capacitor, and to a series LCR circuit</li>
+<li><span class="imp tiny green">Must learn</span> Phasor diagrams; power in AC circuits; power factor</li>
+<li><span class="imp tiny blue">Little less important</span> Wattless current</li>
+<li><span class="imp tiny green">Must learn</span> Series LCR resonance; resonant frequency; sharpness (Q-factor)</li>
+<li><span class="imp tiny blue">Little less important</span> Transformer (the working principle is covered in Chapter 6)</li>
+</ul>
+<h4>Core concepts (NCERT wording)</h4>
+<ul>
+<li><strong>rms value</strong> of an alternating current is the value of steady DC that produces the same heating in a resistor: I_rms = I₀/√2.</li>
+<li><strong>Inductive reactance</strong> X_L = ωL; <strong>capacitive reactance</strong> X_C = 1/(ωC). Both in ohms.</li>
+<li><strong>Impedance</strong> Z = √(R² + (X_L − X_C)²).</li>
+<li><strong>Phase:</strong> pure R — V and I in phase; pure L — V leads I by 90°; pure C — I leads V by 90°.</li>
+<li><strong>Average power</strong> P = V_rms I_rms cosφ. The factor cosφ is the power factor. Only R dissipates power; L and C store and return energy, so their average power is zero.</li>
+<li><strong>Resonance:</strong> X_L = X_C. Then Z = R (minimum), I is maximum, and cosφ = 1. f₀ = 1/(2π√LC).</li>
+<li><strong>Q-factor:</strong> Q = ω₀L/R = 1/(ω₀CR). At resonance, V_L = V_C = Q × V_rms.</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">I_rms = I₀/√2 ;  V_rms = V₀/√2
+X_L = ωL = 2πfL ;  X_C = 1/(ωC) = 1/(2πfC)
+Z = √(R² + (X_L − X_C)²) ;  I_rms = V_rms/Z
+tanφ = (X_L − X_C)/R ;  cosφ = R/Z
+P_avg = V_rms I_rms cosφ = I_rms² R
+f₀ = 1/(2π√LC) ;  ω₀ = 1/√(LC)
+Q = ω₀L/R = 1/(ω₀CR) ;  bandwidth Δω = R/L</pre>
+<h4 class="deriv">Derivation: Impedance and phase in series LCR (phasor method)</h4>
+<ol>
+<li>Let I = I₀ sin ωt be the current. Voltage across R: V_R = IR (in phase). Across L: V_L = I X_L leading by 90°. Across C: V_C = I X_C lagging by 90°.</li>
+<li>Net reactive voltage V_L − V_C = I(X_L − X_C), perpendicular to V_R.</li>
+<li>Phasor sum: V₀ = I₀√(R² + (X_L − X_C)²), so Z = V₀/I₀.</li>
+<li>tanφ = (V_L − V_C)/V_R = (X_L − X_C)/R.</li>
+</ol>
+<h4 class="diagrams">Diagrams (figures, and what to draw in the exam)</h4>
+<figure><img src="../img/ch07_phasor.png" alt="Phasor diagram of a series LCR circuit"><figcaption>Phasor diagram of a series LCR circuit</figcaption></figure>
+<figure><img src="../img/ch07_resonance.png" alt="Resonance curves for different R"><figcaption>Resonance curves for different R</figcaption></figure>
+<ul>
+<li>Phasor triangle: R horizontal, X_L − X_C vertical, Z the hypotenuse, φ marked.</li>
+<li>Series LCR circuit with a voltmeter across each element.</li>
+<li>Resonance graph: I vs ω (or f), with peaks for two values of R.</li>
+<li>Phasor diagrams for pure R, pure L, pure C.</li>
+</ul>
+<h4>Solved examples</h4>
+<div class="hw">
+<p><strong>Example 1.</strong> Pure inductor L = 0.1 H on 200 V rms, 50 Hz. Find I_rms and P_avg.</p>
+<ul>
+<li>X_L = 2π × 50 × 0.1 ≈ 31.4 Ω. I_rms = 200/31.4 ≈ 6.4 A. P_avg = 0 (cos 90° = 0).</li>
+</ul>
+<p><strong>Example 2.</strong> Find C for series resonance at 50 Hz with L = 0.1 H.</p>
+<ul>
+<li>ω₀² = 1/(LC) → C = 1/((2π × 50)² × 0.1) ≈ 1.01 × 10⁻⁴ F ≈ 101 μF.</li>
+</ul>
+<p><strong>Example 3.</strong> Series LCR: R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω, V_rms = 200 V. Find Z, I_rms, cosφ.</p>
+<ul>
+<li>Z = √(30² + 40²) = 50 Ω. I_rms = 200/50 = 4 A. cosφ = 30/50 = 0.6.</li>
+</ul>
+</div>
+<h4>Exam practice (board format)</h4>
+<div class="hw">
+<p><strong>Q1. [1 M] Current in a series LCR at resonance.</strong></p>
+<ul>
+<li><em>Reason:</em> X_L = X_C, so Z = R is the minimum impedance.</li>
+<li><em>Answer:</em> <strong>(b) maximum.</strong></li>
+</ul>
+<p><strong>Q2. [2 M] Average power in a pure inductor.</strong></p>
+<ul>
+<li><em>Reason:</em> the phase difference between V and I is 90°, so cos φ = 0 and P = V_rms I_rms cos φ = 0. The energy is stored in the field and returned each cycle.</li>
+<li><em>Answer:</em> <strong>P = 0 because cos 90° = 0.</strong></li>
+</ul>
+<p><strong>Q3. [3 M] Impedance of a series LCR circuit.</strong></p>
+<ul>
+<li><em>Setup:</em> V_R = IR (in phase with I); V_L = IX_L (leads I by 90°); V_C = IX_C (lags I by 90°).</li>
+<li><em>Phasor sum:</em> V = √(V_R² + (V_L − V_C)²).</li>
+<li><em>Solution:</em> divide by I: Z = √(R² + (X_L − X_C)²), with X_L = ωL, X_C = 1/(ωC).</li>
+<li><em>Answer:</em> <strong>Z = √(R² + (X_L − X_C)²).</strong></li>
+</ul>
+<p><strong>Q4. [3 M] Power consumed in the circuit of Example 3 (I = 4 A, R = 30 Ω).</strong></p>
+<ul>
+<li><em>Formula:</em> P = I²R.</li>
+<li><em>Solution:</em> P = 4² × 30 = 480 W.</li>
+<li><em>Answer:</em> <strong>P = 480 W.</strong></li>
+</ul>
+<p><strong>Q5. [5 M] Series LCR resonance; resonant frequency; Q-factor.</strong></p>
+<ul>
+<li><em>Condition:</em> X_L = X_C → ωL = 1/(ωC).</li>
+<li><em>Resonant frequency:</em> ω₀ = 1/√(LC).</li>
+<li><em>At resonance:</em> Z = R (minimum), I = V/R (maximum), φ = 0, cos φ = 1, so P = V_rms²/R.</li>
+<li><em>Q-factor:</em> Q = ω₀L/R = (1/R)√(L/C). A larger Q means a sharper resonance.</li>
+<li><em>Answer:</em> <strong>ω₀ = 1/√(LC); Q = ω₀L/R.</strong></li>
+</ul>
+</div>
+<h4>Topper section (100/100)</h4>
+<ul>
+<li><strong>Keywords:</strong> "rms", "phase difference", "impedance", "reactance", "resonance", "wattless current", "power factor", "Q-factor".</li>
+<li><strong>Trap:</strong> power formula uses rms values. Using peak values overstates power by a factor of 2.</li>
+<li><strong>Trap:</strong> pure L and pure C consume zero average power.</li>
+<li><strong>Trap:</strong> at resonance V_L and V_C can each exceed the source voltage (Q times), though they cancel in the sum.</li>
+<li><strong>Trap:</strong> inductor voltage leads current; capacitor voltage lags current.</li>
+<li><strong>Trap:</strong> f &lt; f₀ → circuit is capacitive; f &gt; f₀ → inductive.</li>
+<li><strong>30-second check:</strong> resonance f₀ = 1/(2π√LC); with L = 0.1 H, C = 100 μF, f₀ ≈ 50.3 Hz.</li>
+<li><strong>Presentation:</strong> write the resonance condition X_L = X_C in the first line; this often earns a step mark on its own.</li>
+<li><strong>Note:</strong> power-factor correction and parallel resonance are not in your notes, so they are left out.</li>
+</ul>
+<hr></section>
+<section class="pyq"><h2 class="pyqh">Previous Year Questions (PYQ) for this chapter, with year</h2>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p><strong>PYQ 7.1 · 2024 · Q7 · 1 M.</strong> Capacitor reactance X. C is doubled and the frequency is tripled. New reactance?</p>
+<ul>
+<li><em>Formula:</em> X_C = 1/(ωC). New: 1/(3ω · 2C) = X/6.</li>
+<li><em>Answer:</em> <strong>(A) X/6.</strong></li>
+</ul>
+<p><strong>PYQ 7.2 · 2024 · Q25 · 2 M.</strong> Series LCR: average power and resonant frequency.</p>
+<ul>
+<li><em>Answer:</em> <strong>P = V_rms I_rms cos φ; ω₀ = 1/√(LC).</strong></li>
+</ul>
+<p><strong>PYQ 7.3 · 2024 · Q32(a)(i) · 2 M.</strong> Derive the impedance of a series RC circuit.</p>
+<ul>
+<li><em>Setup:</em> V_R = IR; V_C = IX_C (lags by 90°).</li>
+<li><em>Phasor sum:</em> V = √(V_R² + V_C²). Z = √(R² + X_C²).</li>
+<li><em>Answer:</em> <strong>Z = √(R² + X_C²).</strong></li>
+</ul>
+<p><strong>PYQ 7.4 · 2024 · Q32(a)(iii) · 3 M.</strong> A lamp rated 110 V dc, 11 A, is run on 220 V, 50 Hz with a coil in series. Find the coil's inductance.</p>
+<ul>
+<li><em>Lamp resistance:</em> R = 110/11 = 10 Ω.</li>
+<li><em>Circuit impedance:</em> Z = 220/11 = 20 Ω.</li>
+<li><em>Reactance:</em> X_L = √(Z² − R²) = √(400 − 100) = 17.3 Ω.</li>
+<li><em>Inductance:</em> L = X_L/(2πf) = 17.3/(314) = 0.055 H.</li>
+<li><em>Answer:</em> <strong>L ≈ 0.055 H.</strong></li>
+</ul>
+<p><strong>PYQ 7.5 · 2023 · Q27(a) · 2 M.</strong> Resistance vs impedance; impedance of series LCR.</p>
+<ul>
+<li><em>Answer:</em> <strong>Z = √(R² + (X_L − X_C)²).</strong> Resistance is the opposition from R only; impedance includes the reactances.</li>
+</ul>
+<p><strong>PYQ 7.6 · 2023 · Q27 OR(b) · 2 M.</strong> Resonance condition in a series LCR.</p>
+<ul>
+<li><em>Answer:</em> <strong>ω₀ = 1/√(LC).</strong></li>
+</ul>
+</div></section>
+<div class="pager"><a href="ch06.html">← Ch 6</a><a href="ch08.html">Ch 8 →</a></div>
+</main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

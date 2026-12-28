@@ -1,0 +1,188 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ch 4: Moving Charges and Magnetism · Physics</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab on" href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab " href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Physics chapters</div><ul><li><a href="ch01.html" class="">01. Electric Charges and Fields</a></li><li><a href="ch02.html" class="">02. Electrostatic Potential and Capacitance</a></li><li><a href="ch03.html" class="">03. Current Electricity</a></li><li><a href="ch04.html" class="on">04. Moving Charges and Magnetism</a></li><li><a href="ch05.html" class="">05. Magnetism and Matter</a></li><li><a href="ch06.html" class="">06. Electromagnetic Induction</a></li><li><a href="ch07.html" class="">07. Alternating Current</a></li><li><a href="ch08.html" class="">08. Electromagnetic Waves</a></li><li><a href="ch09.html" class="">09. Ray Optics and Optical Instruments</a></li><li><a href="ch10.html" class="">10. Wave Optics</a></li><li><a href="ch11.html" class="">11. Dual Nature of Radiation and Matter</a></li><li><a href="ch12.html" class="">12. Atoms</a></li><li><a href="ch13.html" class="">13. Nuclei</a></li><li><a href="ch14.html" class="">14. Semiconductor Electronics</a></li></ul><div class="sideh">Physics extras</div><ul><li><a href="../physics/quick-revision.html">Quick revision (PPT content)</a></li><li><a href="../physics/front.html">Exam pattern &amp; notes front</a></li><li><a href="../physics/back.html">Notes check &amp; skipped topics</a></li><li><a href="../physics/coverage.html">Syllabus coverage</a></li></ul></aside><main>
+<div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Physics</a> / Chapter 4</div>
+<h1>Chapter 4: Moving Charges and Magnetism</h1>
+<div class="weight"><b>Board weightage:</b> Unit III + IV: 17 marks in the 70-mark theory paper (shared with the other chapters in that unit).
+<br><b>Past-paper average:</b> about 7.4 marks per paper for this chapter (boardprep, 8 papers; approximate).</div>
+<section class="notes"><h4>Syllabus topics covered</h4>
+<ul>
+<li><span class="imp tiny green">Must learn</span> Magnetic force on a moving charge (Lorentz force); motion in uniform magnetic field (circular, helical)</li>
+<li><span class="imp tiny blue">Little less important</span> Cyclotron (principle and frequency)</li>
+<li><span class="imp tiny green">Must learn</span> Force on a current-carrying conductor in a magnetic field; force between two long parallel currents (definition of ampere)</li>
+<li><span class="imp tiny green">Must learn</span> Torque on a current loop; moving-coil galvanometer and its sensitivity</li>
+<li><span class="imp tiny green">Must learn</span> Biot–Savart law and its application: straight wire, circular loop (axis and centre)</li>
+<li><span class="imp tiny green">Must learn</span> Ampere's circuital law: infinitely long straight wire, solenoid, toroid (only solenoid is needed for the field at its centre)</li>
+<li><span class="imp tiny green">Must learn</span> Conversion of galvanometer into ammeter and voltmeter</li>
+</ul>
+<h4>Core concepts (NCERT wording)</h4>
+<ul>
+<li><strong>Lorentz force:</strong> F = q(v × B) + qE. Magnetic force is always perpendicular to v and B; it does no work and does not change speed.</li>
+<li><strong>Biot–Savart law:</strong> the magnetic field dB due to a current element Idl at distance r is proportional to Idl sinθ / r².</li>
+<li><strong>Ampere's circuital law:</strong> the line integral of B around a closed loop equals μ₀ times the net current enclosed, ∮B·dl = μ₀I_enc.</li>
+<li><strong>Ampere (definition):</strong> the current which, flowing through two infinitely long parallel conductors 1 m apart in vacuum, produces a force of 2 × 10⁻⁷ N per metre of length.</li>
+<li><strong>Magnetic moment</strong> of a current loop: M = NIA, directed along the normal (right-hand rule).</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">F = q(v × B) ;  |F| = qvB sinθ
+r = mv/(qB) ;  T = 2πm/(qB) ;  f = qB/(2πm)
+dB = (μ₀/4π)·I dl × r / r³ (Biot–Savart)
+B_straight wire = μ₀I/(2πr)
+B_loop on axis = μ₀NIR²/[2(R² + x²)^(3/2)] ;  at centre = μ₀NI/(2R)
+B_solenoid = μ₀nI (inside, n = turns per unit length) ; at its ends μ₀nI/2
+F/l = μ₀I₁I₂/(2πd) (parallel wires)
+τ = NIAB sinθ = M × B ;  τ_max = NIAB
+Galvanometer: current sensitivity = NAB/k (k = torsional constant)</pre>
+<h4 class="deriv">Derivation 1: Field on the axis of a circular loop (Biot–Savart)</h4>
+<ol>
+<li>Consider a loop of radius R, carrying current I, and a point P on its axis at distance x from the centre.</li>
+<li>Element dl at distance r = √(R² + x²) from P. Its dB is perpendicular to r and dl.</li>
+<li>By symmetry, only the axial component survives: dB_axis = (μ₀I/4π)·dl·R/r³.</li>
+<li>Integrate over the loop, ∮dl = 2πR: B = μ₀IR²/[2(R² + x²)^(3/2)]. At x = 0, B = μ₀I/(2R).</li>
+</ol>
+<h4 class="deriv">Derivation 2: Field inside a long solenoid (Ampere's law)</h4>
+<ol>
+<li>Take a rectangular Amperian loop with one side inside the solenoid (length l), one side outside.</li>
+<li>Outside field is negligible; the sides perpendicular to the axis contribute zero.</li>
+<li>∮B·dl = B·l = μ₀ × (number of turns enclosed × I) = μ₀(nl)I.</li>
+<li>So B = μ₀nI.</li>
+</ol>
+<h4 class="deriv">Derivation 3: Radius and cyclotron frequency</h4>
+<ol>
+<li>Lorentz force provides centripetal force: qvB = mv²/r → r = mv/(qB).</li>
+<li>Period T = 2πr/v = 2πm/(qB), independent of v and r.</li>
+</ol>
+<h4 class="diagrams">Diagrams (figures, and what to draw in the exam)</h4>
+<figure><img src="../img/ch04_wire_field.png" alt="Magnetic field around a long straight wire"><figcaption>Magnetic field around a long straight wire</figcaption></figure>
+<figure><img src="../img/ch04_cyclotron_path.png" alt="Circular path of a charge in a magnetic field"><figcaption>Circular path of a charge in a magnetic field</figcaption></figure>
+<figure><img src="../img/anim_cyclotron.gif" alt="Animation: a positive charge circling in a magnetic field (B into the page)"><figcaption>Animation: a positive charge circling in a magnetic field (B into the page)</figcaption></figure>
+<ul>
+<li>Circular path of a charge in B into the page; helical path when v has a parallel component.</li>
+<li>Field pattern around a straight wire (concentric circles) and inside a solenoid (uniform).</li>
+<li>Cyclotron: dees, D-shaped electrodes, spiral path.</li>
+<li>Moving-coil galvanometer: coil, radial field, spring.</li>
+</ul>
+<h4>Solved examples</h4>
+<div class="hw">
+<p><strong>Example 1.</strong> Proton, v = 2 × 10⁶ m/s ⊥ B = 0.5 T. Find r.</p>
+<ul>
+<li>r = mv/(qB) = (1.67×10⁻²⁷ × 2×10⁶)/(1.6×10⁻¹⁹ × 0.5) ≈ 4.2 × 10⁻² m.</li>
+</ul>
+<p><strong>Example 2.</strong> Two parallel wires carry 10 A and 5 A in the same direction, 10 cm apart. Find force per metre.</p>
+<ul>
+<li>F/l = μ₀I₁I₂/(2πd) = 2×10⁻⁷ × 50/0.10 = 1.0 × 10⁻⁴ N/m, attractive.</li>
+</ul>
+<p><strong>Example 3.</strong> A galvanometer of resistance 50 Ω gives full scale at 1 mA. Convert it to an ammeter reading 1 A.</p>
+<ul>
+<li>S = I_g·G/(I − I_g) = 10⁻³ × 50/(1 − 10⁻³) ≈ 0.05 Ω (shunt in parallel).</li>
+</ul>
+</div>
+<h4>Exam practice (board format)</h4>
+<div class="hw">
+<p><strong>Q1. [1 M] Force on a charge moving along B.</strong></p>
+<ul>
+<li><em>Reason:</em> F = qv × B; v ∥ B gives sin 0° = 0.</li>
+<li><em>Answer:</em> <strong>(b) zero.</strong></li>
+</ul>
+<p><strong>Q2. [2 M] Why does a magnetic force do no work?</strong></p>
+<ul>
+<li><em>Reason:</em> F = qv × B is perpendicular to v, so the displacement dl = v dt is perpendicular to F. W = ∫F·dl = 0.</li>
+<li><em>Answer:</em> <strong>force ⊥ velocity, so no work is done and the speed stays constant.</strong></li>
+</ul>
+<p><strong>Q3. [3 M] Field at the centre of a circular loop of N turns, radius R.</strong></p>
+<ul>
+<li><em>Method:</em> Biot–Savart; each element gives dB = μ₀I dl/(4πR²) (all in the same direction at the centre). Sum over N turns.</li>
+<li><em>Answer:</em> <strong>B = μ₀NI/(2R)</strong>, along the axis; direction from the right-hand rule.</li>
+</ul>
+<p><strong>Q4. [3 M] Two long parallel wires, currents in the same direction. Attract or repel? Force per unit length.</strong></p>
+<ul>
+<li><em>Field at wire 2 due to wire 1:</em> B = μ₀I₁/(2πd).</li>
+<li><em>Force on length L of wire 2:</em> F = I₂LB = μ₀I₁I₂L/(2πd).</li>
+<li><em>Per unit length:</em> F/L = μ₀I₁I₂/(2πd) = 2 × 10⁻⁷ I₁I₂/d.</li>
+<li><em>Answer:</em> <strong>same direction currents attract.</strong></li>
+</ul>
+<p><strong>Q5. [5 M] Field inside a long straight solenoid (Ampère's law).</strong></p>
+<ul>
+<li><em>Step 1:</em> take a rectangular Amperian loop of length L, with one side inside and one outside.</li>
+<li><em>Step 2:</em> outside, B = 0. So ∮B·dl = BL (inside side only).</li>
+<li><em>Step 3:</em> the turns crossing the loop enclose current nLI (n = turns per unit length), so ∮B·dl = μ₀nLI.</li>
+<li><em>Step 4:</em> BL = μ₀nLI → B = μ₀nI, with n = N/length.</li>
+<li><em>Step 5:</em> the field is uniform inside because the turns are closely wound and the field lines are parallel and evenly spaced.</li>
+<li><em>Answer:</em> <strong>B = μ₀nI inside; ≈ 0 outside.</strong></li>
+</ul>
+</div>
+<h4>Topper section (100/100)</h4>
+<ul>
+<li><strong>Keywords:</strong> "Lorentz force", "perpendicular to v and B", "centripetal force", "Biot–Savart", "Ampere's circuital law", "enclosed current", "uniform inside solenoid".</li>
+<li><strong>Trap:</strong> a charge moving parallel to B feels no force (θ = 0°).</li>
+<li><strong>Trap:</strong> electron (negative) — force direction is opposite to what Fleming's left-hand rule gives for a positive charge.</li>
+<li><strong>Trap:</strong> cyclotron frequency does not depend on speed or radius (non-relativistic).</li>
+<li><strong>Trap:</strong> solenoid ends carry half the interior field, μ₀nI/2.</li>
+<li><strong>Trap:</strong> loop-centre field uses R; on-axis field uses x; check which is asked.</li>
+<li><strong>Torque trap:</strong> τ = NIAB sinθ is maximum when the loop plane is parallel to B (M ⊥ B), not when the plane is perpendicular to B.</li>
+<li><strong>Ampere definition:</strong> write the force per length and the distance clearly; many students forget the 2 × 10⁻⁷ constant (μ₀/2π).</li>
+<li><strong>Galvanometer conversion:</strong> ammeter → shunt in parallel (low R); voltmeter → high resistance in series, R = V/I_g − G.</li>
+<li><strong>30-second check:</strong> same-direction currents attract; opposite-direction currents repel.</li>
+</ul><h3 class="added">Added: short syllabus topics</h3><p><strong>Toroid (Ampère's law).</strong> A toroid is a solenoid bent into a ring of N turns and mean radius r. Taking an Amperian loop of radius r inside the toroid gives B = μ₀NI/(2πr). Outside the toroid, B = 0, and the field is almost uniform only when r is much larger than the cross-section.</p></section>
+<section class="pyq"><h2 class="pyqh">Previous Year Questions (PYQ) for this chapter, with year</h2>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p><strong>PYQ 4.1 · 2023 · Q19.</strong> α-particle, v = 3 × 10⁵ î m/s, B = (0.4 î + 0.3 ĵ) T, q/m = 4.8 × 10⁷ C/kg. Find the acceleration.</p>
+<ul>
+<li><em>Formula:</em> a = (q/m)(v × B).</li>
+<li><em>Solution:</em> v × B = 3 × 10⁵ × 0.3 k̂ = 9 × 10⁴ k̂; a = 4.8 × 10⁷ × 9 × 10⁴ k̂ = 4.32 × 10¹² k̂.</li>
+<li><em>Answer:</em> <strong>a = 4.32 × 10¹² k̂ m/s².</strong></li>
+</ul>
+<div class="check"><div class="check-title">⚠️ CHECK THIS</div><p>⚠️ CHECK THIS (2024 Q5). The marking scheme keys (B) −0.8 mN î. Working: F = I(L × B) with L = 0.10 ĵ m, I = 1 A, B = 5 × 10⁻³ ĵ + 8 × 10⁻³ k̂ T. L × B = 0.1 × 8 × 10⁻³ (ĵ × k̂) = 8 × 10⁻⁴ î. So F = +0.8 mN î. <strong>Correct version: +0.8 mN î.</strong> Check the keyed option against the paper.</p></div>
+<p><strong>PYQ 4.2 · 2024 · Q6 · 1 M.</strong> Galvanometer G converted to a 0–1 A ammeter; galvanometer takes 0.1% of the current.</p>
+<ul>
+<li><em>Solution:</em> S = I_g G/(I − I_g) with I_g = 0.001 I: S = 0.001G/0.999 ≈ G/1000.</li>
+<li><em>Answer:</em> <strong>(B) G/1000.</strong></li>
+</ul>
+<p><strong>PYQ 4.3 · 2024 · Q15 · assertion–reason.</strong> Two parallel wires carrying currents in opposite directions in a series circuit move apart? Both assertion and reason true; reason explains it.</p>
+<ul>
+<li><em>Answer:</em> <strong>(A).</strong> (Key taken from the marking scheme; the reasoning step is not in the stored row.)</li>
+</ul>
+<p><strong>PYQ 4.4 · 2024 · Q24 · 3 M.</strong> Proton with KE = 1.3384 × 10⁻¹⁴ J in B = 2 mT. Find v, a and r.</p>
+<ul>
+<li><em>Speed:</em> v = √(2KE/m) = √(2 × 1.3384 × 10⁻¹⁴ / 1.67 × 10⁻²⁷) ≈ 4 × 10⁶ m/s.</li>
+<li><em>Acceleration:</em> a = qvB/m ≈ (1.6 × 10⁻¹⁹)(4 × 10⁶)(2 × 10⁻³)/(1.67 × 10⁻²⁷) ≈ 8 × 10¹¹ m/s².</li>
+<li><em>Radius:</em> r = mv/(qB) = (calculated) ≈ 21 m.</li>
+<li><em>Note:</em> the marking scheme's answer line gives ≈ 20 m. Our calculated value is 21 m; if your answer is 20 m, the difference is rounding.</li>
+<li><em>Answer:</em> <strong>v ≈ 4 × 10⁶ m/s; a ≈ 8 × 10¹¹ m/s²; r ≈ 21 m (key: ≈ 20 m).</strong></li>
+</ul>
+<p><strong>PYQ 4.5 · 2023 · Q32(a)(ii) · 2 M.</strong> Electron, speed 10⁷ m/s, orbit radius 10⁻¹⁰ m. Find the equivalent current.</p>
+<ul>
+<li><em>Formula:</em> I = e/T = ev/(2πr).</li>
+<li><em>Solution:</em> I = (1.6 × 10⁻¹⁹)(10⁷)/(2π × 10⁻¹⁰) ≈ 2.5 × 10⁻³ A.</li>
+<li><em>Answer:</em> <strong>≈ 2.5 mA.</strong></li>
+</ul>
+<p><strong>PYQ 4.6 · 2023 · Q32 OR(b)(ii) · 2 M.</strong> Wires 2.5 cm apart, 5.0 A and 2.5 A in opposite directions. Force on 10 cm of one wire.</p>
+<ul>
+<li><em>Formula:</em> F/L = μ₀I₁I₂/(2πd) = 2 × 10⁻⁷ × 5.0 × 2.5/0.025 = 1.0 × 10⁻⁴ N/m.</li>
+<li><em>Solution:</em> F = 1.0 × 10⁻⁴ × 0.10 = 1.0 × 10⁻⁵ N.</li>
+<li><em>Answer:</em> <strong>1.0 × 10⁻⁵ N</strong> (repulsive, opposite currents).</li>
+</ul>
+<p><strong>PYQ 4.7 · 2026 · Q19 · unverified.</strong> The same wire made into a square coil vs a circular coil. Ratio of torques (same N, I, B).</p>
+<ul>
+<li><em>Reasoning:</em> τ = NIAB, so the ratio is the ratio of areas. Square side L/4: A₁ = L²/16. Circle radius L/(2π): A₂ = L²/(4π).</li>
+<li><em>Solution:</em> A₁/A₂ = (L²/16)/(L²/4π) = π/4.</li>
+<li><em>Answer:</em> <strong>π/4.</strong></li>
+</ul>
+<p><strong>PYQ 4.8 · 2026 · Q29(III) · unverified.</strong> Moving-coil galvanometer: N = 50, A = 4.0 × 10⁻³ m², B = 0.25 T, I = 5 A. Torque?</p>
+<ul>
+<li><em>Solution:</em> τ = NIAB = 50 × 5 × 4.0 × 10⁻³ × 0.25 = 0.25 N m.</li>
+<li><em>Answer:</em> <strong>(D) 0.25 N m.</strong></li>
+</ul>
+<p><strong>PYQ 4.9 · 2026 · Q29(IV) · unverified.</strong> Galvanometer G = 15 Ω, I_g = 3 mA. Make a 0–12 V voltmeter and a 0–10 A ammeter using a 20 Ω, 5 mA galvanometer.</p>
+<ul>
+<li><em>Voltmeter:</em> R = V/I_g − G = 12/(3 × 10⁻³) − 15 = 3985 Ω, in series.</li>
+<li><em>Ammeter (G = 20 Ω, I_g = 5 mA):</em> S = I_gG/(I − I_g) = (5 × 10⁻³)(20)/(10 − 5 × 10⁻³) ≈ 0.01 Ω, in parallel.</li>
+<li><em>Answer:</em> <strong>series resistance 3985 Ω; shunt 0.01 Ω.</strong></li>
+</ul>
+</div></section>
+<div class="pager"><a href="ch03.html">← Ch 3</a><a href="ch05.html">Ch 5 →</a></div>
+</main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

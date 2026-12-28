@@ -1,0 +1,148 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chemistry · Ch 3 Chemical Kinetics</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab " href="../physics/index.html">Physics</a><a class="tab on" href="../chemistry/index.html">Chemistry</a><a class="tab " href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Chemistry units</div><ul><li><a href="ch01.html">01. Solutions</a></li><li><a href="ch02.html">02. Electrochemistry</a></li><li><a href="ch03.html">03. Chemical Kinetics</a></li><li><a href="ch04.html">04. d- and f-Block Elements</a></li><li><a href="ch05.html">05. Coordination Compounds</a></li><li><a href="ch06.html">06. Haloalkanes and Haloarenes</a></li><li><a href="ch07.html">07. Alcohols, Phenols and Ethers</a></li><li><a href="ch08.html">08. Aldehydes, Ketones and Carboxylic Acids</a></li><li><a href="ch09.html">09. Amines</a></li><li><a href="ch10.html">10. Biomolecules</a></li></ul></aside><main><div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Chemistry</a> / Unit 3</div><h1>Unit 3: Chemical Kinetics</h1><div class="weight"><b>Marks and focus:</b> 7 marks in the notes' syllabus map (not verified against CBSE). Board focus in the notes: HIGH.</div><section class="notes"><h4>Syllabus topics covered (as listed in your notes)</h4>
+<ul>
+<li>Rate of reaction, rate law and rate constant; order and molecularity <span class="imp tiny green">Must learn</span> </li>
+<li>Integrated rate laws: zero order and first order <span class="imp tiny green">Must learn</span> </li>
+<li>Half-life of zero- and first-order reactions <span class="imp tiny green">Must learn</span> </li>
+<li>Pseudo first-order reactions (e.g. ester hydrolysis in excess water) <span class="imp tiny blue">Little less important</span> </li>
+<li>Temperature dependence: Arrhenius equation, activation energy <span class="imp tiny green">Must learn</span> </li>
+<li>Effect of a catalyst on Ea and rate <span class="imp tiny blue">Little less important</span> </li>
+</ul>
+<h4>Core concepts</h4>
+<ul>
+<li><strong>Rate law</strong> is found by experiment: Rate = k[A]^x[B]^y. x and y are the orders; the overall order is x + y.</li>
+<li><strong>Molecularity</strong> is the number of molecules in an elementary step. It is always a positive whole number.</li>
+<li><strong>Order</strong> can be zero, fractional, or negative. It is not the same as the stoichiometric coefficient.</li>
+<li><strong>Units of k</strong> depend on the order. Zero order: mol L⁻¹ s⁻¹. First order: s⁻¹. Second order: L mol⁻¹ s⁻¹.</li>
+<li><strong>Half-life:</strong> first order has a constant half-life; zero order has a half-life that depends on [A]₀.</li>
+<li><strong>Pseudo first order:</strong> when one reactant is in large excess, its concentration stays almost constant. A reaction that is bimolecular then looks first order.</li>
+<li><strong>Catalyst:</strong> lowers Ea, so the rate rises. It does not change ΔH or the equilibrium position, since it speeds up the forward and reverse reactions equally.</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">Rate = k[A]^x[B]^y
+Zero order:   [A] = [A]₀ − k₀t ;   t½ = [A]₀ / 2k₀
+First order:  ln[A] = ln[A]₀ − kt  ;  or  k = (2.303/t) log([A]₀/[A]) ;  t½ = 0.693/k
+Arrhenius:    k = A·e^(−Ea/RT) ;  ln k = ln A − Ea/RT ;  ln(k₂/k₁) = (Ea/R)(1/T₁ − 1/T₂)</pre>
+<h4 class="diagrams">Diagrams</h4>
+<figure><img src="../img/chem03_order_plots.png" alt="Order from graphs"><figcaption>Figure 3.1: The graph that is a straight line identifies the order. [A] against t for zero order; ln[A] against t for first order; 1/[A] against t for second order.</figcaption></figure>
+<figure><img src="../img/chem03_arrhenius.png" alt="Arrhenius plot"><figcaption>Figure 3.2: Arrhenius plot. The slope of ln k against 1/T is −Ea/R, so a steeper line means a larger activation energy.</figcaption></figure>
+<h4 class="deriv">Derivation 1: Integrated rate law for a first-order reaction</h4>
+<ol>
+<li>For A → products, the rate is −d[A]/dt = k[A].</li>
+<li>Separate variables: d[A]/[A] = −k dt.</li>
+<li>Integrate from t = 0 ([A]₀) to t (A): ln[A] − ln[A]₀ = −kt.</li>
+<li>Therefore ln[A] = ln[A]₀ − kt, or k = (2.303/t) log([A]₀/[A]).</li>
+</ol>
+<h4 class="deriv">Derivation 2: Half-life of a first-order reaction</h4>
+<ol>
+<li>At half-life, [A] = [A]₀/2.</li>
+<li>Substitute into ln[A] = ln[A]₀ − kt: ln([A]₀/2) = ln[A]₀ − kt½.</li>
+<li>This gives ln[A]₀ − ln 2 = ln[A]₀ − kt½, so kt½ = ln 2.</li>
+<li>Therefore t½ = 0.693/k. It does not depend on [A]₀.</li>
+</ol>
+<h4 class="deriv">Derivation 3: Two-point Arrhenius form</h4>
+<ol>
+<li>From ln k = ln A − Ea/RT, write the equation at two temperatures.</li>
+<li>Subtract: ln k₂ − ln k₁ = −(Ea/R)(1/T₂) + (Ea/R)(1/T₁).</li>
+<li>Therefore ln(k₂/k₁) = (Ea/R)(1/T₁ − 1/T₂). Use temperatures in kelvin.</li>
+</ol>
+<h4>Solved examples</h4>
+<div class="hw">
+<p><strong>Example 3.1 (half-life).</strong> A first-order reaction has k = 6.93 × 10⁻⁴ s⁻¹. Find t½.</p>
+<ul>
+<li>t½ = 0.693 / (6.93 × 10⁻⁴) = <strong>1000 s</strong></li>
+</ul>
+<p><strong>Example 3.2 (zero order).</strong> [A]₀ = 0.40 M, k₀ = 0.010 M s⁻¹. Find the time for [A] to fall to 0.10 M.</p>
+<ul>
+<li>t = ([A]₀ − [A]) / k₀ = (0.40 − 0.10) / 0.010 = <strong>30 s</strong></li>
+<li>Zero-order half-life: [A]₀/2k₀ = 0.40/0.020 = <strong>20 s</strong>. The next half (0.20 M to 0.10 M) takes only 10 s, so zero-order half-life depends on the amount left.</li>
+</ul>
+<p><strong>Example 3.3 (first order from concentrations).</strong> [A] falls from 0.8 M to 0.2 M in 30 min. Find k.</p>
+<ul>
+<li>k = (2.303/30) log(0.8/0.2) = 0.0768 × 0.602 = <strong>0.0462 min⁻¹</strong></li>
+</ul>
+<p><strong>Example 3.4 (time for 90% completion).</strong> A first-order reaction has t½ = 693 s. Find the time for 90% completion.</p>
+<ul>
+<li>k = 0.693/693 = 1.0 × 10⁻³ s⁻¹</li>
+<li>90% completed means [A] = 0.1[A]₀. t = (2.303/k) log(10) = 2303 s, which is about 3.3 × t½.</li>
+</ul>
+<p><strong>Example 3.5 (Arrhenius).</strong> k = 4.5 × 10⁻³ s⁻¹ at 298 K. Ea = 60 kJ/mol. Find k at 318 K.</p>
+<ul>
+<li>ln(k₂/k₁) = (60000/8.314)(1/298 − 1/318) = 7215 × 2.11 × 10⁻⁴ = 1.523</li>
+<li>k₂ = 4.5 × 10⁻³ × e^1.523 = 4.5 × 10⁻³ × 4.585 = <strong>2.06 × 10⁻² s⁻¹</strong></li>
+</ul>
+</div>
+<h4>Exam practice, with board-format model answers</h4>
+<div class="hw">
+<p><strong>Q1. [2 M] Define order of a reaction and state how it differs from molecularity.</strong></p>
+<ul>
+<li><em>Given:</em> rate law Rate = k[A]^x[B]^y.</li>
+<li><em>Answer:</em> Order is the sum of the exponents in the experimental rate law (x + y). It is found from experiment and can be zero or fractional. Molecularity is the number of molecules taking part in one elementary step and is always a whole number.</li>
+</ul>
+<p><strong>Q2. [2 M] The rate constant of a first-order reaction is 60 s⁻¹. Find the time to reduce [A] to 1/16 of its initial value.</strong></p>
+<ul>
+<li><em>Given:</em> k = 60 s⁻¹; [A]/[A]₀ = 1/16.</li>
+<li><em>Formula:</em> t = (2.303/k) log([A]₀/[A]).</li>
+<li><em>Solution:</em> t = (2.303/60) log 16 = 0.0384 × 1.204 = 0.0462 s.</li>
+<li><em>Answer:</em> <strong>t ≈ 4.6 × 10⁻² s.</strong></li>
+</ul>
+<p><strong>Q3. [3 M] A first-order reaction has a half-life of 30 min. Find (a) k and (b) the time for 75% completion.</strong></p>
+<ul>
+<li><em>Given:</em> t½ = 30 min.</li>
+<li><em>(a) Formula:</em> k = 0.693/t½ = 0.693/30 = <strong>0.0231 min⁻¹</strong>.</li>
+<li><em>(b) Reasoning:</em> 50% is done at t½ = 30 min. Another half-life takes [A] from 50% to 25% of the original, which completes 75%. So t = 2 × 30 = <strong>60 min</strong>.</li>
+</ul>
+<p><strong>Q4. [3 M] Show that for a first-order reaction the time for 99% completion is twice the time for 90% completion.</strong></p>
+<ul>
+<li><em>Formula:</em> t = (2.303/k) log([A]₀/[A]).</li>
+<li><em>90%:</em> [A] = 0.10[A]₀, so t₉₀ = (2.303/k) log 10 = 2.303/k.</li>
+<li><em>99%:</em> [A] = 0.01[A]₀, so t₉₉ = (2.303/k) log 100 = 2 × 2.303/k.</li>
+<li><em>Answer:</em> t₉₉ = 2 t₉₀. Hence proved.</li>
+</ul>
+<p><strong>Q5. [3 M] The rate of a second-order reaction is 1/4 of its initial rate when the reactant concentration is halved. Justify.</strong></p>
+<ul>
+<li><em>Given:</em> Rate = k[R]².</li>
+<li><em>New rate:</em> r′ = k(R/2)² = kR²/4 = r/4.</li>
+<li><em>Answer:</em> The rate becomes one-quarter of the initial rate.</li>
+</ul>
+<p><strong>Q6. [5 M] Derive the integrated rate law for a first-order reaction and find its half-life.</strong></p>
+<ul>
+<li><em>Answer:</em> see Derivation 1 and Derivation 2 above. Final results: ln[A] = ln[A]₀ − kt and t½ = 0.693/k.</li>
+</ul>
+</div>
+<h4>Topper section (100/100)</h4>
+<ul>
+<li><strong>Trap: order ≠ coefficient.</strong> Do not copy stoichiometric coefficients into the rate law. Write the order from data.</li>
+<li><strong>Trap: molecularity applies to elementary steps only.</strong> Order applies to the overall reaction.</li>
+<li><strong>Trap: half-life behaviour.</strong> First order: t½ is constant. Zero order: t½ ∝ [A]₀.</li>
+<li><strong>Trap: catalyst.</strong> It does not change ΔH or equilibrium, and it speeds up both directions.</li>
+<li><strong>Trap: k depends on T and catalyst, not on concentration.</strong></li>
+<li><strong>Shortcut:</strong> constant t½ across runs means first order.</li>
+<li><strong>Shortcut:</strong> t½ = 0.693/k, with 0.693 ≈ ln 2.</li>
+<li><strong>Shortcut:</strong> the Arrhenius slope −Ea/R; a steeper slope means a larger Ea.</li>
+<li><strong>Shortcut:</strong> for zero order, the slope of [A] against t is −k.</li>
+</ul>
+<h4>PYQs (year-tagged, from CBSE papers) with model answers</h4>
+<div class="hw">
+<p>Only papers with a year are listed here. Other "important questions" results without a year are excluded.</p>
+<p><strong>PYQ 3.1 · CBSE (AI) 2011 · 2 M · Second-order reactant halved.</strong> Rate law r = k[R]². If [R] is halved, r′ = k(R/2)² = r/4.</p>
+<ul>
+<li><em>Answer:</em> the rate becomes <strong>one-quarter</strong> of the initial rate.</li>
+<li><em>Source:</em> question reproduction on collegedunia-style solution pages. Check the wording against the 2011 paper.</li>
+</ul>
+<p><strong>PYQ 3.2 · CBSE (AI) 2013 · Order and half-life.</strong> Rate law r = k[A]^(1/2)[B]².</p>
+<ul>
+<li><em>(i) Given:</em> exponents ½ and 2. <em>Find:</em> order. <em>Solution:</em> ½ + 2 = <strong>5/2</strong>.</li>
+<li><em>(ii) Given:</em> k = 5.5 × 10⁻¹⁴ s⁻¹ (first order). <em>Formula:</em> t½ = 0.693/k. <em>Solution:</em> t½ = 0.693/(5.5 × 10⁻¹⁴) = <strong>1.26 × 10¹³ s</strong>.</li>
+</ul>
+<p><strong>PYQ 3.3 · CBSE Comptt. All India 2017 · pseudo first order.</strong> Reaction A + H₂O → B, with Rate ∝ [A].</p>
+<ul>
+<li><em>Answer:</em> the reaction is <strong>pseudo-first-order</strong>. Water is in large excess, so its concentration stays constant and the rate depends only on [A].</li>
+<li><em>Source:</em> question reproduction on a solutions site. Check the wording against the 2017 paper.</li>
+</ul>
+<pre class="formula">**Importance tags on this page.** Green = must learn; blue = a little less important. These tags are my judgment. The unit focus in your notes is HIGH, with 7 marks in the notes' syllabus map (not verified against CBSE).</pre>
+</div></section></main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

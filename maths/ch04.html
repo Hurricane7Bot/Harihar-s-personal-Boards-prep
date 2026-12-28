@@ -1,0 +1,246 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maths · Ch 4 Vectors and 3D Geometry</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab " href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab on" href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Maths units</div><ul><li><a href="ch01.html">Unit 1. Relations and Functions</a></li><li><a href="ch02.html">Unit 2. Algebra</a></li><li><a href="ch03.html">Unit 3. Calculus</a></li><li><a href="ch04.html" class="on">Unit 4. Vectors and 3D Geometry</a></li><li><a href="ch05.html">Unit 5. Linear Programming</a></li><li><a href="ch06.html">Unit 6. Probability</a></li></ul></aside><main><div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Maths</a> / Unit 4</div><h1>Unit 4: Vectors and 3D Geometry</h1><div class="weight"><b>Marks and focus:</b> 14 marks (syllabus map in your source).</div><section class="notes"><h4>Syllabus topics covered (from your source, Unit IV)</h4>
+<ul>
+<li>Vectors: magnitude, unit vectors, direction cosines and ratios <span class="imp tiny blue">Little less important</span> </li>
+<li>Dot and cross products; angle between vectors; projections <span class="imp tiny green">Must learn</span> </li>
+<li>Area of a parallelogram and a triangle using the cross product <span class="imp tiny green">Must learn</span> </li>
+<li>Lines in space: vector and Cartesian forms; angle between lines; skew lines and the shortest distance <span class="imp tiny red">Lesser importance</span> </li>
+<li>Planes: vector and Cartesian forms; distance of a point from a plane; plane through the intersection of two planes <span class="imp tiny red">Lesser importance</span> </li>
+<li>Image of a point in a line or plane <span class="imp tiny blue">Little less important</span> </li>
+</ul>
+<h4>Core concepts</h4>
+<ul>
+<li><strong>Dot product:</strong> a·b = |a||b|cos θ. Zero means perpendicular.</li>
+<li><strong>Cross product:</strong> |a × b| = |a||b|sin θ. Zero means parallel. The area of a parallelogram with adjacent sides a and b is |a × b|.</li>
+<li><strong>Diagonals of a parallelogram:</strong> the area is ½|d₁ × d₂|, where d₁ and d₂ are the diagonal vectors.</li>
+<li><strong>Line:</strong> through (x₁, y₁, z₁) with direction (a, b, c): (x − x₁)/a = (y − y₁)/b = (z − z₁)/c.</li>
+<li><strong>Skew lines:</strong> not parallel and not intersecting. Shortest distance = |(a₂ − a₁)·(b₁ × b₂)| / |b₁ × b₂|.</li>
+<li><strong>Coplanar lines:</strong> (a₂ − a₁)·(b₁ × b₂) = 0.</li>
+<li><strong>Distance of point from plane:</strong> |ax₁ + by₁ + cz₁ − d| / √(a² + b² + c²).</li>
+<li><strong>Image of a point in a line:</strong> find the foot of the perpendicular M, then the image is 2M − P.</li>
+<li><strong>Plane through the intersection of two planes:</strong> P₁ + λP₂ = 0 (use the given point to find λ).</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">a · b = a₁b₁ + a₂b₂ + a₃b₃;  a × b = (a₂b₃ − a₃b₂, a₃b₁ − a₁b₃, a₁b₂ − a₂b₁)
+Area of parallelogram with adjacent sides a, b: |a × b|
+Area with diagonals d₁, d₂: ½|d₁ × d₂|
+Shortest distance between skew lines: |(a₂ − a₁)·(b₁ × b₂)| / |b₁ × b₂|
+Direction cosines: l = a/|a|, m = b/|b|, n = c/|c|</pre>
+<h4>Traps (from your source)</h4>
+<ul>
+<li>✕ Dot and cross products are different. Zero dot product = perpendicular; zero cross product = parallel.</li>
+<li>✕ The shortest distance formula is for skew lines only. Parallel lines need a different formula.</li>
+<li>✕ The image of a point is 2M − P, not M.</li>
+<li>✕ Check the sign of the direction when you write a line in Cartesian form.</li>
+</ul>
+<h4>Worked examples</h4>
+<p><strong>Example 1.</strong> Skew lines in 3D. r = (1 − λ)i + (λ − 2)j + (3 − 2λ)k and r = (μ + 1)i + (2μ − 1)j − (2μ + 1)k. Direction vectors (−1, 1, −2) and (1, 2, −2). Cross product (2, −4, −3). The vector between points (0, 1, −4) gives a dot product of 8. Not coplanar, so skew. Shortest distance = 8/√29.</p>
+<p><strong>Example 2.</strong> Image of A(1, 6, 3) in the line (x)/1 = (y − 1)/2 = (z − 2)/3. The foot M = (1, 3, 5). The image A′ = 2M − A = (1, 0, 7).</p>
+<h4>Method (write this first)</h4>
+<ol>
+<li>Write each line or plane in the standard form and note its direction or normal.</li>
+<li>Use the dot and cross products to decide perpendicular, parallel, coplanar or skew.</li>
+<li>For distances and images, find the foot of the perpendicular first.</li>
+</ol>
+<h4>Practice questions (own, not from a board paper)</h4>
+<p><strong>Q1.</strong> Find the angle between a = (1, 1, 0) and b = (1, 0, 1).</p>
+<ul>
+<li><em>Answer:</em> cos θ = 1/2, so θ = 60°.</li>
+</ul>
+<p><strong>Q2.</strong> Find the distance of (1, 2, 3) from the plane 2x + 2y + z = 9.</p>
+<ul>
+<li><em>Answer:</em> |2 + 4 + 3 − 9| / √9 = 0. The point lies on the plane.</li>
+</ul>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p>Source: official CBSE question papers (cbse.gov.in). 2025 = Set 65/1/1 (80 marks); 2022 = Set 65/1/1 (40 marks). Question text was read from the official PDFs (visually, the 2022 and 2025 PDFs have no text layer). Keys are worked out from the question text and marked "by reasoning"; check them against the printed marking schemes.</p>
+<p><strong>PYQ 4.1 · 2025 · Q2 · 1 M (MCQ).</strong> a = 3i + 2j − k and b = i − j + k. Which is correct? (A) a ∥ b (B) a ⊥ b (C) |b| &gt; |a| (D) |a| = |b|.</p>
+<ul>
+<li><em>Working:</em> a·b = 3 − 2 − 1 = 0.</li>
+<li><em>Answer:</em> <strong>(B).</strong></li>
+</ul>
+<p><strong>PYQ 4.2 · 2025 · Q11 · 1 M (MCQ).</strong> a + b + c = 0, |a| = √37, |b| = 3, |c| = 4. Angle between b and c?  (A) π/6 (B) π/4 (C) π/3 (D) π/2.</p>
+<ul>
+<li><em>Working:</em> |b + c|² = |a|² gives 25 + 2b·c = 37, so b·c = 6 and cos θ = 1/2.</li>
+<li><em>Answer:</em> <strong>(C) π/3.</strong></li>
+</ul>
+<p><strong>PYQ 4.3 · 2025 · Q23 · 2 M.</strong> Diagonals of a parallelogram: a = 2i − j + k, b = i + 3j − k. Find its area.</p>
+<ul>
+<li><em>Working:</em> a × b = (−2, 3, 7); area = ½|a × b| = √62/2.</li>
+<li><em>Answer:</em> <strong>√62 / 2 square units.</strong></li>
+</ul>
+<p><strong>PYQ 4.4 · 2025 · Q25(a) · 3 M.</strong> Kite strings a = 3i + j + 2k and b = 2i − 2j + 4k. Angle between them?</p>
+<ul>
+<li><em>Working:</em> a·b = 12; |a| = √14; |b| = √24; cos θ = 12/√336 = √21/7.</li>
+<li><em>Answer:</em> <strong>θ = cos⁻¹(√21/7), about 49.1°.</strong></li>
+</ul>
+<p><strong>PYQ 4.5 · 2025 · Q25(b) (OR) · 3 M.</strong> Vector of magnitude 21 opposite to AB, with A(2, 1, 3), B(8, −1, 0).</p>
+<ul>
+<li><em>Working:</em> AB = (6, −2, −3), |AB| = 7. Multiply −(AB/7) by 21.</li>
+<li><em>Answer:</em> <strong>−18i + 6j + 9k.</strong></li>
+</ul>
+<p><strong>PYQ 4.6 · 2025 · Q29(a) · 5 M.</strong> Lines r = (1 − λ)i + (λ − 2)j + (3 − 2λ)k and r = (μ + 1)i + (2μ − 1)j − (2μ + 1)k. Show they are skew and find the shortest distance.</p>
+<ul>
+<li><em>Working:</em> b₁ = (−1, 1, −2), b₂ = (1, 2, −2); b₁ × b₂ = (2, −4, −3), |.| = √29; (a₂ − a₁)·(b₁×b₂) = 8.</li>
+<li><em>Answer:</em> <strong>skew; shortest distance 8/√29.</strong></li>
+</ul>
+<p><strong>PYQ 4.7 · 2025 · Q29(b) (OR) · 5 M.</strong> Bowler B(2, 8), wicket-keeper W(6, 12), leg-slip F(12, 18) lie on a line. Ratio in which W divides BF.</p>
+<ul>
+<li><em>Working:</em> W = (mF + nB)/(m+n) gives 6 = (12m + 2n)/(m+n), so 4n = 6m, hence m : n = 2 : 3.</li>
+<li><em>Answer:</em> <strong>BW : WF = 2 : 3.</strong></li>
+</ul>
+<p><strong>PYQ 4.8 · 2025 · Q34(a) · 5 M.</strong> Image A′ of A(1, 6, 3) in the line (x)/1 = (y−1)/2 = (z−2)/3, and the equation of AA′.</p>
+<ul>
+<li><em>Working:</em> foot M = (1, 3, 5); A′ = 2M − A = (1, 0, 7). AA′: x = 1, (y − 6)/(−3) = (z − 3)/2.</li>
+<li><em>Answer:</em> <strong>A′ = (1, 0, 7).</strong></li>
+</ul>
+<p><strong>PYQ 4.9 · 2025 · Q34(b) (OR) · 5 M.</strong> Point P on (x+5)/1 = (y+3)/4 = (z−6)/(−9) at distance 7 from Q(2, 4, −1). Equation of PQ.</p>
+<ul>
+<li><em>Working:</em> P = (−5 + t, −3 + 4t, 6 − 9t); PQ² = 98t² − 196t + 147 = 49 gives t = 1, P = (−4, 1, −3).</li>
+<li><em>Answer:</em> <strong>P = (−4, 1, −3); PQ: (x−2)/6 = (y−4)/3 = (z+1)/2.</strong></li>
+</ul>
+<p><strong>PYQ 4.10 · 2024 · Q25 · 2 M.</strong> In parallelogram ABCD, AB = 2i − 4j + 5k, DB = 3i − 6j + 2k. Find AD and the area.</p>
+<ul>
+<li><em>Working:</em> AD = AB − DB = −i + 2j + 3k. AB × AD = (−22, −11, 0); area √605 = 11√5.</li>
+<li><em>Answer:</em> <strong>AD = −i + 2j + 3k; area 11√5 square units.</strong></li>
+</ul>
+<p><strong>PYQ 4.11 · 2024 · Q24 · 2 M.</strong> If (a + b) ⊥ a and (2a + b) ⊥ b, prove |b| = √2 |a|.</p>
+<ul>
+<li><em>Working:</em> a·b = −|a|²; 2a·b + |b|² = 0 gives |b|² = 2|a|².</li>
+<li><em>Answer:</em> <strong>|b| = √2|a|.</strong> (The root sign is lost in the extract; check the printed paper.)</li>
+</ul>
+<p><strong>PYQ 4.12 · 2024 · Q20 · 1 M (Assertion–Reason).</strong> A: a line cannot be perpendicular to all of the x, y and z axes. R: cos²α + cos²β + cos²γ = 1.</p>
+<ul>
+<li><em>Answer:</em> <strong>(A).</strong></li>
+</ul>
+<p><strong>PYQ 4.13 · 2023 · Q22 · 2 M.</strong> Vectors of magnitude 3√3 collinear with i + j + k.</p>
+<ul>
+<li><em>Answer:</em> <strong>±3(i + j + k).</strong></li>
+</ul>
+<p><strong>PYQ 4.14 · 2023 · Q9 · 1 M (MCQ).</strong> (i − j)·j + (j − i)·k = ? (option letters garbled in the extract).</p>
+<ul>
+<li><em>Working:</em> −1 + 0.</li>
+<li><em>Answer:</em> <strong>−1.</strong></li>
+</ul>
+<p><strong>PYQ 4.15 · 2023 · Q10 · 1 M (MCQ).</strong> a + b = i, a = 2i − 2j + 2k. |b| = ?</p>
+<ul>
+<li><em>Working:</em> b = −i + 2j − 2k; |b| = 3.</li>
+<li><em>Answer:</em> <strong>3, option (b).</strong></li>
+</ul>
+<p><strong>PYQ 4.16 · 2022 · Q2 · 2 M.</strong> PQRS parallelogram: PQ = 3i − 2j + 2k, PS = −i − 2k. Find |PR| and |QS|.</p>
+<ul>
+<li><em>Working:</em> PR = PQ + PS = 2i − 2j, |PR| = 2√2; QS = PS − PQ = −4i + 2j − 4k, |QS| = 6.</li>
+<li><em>Answer:</em> <strong>|PR| = 2√2; |QS| = 6.</strong></li>
+</ul>
+<p><strong>PYQ 4.17 · 2022 · Q6 · 2 M.</strong> λ for which the distance of (2, 1, λ) from 3x + 5y + 4z = 11 is 2√2.</p>
+<ul>
+<li><em>Working:</em> |4λ| / √50 = 2√2 gives |4λ| = 20.</li>
+<li><em>Answer:</em> <strong>λ = ±5.</strong></li>
+</ul>
+<p><strong>PYQ 4.18 · 2022 · Q7(a) · 3 M.</strong> a × b = c × d and a × c = 4b × d. Show (a − 2d) ∥ (2b − c), with a ≠ 2d, c ≠ 2b.</p>
+<ul>
+<li><em>Working:</em> (a − 2d) × (2b − c) = 2(c×d) − 4(b×d) + 4(b×d) − 2(c×d) = 0.</li>
+<li><em>Answer:</em> <strong>the cross product is zero, so the vectors are parallel.</strong></li>
+</ul>
+<p><strong>PYQ 4.19 · 2022 · Q7(b) (OR) · 3 M.</strong> Adjacent sides 2i − 4j − 5k and 2i + 2j + 3k. Unit vectors along the diagonals; area.</p>
+<ul>
+<li><em>Working:</em> a + b = 4i − 2j − 2k, unit (2i − j − k)/√6; a − b = −6j − 8k, unit −(3j + 4k)/5; |a × b| = √404 = 2√101.</li>
+<li><em>Answer:</em> <strong>unit diagonals (2i − j − k)/√6 and −(3j + 4k)/5; area 2√101.</strong></li>
+</ul>
+<p><strong>PYQ 4.20 · 2022 · Q8 · 3 M.</strong> Vector equation of the plane through the intersection of r·(2i + 2j − 3k) = 7 and r·(2i + 5j + 3k) = 9, and through (2, 1, 3).</p>
+<ul>
+<li><em>Working:</em> 9(r·n₁ − 7) + 10(r·n₂ − 9) = 0 passes through (2, 1, 3).</li>
+<li><em>Answer:</em> <strong>r·(38i + 68j + 3k) = 153.</strong></li>
+</ul>
+<p><strong>PYQ 4.21 · 2022 · Q14 (case study, transmission wires) · 2 M each.</strong> l₁: (x+1)/3 = (y−3)/(−2) = (z+2)/(−1); l₂: x/(−1) = (y−7)/3 = (z+7)/(−2).</p>
+<ul>
+<li><em>(i)</em> Coplanar: (a₂ − a₁) = (1, 4, −5), b₁ × b₂ = (7, 7, 7), dot = 0. <strong>Yes, coplanar.</strong></li>
+<li><em>(ii)</em> Intersection: <strong>(2, 1, −3).</strong></li>
+</ul>
+</div>
+<h4>Practice bank (own questions, with answers)</h4>
+<p>These are written for practice. They are not board questions.</p>
+<p><strong>P1.</strong> Find |3i + 4j|.</p>
+<ul>
+<li><em>Answer:</em> 5.</li>
+</ul>
+<p><strong>P2.</strong> Find a·b for a = (1,2,3), b = (4,−5,6).</p>
+<ul>
+<li><em>Answer:</em> 4 − 10 + 18 = 12.</li>
+</ul>
+<p><strong>P3.</strong> Find i × j.</p>
+<ul>
+<li><em>Answer:</em> k.</li>
+</ul>
+<p><strong>P4.</strong> Find the unit vector along (3, 4, 0).</p>
+<ul>
+<li><em>Answer:</em> (3/5, 4/5, 0).</li>
+</ul>
+<p><strong>P5.</strong> Find the angle between (1, 0, 0) and (1, 1, 0).</p>
+<ul>
+<li><em>Answer:</em> 45°.</li>
+</ul>
+<p><strong>P6.</strong> Find the area of the triangle with adjacent sides (1,0,0) and (0,2,0).</p>
+<ul>
+<li><em>Answer:</em> ½ × |(1,0,0) × (0,2,0)| = ½ × 2 = 1.</li>
+</ul>
+<p><strong>P7.</strong> Find the direction cosines of the line through (1,2,3) and (3,2,1).</p>
+<ul>
+<li><em>Answer:</em> Direction (2, 0, −2), so (1/√2, 0, −1/√2).</li>
+</ul>
+<p><strong>P8.</strong> Write the Cartesian equation of the line through (1,2,3) parallel to (2,−1,1).</p>
+<ul>
+<li><em>Answer:</em> (x − 1)/2 = (y − 2)/(−1) = (z − 3)/1.</li>
+</ul>
+<p><strong>P9.</strong> Find the Cartesian equation of the plane through (1,1,1) with normal (1,2,3).</p>
+<ul>
+<li><em>Answer:</em> x + 2y + 3z = 6.</li>
+</ul>
+<p><strong>P10.</strong> Find the distance from the origin to 2x + 3y + 6z = 14.</p>
+<ul>
+<li><em>Answer:</em> 14/7 = 2.</li>
+</ul>
+<p><strong>P11.</strong> Find the angle between the planes x + y = 0 and y + z = 0.</p>
+<ul>
+<li><em>Answer:</em> cos θ = (1·0 + 1·1 + 0·1)/(√2√2) = 1/2, so θ = 60°.</li>
+</ul>
+<p><strong>P12.</strong> Find the distance of (1,2,3) from the x-axis.</p>
+<ul>
+<li><em>Answer:</em> √(2² + 3²) = √13.</li>
+</ul>
+<p><strong>P13.</strong> Find the projection vector of (1,2,2) onto (2,1,0).</p>
+<ul>
+<li><em>Answer:</em> (1,2,2)·(2,1,0) = 4, |(2,1,0)|² = 5, so (4/5)(2,1,0).</li>
+</ul>
+<p><strong>P14.</strong> Find the scalar triple product [i, j, k].</p>
+<ul>
+<li><em>Answer:</em> 1.</li>
+</ul>
+<p><strong>P15.</strong> Find the vector equation of the line through (1,−1,2) and (3,4,−1).</p>
+<ul>
+<li><em>Answer:</em> r = (1,−1,2) + λ(2,5,−3).</li>
+</ul>
+<p><strong>P16.</strong> Are (1,2,3) and (2,4,6) parallel?</p>
+<ul>
+<li><em>Answer:</em> Yes, since (2,4,6) = 2(1,2,3).</li>
+</ul>
+<p><strong>P17.</strong> Find the foot of the perpendicular from the origin to 2x + 3y + 6z = 14.</p>
+<ul>
+<li><em>Answer:</em> (4/7, 6/7, 12/7).</li>
+</ul>
+<p><strong>P18.</strong> Find the equation of the plane through (1,0,0), (0,1,0), (0,0,1).</p>
+<ul>
+<li><em>Answer:</em> x + y + z = 1.</li>
+</ul>
+<p><strong>P19.</strong> Find the angle between the line with direction (1,1,1) and the plane x + y + z = 3.</p>
+<ul>
+<li><em>Answer:</em> sin θ = |n·d|/(|n||d|) = 3/3 = 1, so θ = 90°. The line is perpendicular to the plane.</li>
+</ul>
+<p><strong>P20.</strong> Find the area of the parallelogram with adjacent sides (1,1,0) and (0,1,1).</p>
+<ul>
+<li><em>Answer:</em> |(1,1,0) × (0,1,1)| = |(1,−1,1)| = √3.</li>
+</ul></section></main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

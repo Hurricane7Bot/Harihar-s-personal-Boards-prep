@@ -1,0 +1,167 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ch 3: Current Electricity · Physics</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab on" href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab " href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Physics chapters</div><ul><li><a href="ch01.html" class="">01. Electric Charges and Fields</a></li><li><a href="ch02.html" class="">02. Electrostatic Potential and Capacitance</a></li><li><a href="ch03.html" class="on">03. Current Electricity</a></li><li><a href="ch04.html" class="">04. Moving Charges and Magnetism</a></li><li><a href="ch05.html" class="">05. Magnetism and Matter</a></li><li><a href="ch06.html" class="">06. Electromagnetic Induction</a></li><li><a href="ch07.html" class="">07. Alternating Current</a></li><li><a href="ch08.html" class="">08. Electromagnetic Waves</a></li><li><a href="ch09.html" class="">09. Ray Optics and Optical Instruments</a></li><li><a href="ch10.html" class="">10. Wave Optics</a></li><li><a href="ch11.html" class="">11. Dual Nature of Radiation and Matter</a></li><li><a href="ch12.html" class="">12. Atoms</a></li><li><a href="ch13.html" class="">13. Nuclei</a></li><li><a href="ch14.html" class="">14. Semiconductor Electronics</a></li></ul><div class="sideh">Physics extras</div><ul><li><a href="../physics/quick-revision.html">Quick revision (PPT content)</a></li><li><a href="../physics/front.html">Exam pattern &amp; notes front</a></li><li><a href="../physics/back.html">Notes check &amp; skipped topics</a></li><li><a href="../physics/coverage.html">Syllabus coverage</a></li></ul></aside><main>
+<div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Physics</a> / Chapter 3</div>
+<h1>Chapter 3: Current Electricity</h1>
+<div class="weight"><b>Board weightage:</b> Unit I + II: 16 marks in the 70-mark theory paper (shared with the other chapters in that unit).
+<br><b>Past-paper average:</b> about 6.4 marks per paper for this chapter (boardprep, 8 papers; approximate).</div>
+<section class="notes"><h4>Syllabus topics covered</h4>
+<ul>
+<li><span class="imp tiny green">Must learn</span> Electric current, drift velocity, mobility, Ohm's law and its limitations</li>
+<li><span class="imp tiny blue">Little less important</span> Resistivity and conductivity; temperature dependence of resistance</li>
+<li><span class="imp tiny blue">Little less important</span> Electrical energy and power; Joule's law of heating</li>
+<li><span class="imp tiny green">Must learn</span> Combination of cells (EMF, internal resistance; series and parallel)</li>
+<li><span class="imp tiny green">Must learn</span> Kirchhoff's laws and their application to Wheatstone bridge</li>
+<li><span class="imp tiny green">Must learn</span> Meter bridge and potentiometer (measurement of EMF and internal resistance)</li>
+</ul>
+<h4>Core concepts (NCERT wording)</h4>
+<ul>
+<li><strong>Electric current</strong> is the rate of flow of charge: I = dQ/dt, SI unit ampere.</li>
+<li><strong>Drift velocity</strong> v_d is the average velocity of free electrons in a conductor under an electric field. It is very small (about 10⁻⁴ m/s).</li>
+<li><strong>Ohm's law:</strong> at constant temperature, the current through a conductor is proportional to the potential difference across it. V = IR.</li>
+<li><strong>Resistivity</strong> ρ depends on material and temperature, not on dimensions. Metals: ρ increases with temperature; semiconductors: ρ decreases.</li>
+<li><strong>EMF</strong> of a cell is the potential difference across its terminals when no current is drawn. Terminal voltage V = ε − Ir when current I is drawn.</li>
+<li><strong>Kirchhoff's current law (junction rule):</strong> total current entering a junction equals total current leaving it (charge conservation).</li>
+<li><strong>Kirchhoff's voltage law (loop rule):</strong> the algebraic sum of potential differences around a closed loop is zero (energy conservation), ΣIR = Σε.</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">I = neAv_d ;  v_d = I/(neA) ;  R = ρl/A ;  ρ = m/(ne²τ)
+R_t = R₀[1 + α(t − t₀)] ;  α is the temperature coefficient
+P = VI = I²R = V²/R ;  Joule heat H = I²Rt
+V = ε − Ir ;  short-circuit current I = ε/r
+Series: R = ΣRᵢ ;  Parallel: 1/R = Σ1/Rᵢ
+Wheatstone bridge balanced: R₁/R₂ = R₃/R₄
+Meter bridge: R/S = l₁/l₂ (balanced, l₁ and l₂ measured from the same end)
+Potentiometer: ε₁/ε₂ = l₁/l₂ ;  internal resistance r = R(l₁/l₂ − 1) (l₁ = balance length without shunt, l₂ = with shunt R)
+Ammeter shunt: S = I_g·G/(I − I_g) ;  voltmeter series resistance: R = V/I_g − G</pre>
+<h4 class="deriv">Derivation 1: Drift velocity and Ohm's law</h4>
+<ol>
+<li>Let n = free electrons per unit volume, A = cross-section, e = charge, v_d = drift speed.</li>
+<li>Charge crossing a section in time t: Q = n·A·v_d·t·e. So I = neAv_d.</li>
+<li>Field E = V/l. Force on electron = eE; acceleration between collisions is eE/m; mean relaxation time τ gives v_d = eEτ/m.</li>
+<li>J = I/A = (ne²τ/m)E = σE, so ρ = m/(ne²τ), giving V = IR with R = ρl/A.</li>
+</ol>
+<h4 class="deriv">Derivation 2: Internal resistance of a cell</h4>
+<ol>
+<li>A cell of EMF ε and internal resistance r drives current I through an external resistance R.</li>
+<li>Kirchhoff loop: ε = I(R + r), so V_terminal = IR = ε − Ir.</li>
+<li>Under short circuit (R = 0): I_sc = ε/r.</li>
+</ol>
+<h4 class="diagrams">Diagrams (figures, and what to draw in the exam)</h4>
+<figure><img src="../img/ch03_wheatstone.png" alt="Wheatstone bridge at balance"><figcaption>Wheatstone bridge at balance</figcaption></figure>
+<figure><img src="../img/ch03_potentiometer.png" alt="Potentiometer circuit"><figcaption>Potentiometer circuit</figcaption></figure>
+<ul>
+<li>Wheatstone bridge with galvanometer in the middle arm; label R₁, R₂, R₃, R₄, G, battery.</li>
+<li>Meter bridge: resistor R and unknown X, jockey, null point, l₁ and l₂ marked.</li>
+<li>Potentiometer circuit: driver cell, wire AB, test cell, galvanometer, jockey.</li>
+<li>Loop circuit for Kirchhoff with arrows on each branch.</li>
+</ul>
+<h4>Solved examples</h4>
+<div class="hw">
+<p><strong>Example 1.</strong> Copper wire, I = 2 A, n = 8.5 × 10²⁸ m⁻³, A = 1 mm². Find v_d.</p>
+<ul>
+<li>v_d = I/(neA) = 2/(8.5×10²⁸ × 1.6×10⁻¹⁹ × 10⁻⁶) ≈ 1.5 × 10⁻⁴ m/s.</li>
+</ul>
+<p><strong>Example 2.</strong> Potentiometer: l = 80 cm for the cell alone; 40 cm with a 5 Ω shunt across it. Find r.</p>
+<ul>
+<li>r = R(l₁/l₂ − 1) = 5 × (80/40 − 1) = 5 Ω.</li>
+</ul>
+<p><strong>Example 3.</strong> Wheatstone bridge: P = 10 Ω, Q = 15 Ω, R = 6 Ω. Find S for balance.</p>
+<ul>
+<li>P/Q = R/S → S = QR/P = 15 × 6/10 = 9 Ω.</li>
+</ul>
+</div>
+<h4>Exam practice (board format)</h4>
+<div class="hw">
+<p><strong>Q1. [1 M] Balanced Wheatstone bridge: galvanometer current.</strong></p>
+<ul>
+<li><em>Answer:</em> <strong>(b) zero</strong> (no potential difference across the galvanometer).</li>
+</ul>
+<p><strong>Q2. [2 M] Why a potentiometer is preferred to a voltmeter for measuring EMF.</strong></p>
+<ul>
+<li><em>Reason:</em> a voltmeter draws current, so its reading is the terminal voltage V = E − Ir, which is less than E. A potentiometer draws no current at balance, so it reads the true EMF.</li>
+<li><em>Answer:</em> <strong>it draws no current at balance, so it measures E.</strong></li>
+</ul>
+<p><strong>Q3. [3 M] Cell: E = 2 V, r = 0.5 Ω, load R = 3.5 Ω. Find I and terminal voltage.</strong></p>
+<ul>
+<li><em>Formula:</em> I = E/(R + r); V = IR.</li>
+<li><em>Solution:</em> I = 2/(3.5 + 0.5) = 0.5 A; V = 0.5 × 3.5 = 1.75 V.</li>
+<li><em>Answer:</em> <strong>I = 0.5 A; V = 1.75 V.</strong></li>
+</ul>
+<p><strong>Q4. [3 M] Convert a galvanometer (resistance G, full-scale current I_g).</strong></p>
+<ul>
+<li><em>Ammeter (range I):</em> shunt S in parallel. Shunt carries I − I_g; so S = I_g G/(I − I_g).</li>
+<li><em>Voltmeter (range V):</em> series R. Total resistance V/I_g, so R = V/I_g − G.</li>
+<li><em>Answer:</em> <strong>shunt S = I_g G/(I − I_g) for an ammeter; series R = V/I_g − G for a voltmeter.</strong></li>
+</ul>
+<p><strong>Q5. [5 M] Kirchhoff's laws; currents in a two-loop network.</strong></p>
+<ul>
+<li><em>Junction rule:</em> Σ I (in) = Σ I (out), from charge conservation.</li>
+<li><em>Loop rule:</em> Σ EMF = Σ IR around a closed loop, from energy conservation.</li>
+<li><em>Method:</em> label each branch current; write one junction equation and one loop equation per independent loop; solve the simultaneous equations.</li>
+<li><em>Source:</em> the notes' 5 M question has no numbers in the notes. The closest paper question is 2022 Set 55/1/1 Q34 (case study, 4 M). Its circuit figure is not in our text file, so only the scheme's working is shown here.</li>
+<li><em>Loop abgha (scheme):</em> −6 + 10I₂ + I₁ = 0 → I₁ + 10I₂ = 6 (i)</li>
+<li><em>Loop acfha (scheme):</em> −6 + 10(I₁ − I₂) + I₁ = 0 → 11I₁ − 10I₂ = 6 (ii)</li>
+<li><em>Solve:</em> (i) + (ii): 12I₁ = 12 → <strong>I₁ = 1 A</strong>; then I₂ = 0.5 A.</li>
+<li><em>Use:</em> current through arm bg = 0.5 A; V across R₃ = (I₁ − I₂)R₃ = 0.5 × 5 = 2.5 V.</li>
+<li>⚠️ <strong>CHECK THIS:</strong> the circuit diagram is not in our text, so the resistor values (10 Ω, 5 Ω) are taken from the scheme's working, not from the figure. Check the figure in the paper before relying on them.</li>
+<li><em>Answer:</em> <strong>I₁ = 1 A; I_bg = 0.5 A; V_R₃ = 2.5 V.</strong></li>
+</ul>
+</div>
+<h4>Topper section (100/100)</h4>
+<ul>
+<li><strong>Keywords:</strong> "rate of flow of charge", "drift", "constant temperature", "junction (charge conservation)", "loop (energy conservation)", "null point", "no current through galvanometer".</li>
+<li><strong>Trap:</strong> terminal voltage &lt; EMF under load; terminal voltage = EMF only on open circuit.</li>
+<li><strong>Trap:</strong> series — R adds, I same; parallel — 1/R adds, V same. Never mix them.</li>
+<li><strong>Trap:</strong> meter bridge — l₁ and l₂ must be measured from the same end of the wire.</li>
+<li><strong>Trap:</strong> ammeter shunt is in parallel and low; voltmeter resistance is in series and high.</li>
+<li><strong>Trap:</strong> drift velocity is tiny (mm/s), but the electric field spreads at near light speed; the bulb lights instantly.</li>
+<li><strong>Units:</strong> resistivity in Ω·m; check whether lengths are in cm (meter bridge) or m (formulas).</li>
+<li><strong>Shortcut:</strong> a balanced bridge means no current through the middle arm, so you can remove it mentally.</li>
+<li><strong>Kirchhoff marks:</strong> label currents with arrows; state the sign convention; write each loop equation; solve simultaneous equations; say "negative sign means actual direction is opposite".</li>
+</ul>
+<hr><h3 class="added">Added: short syllabus topics</h3><p><strong>Mobility of charge carriers.</strong> Drift velocity is v_d = μE, where μ = v_d/E = eτ/m is the mobility. Its SI unit is m² V⁻¹ s⁻¹. A larger τ (time between collisions) means higher mobility and higher conductivity.</p></section>
+<section class="pyq"><h2 class="pyqh">Previous Year Questions (PYQ) for this chapter, with year</h2>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p><strong>PYQ 3.1 · 2023 · Q3 · 1 M.</strong> Open-circuit EMF 8 V. Terminal voltage 4 V when 4 A is drawn. Find the internal resistance.</p>
+<ul>
+<li><em>Formula:</em> V = E − Ir → 4 = 8 − 4r → r = 1 Ω.</li>
+<li><em>Answer:</em> <strong>(d) 1 Ω.</strong></li>
+</ul>
+<p><strong>PYQ 3.2 · 2024 · Q17 · 1 M.</strong> Silver wire: R₂₀ doubles at a temperature T; α = 4.0 × 10⁻³ K⁻¹ at 20 °C. Find T.</p>
+<ul>
+<li><em>Formula:</em> R = R₂₀[1 + α(T − 20)] → 2 = 1 + 4.0 × 10⁻³ (T − 20).</li>
+<li><em>Solution:</em> T − 20 = 250 → T = 270 °C (≈ 543 K).</li>
+<li><em>Answer:</em> <strong>≈ 270 °C.</strong></li>
+</ul>
+<p><strong>PYQ 3.3 · 2024 · Q23(a) · 2 M.</strong> Current density: is it a scalar or vector? Show that j = σE.</p>
+<ul>
+<li><em>Answer:</em> <strong>vector</strong> (it has direction along the drift of positive carriers).</li>
+<li><em>Derivation:</em> v_d = eEτ/m; j = nev_d = (ne²τ/m)E = σE, with σ = ne²τ/m.</li>
+</ul>
+<p><strong>PYQ 3.4 · 2024 · Q23 OR(b) · 2 M.</strong> Balance condition of the Wheatstone bridge.</p>
+<ul>
+<li><em>Derivation:</em> at balance V_B = V_D, so the potential drops across the arms are equal.</li>
+<li><em>Answer:</em> <strong>R₂/R₁ = R₄/R₃</strong> (equivalently R₁R₄ = R₂R₃).</li>
+</ul>
+<p><strong>PYQ 3.5 · 2026 · Q20 · unverified.</strong> Order of the drift velocity; current in terms of v_d.</p>
+<ul>
+<li><em>Answer:</em> <strong>v_d ≈ 10⁻⁴ m/s</strong> (order); <strong>I = neAv_d.</strong></li>
+</ul>
+<p><strong>PYQ 3.6 · 2026 · Q22 OR(a) · unverified.</strong> Condition of balance.</p>
+<ul>
+<li><em>Answer:</em> <strong>R₂/R₁ = R₄/R₃</strong> (no current in the galvanometer).</li>
+</ul>
+<p><strong>PYQ 3.7 · 2026 · Q31 OR(a)(b) · unverified.</strong> Two cells E and 3E, each with r = R, in parallel, across a load 2R.</p>
+<ul>
+<li><em>Equivalent EMF:</em> E_eq = (E·R + 3E·R)/(R + R) = 2E.</li>
+<li><em>Equivalent resistance:</em> r_eq = R·R/(R + R) = R/2.</li>
+<li><em>Current:</em> I = E_eq/(r_eq + 2R) = 2E/(2.5R) = <strong>0.8E/R.</strong></li>
+</ul>
+</div></section>
+<div class="pager"><a href="ch02.html">← Ch 2</a><a href="ch04.html">Ch 4 →</a></div>
+</main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

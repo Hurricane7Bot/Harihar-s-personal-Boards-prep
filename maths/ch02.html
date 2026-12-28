@@ -1,0 +1,473 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maths · Ch 2 Algebra</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab " href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab on" href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Maths units</div><ul><li><a href="ch01.html">Unit 1. Relations and Functions</a></li><li><a href="ch02.html" class="on">Unit 2. Algebra</a></li><li><a href="ch03.html">Unit 3. Calculus</a></li><li><a href="ch04.html">Unit 4. Vectors and 3D Geometry</a></li><li><a href="ch05.html">Unit 5. Linear Programming</a></li><li><a href="ch06.html">Unit 6. Probability</a></li></ul></aside><main><div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Maths</a> / Unit 2</div><h1>Unit 2: Algebra</h1><div class="weight"><b>Marks and focus:</b> 10 marks (syllabus map in your source).</div><section class="notes"><h4>Syllabus topics covered (from your source, Unit II)</h4>
+<ul>
+<li>Matrix operations, transpose, symmetric and skew-symmetric matrices <span class="imp tiny blue">Little less important</span> </li>
+<li>Determinants: properties, cofactors, expansion <span class="imp tiny green">Must learn</span> </li>
+<li>Adjoint and inverse of a matrix; |A⁻¹| = 1/|A| <span class="imp tiny green">Must learn</span> </li>
+<li>Solving systems of linear equations by the matrix method <span class="imp tiny red">Lesser importance</span> </li>
+<li>Consistency and special matrices (scalar, identity, invertible) <span class="imp tiny blue">Little less important</span> </li>
+</ul>
+<h4>Core concepts</h4>
+<ul>
+<li><strong>AB ≠ BA</strong> in general. AB = AC does not give B = C unless A is invertible.</li>
+<li><strong>Inverse:</strong> A⁻¹ = adj(A)/|A|, and only when |A| ≠ 0. Adj(A)·A = |A|·I.</li>
+<li><strong>Inverse on the correct side:</strong> AX = B ⇒ X = A⁻¹B. XA = B ⇒ X = BA⁻¹.</li>
+<li><strong>Transpose of a product reverses order:</strong> (ABC)ᵀ = CᵀBᵀAᵀ.</li>
+<li><strong>Scalar multiples of determinants:</strong> |kA| = kⁿ|A| for an n×n matrix. Not k|A|.</li>
+<li><strong>Row operations:</strong> R₂ ← R₂ + cR₁ does not change the determinant. Scaling a row multiplies it.</li>
+<li><strong>Skew-symmetric:</strong> diagonal entries are 0. Use this to find unknowns quickly.</li>
+<li><strong>Matrix method for systems:</strong> AX = B ⇒ X = A⁻¹B, with |A| ≠ 0 for a unique solution.</li>
+<li><strong>Shortcuts:</strong> two proportional rows give det = 0. For 2×2, A⁻¹ = (1/|A|)·[[d, −b], [−c, a]]. Also trace(AB) = trace(BA).</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">A⁻¹ = adj(A) / |A|;  |A⁻¹| = 1/|A|;  adj(kA) = kⁿ⁻¹ adj(A)
+|kA| = kⁿ|A|;  (AB)⁻¹ = B⁻¹A⁻¹;  (A⁻¹)⁻¹ = A
+Skew-symmetric: Aᵀ = −A ⇒ diagonal entries are 0</pre>
+<h4>Traps (from your source)</h4>
+<ul>
+<li>✕ AB = AC does not imply B = C.</li>
+<li>✕ Inverse on the wrong side: AX = B gives X = A⁻¹B, not BA⁻¹.</li>
+<li>✕ Check |A| ≠ 0 before you compute an adjugate or inverse.</li>
+<li>✕ |kA| = kⁿ|A|, not k|A|. For a 3×3 matrix, |2A| = 8|A|.</li>
+<li>✕ Cofactor signs follow the checkerboard (−1)^(i+j).</li>
+<li>✕ (A + B)⁻¹ ≠ A⁻¹ + B⁻¹ in general.</li>
+</ul>
+<h4>Worked examples</h4>
+<p><strong>Example 1.</strong> |4 adj A| for a 2×2 matrix A with |A| = 4. Since n = 2: |4 adj A| = 4²·|adj A| = 16·|A|^(n−1) = 16·4 = 64.</p>
+<p><strong>Example 2.</strong> Solve x − 2y = 10, 2x − y − z = 8, −2y + z = 7 with A = [[1, −2, 0], [2, −1, −1], [0, −2, 1]]. Use X = A⁻¹B. (Check the answer by substitution.)</p>
+<h4>Method (write this first)</h4>
+<ol>
+<li>Find |A|. If it is 0, the inverse does not exist.</li>
+<li>Find the cofactor matrix, transpose it to get adj(A), then divide by |A|.</li>
+<li>Multiply by B on the correct side to get X.</li>
+</ol>
+<h4>Practice questions (own, not from a board paper)</h4>
+<p><strong>Q1.</strong> If A = [[2, 1], [1, 1]], find A⁻¹.</p>
+<ul>
+<li><em>Answer:</em> A⁻¹ = [[1, −1], [−1, 2]] (since |A| = 1).</li>
+</ul>
+<p><strong>Q2.</strong> If A is a 3×3 matrix with |A| = 5, find |3A|.</p>
+<ul>
+<li><em>Answer:</em> |3A| = 3³·5 = 135.</li>
+</ul>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p>Source: official CBSE question papers (cbse.gov.in). 2025 = Set 65/1/1 (80 marks); 2022 = Set 65/1/1 (40 marks). Question text was read from the official PDFs (visually, the 2022 and 2025 PDFs have no text layer). Keys are worked out from the question text and marked "by reasoning"; check them against the printed marking schemes.</p>
+<p><strong>PYQ 2.1 · 2025 · Q1 · 1 M (MCQ).</strong> If A = diag(−1, 1, 1) (rows [−1 0 0],[0 1 0],[0 0 1]), A⁻¹ is: (A) diag(−1,−1,−1) (B) [1 0 0; 0 −1 0; 0 0 −1] (C) [−1 0 0; 0 −1 0; 0 0 1] (D) [−1 0 0; 0 1 0; 0 0 1].</p>
+<ul>
+<li><em>Answer:</em> <strong>(D).</strong> A is its own inverse.</li>
+</ul>
+<p><strong>PYQ 2.2 · 2025 · Q6 · 1 M (MCQ).</strong> A is 2×2 with det A = 4. det(4 adj A) = ?  (A) 16 (B) 64 (C) 256 (D) 512.</p>
+<ul>
+<li><em>Working:</em> |4 adj A| = 4²·|adj A| = 16·4 = 64.</li>
+<li><em>Answer:</em> <strong>(B) 64.</strong></li>
+</ul>
+<p><strong>PYQ 2.3 · 2025 · Q9 · 1 M (MCQ).</strong> A = [1 −2 −1; 0 4 −1; −3 2 1] (3×3), B = [−2; −5; −7] (3×1), C = [9 8 7] (1×3). Which products are defined? (A) only AB (B) only AC (C) only BA (D) all of AB, AC, BA.</p>
+<ul>
+<li><em>Working:</em> AB: 3×3 · 3×1 is defined. AC: 3×3 · 1×3 is not. BA: 3×1 · 3×3 is not.</li>
+<li><em>Answer:</em> <strong>(A) only AB.</strong></li>
+</ul>
+<p><strong>PYQ 2.4 · 2025 · Q13 · 1 M (MCQ).</strong> A = [7 0 x; 0 7 0; 0 0 y] is a scalar matrix. y^x = ?  (A) 0 (B) 1 (C) 7 (D) ±7.</p>
+<ul>
+<li><em>Working:</em> scalar needs x = 0 and y = 7; 7⁰ = 1.</li>
+<li><em>Answer:</em> <strong>(B) 1.</strong></li>
+</ul>
+<p><strong>PYQ 2.5 · 2025 · Q15 · 1 M (MCQ).</strong> A and B are invertible. Which is NOT correct? (A) (A+B)⁻¹ = B⁻¹ + A⁻¹ (B) (AB)⁻¹ = B⁻¹A⁻¹ (C) adj A = |A|A⁻¹ (D) |A|⁻¹ = |A⁻¹|.</p>
+<ul>
+<li><em>Answer:</em> <strong>(A).</strong> Inverse does not distribute over addition.</li>
+</ul>
+<p><strong>PYQ 2.6 · 2025 · Q35 · 5 M · matrix method.</strong> Students in Sports (S), Music (M), Drama (D): S = M + D; M = S/2 + 20; S + M + D = 180.</p>
+<ul>
+<li><em>Working:</em> S = 90, M = 65, D = 25. Check: 90 = 65 + 25; 65 = 45 + 20; total 180.</li>
+<li><em>Answer:</em> <strong>Sports 90, Music 65, Drama 25.</strong></li>
+</ul>
+<p><strong>PYQ 2.7 · 2022 · (none in this unit).</strong> The 2022 paper's Algebra content is not in the printed questions.</p>
+</div>
+<h4>Practice bank (own questions, with answers)</h4>
+<p>These are written for practice. They are not board questions.</p>
+<p><strong>P1.</strong> If A = [[2,1],[1,1]], find A⁻¹.</p>
+<ul>
+<li><em>Answer:</em> A⁻¹ = [[1,−1],[−1,2]] (since |A| = 1).</li>
+</ul>
+<p><strong>P2.</strong> Find det of [[1,2],[3,4]].</p>
+<ul>
+<li><em>Answer:</em> −2.</li>
+</ul>
+<p><strong>P3.</strong> Write B = [[0,2],[−2,0]] as symmetric or skew-symmetric.</p>
+<ul>
+<li><em>Answer:</em> Skew-symmetric (Bᵀ = −B, and the diagonal is 0).</li>
+</ul>
+<p><strong>P4.</strong> Solve x + y = 5, 2x − y = 1 by the matrix method.</p>
+<ul>
+<li><em>Answer:</em> x = 2, y = 3.</li>
+</ul>
+<p><strong>P5.</strong> Find det [[1,2,3],[2,4,6],[1,0,1]].</p>
+<ul>
+<li><em>Answer:</em> 0, since row 2 = 2 × row 1.</li>
+</ul>
+<p><strong>P6.</strong> Find adj A for A = [[1,2],[3,4]].</p>
+<ul>
+<li><em>Answer:</em> adj A = [[4,−2],[−3,1]].</li>
+</ul>
+<p><strong>P7.</strong> If A and B are 2×2 with |A| = 2 and |B| = 3, find |AB|.</p>
+<ul>
+<li><em>Answer:</em> |AB| = |A||B| = 6.</li>
+</ul>
+<p><strong>P8.</strong> If A = [[1,2],[3,4]], find trace(A) and check trace(AB) = trace(BA) for B = I.</p>
+<ul>
+<li><em>Answer:</em> trace(A) = 5; with B = I, both traces are 5.</li>
+</ul>
+<p><strong>P9.</strong> Find the cofactor C₁₂ of A = [[1,2],[3,4]].</p>
+<ul>
+<li><em>Answer:</em> C₁₂ = (−1)^(1+2) × 3 = −3.</li>
+</ul>
+<p><strong>P10.</strong> Solve x − y = 1, x + y = 3 by Cramer's rule.</p>
+<ul>
+<li><em>Answer:</em> x = 2, y = 1.</li>
+</ul>
+<p><strong>P11.</strong> Find the inverse of [[3,4],[5,7]].</p>
+<ul>
+<li><em>Answer:</em> det = 1, so inverse = [[7,−4],[−5,3]].</li>
+</ul>
+<p><strong>P12.</strong> If A is 3×3 with |A| = 3, find |2A|.</p>
+<ul>
+<li><em>Answer:</em> 2³ × 3 = 24.</li>
+</ul>
+<p><strong>P13.</strong> Does [[1,2],[2,4]] have an inverse?</p>
+<ul>
+<li><em>Answer:</em> No. det = 0.</li>
+</ul>
+<p><strong>P14.</strong> Solve 2x + 3y = 12 and x − y = 1.</p>
+<ul>
+<li><em>Answer:</em> x = 3, y = 2.</li>
+</ul>
+<p><strong>P15.</strong> Show that (AB)⁻¹ = B⁻¹A⁻¹ for A = [[1,0],[1,1]] and B = [[2,0],[0,1]].</p>
+<ul>
+<li><em>Answer:</em> A⁻¹ = [[1,0],[−1,1]], B⁻¹ = [[1/2,0],[0,1]]. B⁻¹A⁻¹ = [[1/2,0],[−1,1]]. AB = [[2,0],[2,1]], whose inverse is [[1/2,0],[−1,1]]. Equal.</li>
+</ul>
+<p><strong>P16.</strong> Find X with AX = B for A = [[1,0],[1,1]] and B = [[2],[3]].</p>
+<ul>
+<li><em>Answer:</em> X = A⁻¹B = [[2],[1]].</li>
+</ul>
+<p><strong>P17.</strong> For x + 2y = 3 and 2x + 4y = 6, what can you say about the solutions?</p>
+<ul>
+<li><em>Answer:</em> D = 0 and the equations are the same line, so there are infinitely many solutions.</li>
+</ul>
+<p><strong>P18.</strong> Find det(kI₃).</p>
+<ul>
+<li><em>Answer:</em> k³.</li>
+</ul>
+<p><strong>P19.</strong> Find the matrix product of [[1,2]] and [[3],[4]].</p>
+<ul>
+<li><em>Answer:</em> [11] (a 1×1 matrix).</li>
+</ul>
+<p><strong>P20.</strong> For a skew-symmetric matrix A of order 3, what is |A|?</p>
+<ul>
+<li><em>Answer:</em> |A| = 0 (odd-order skew-symmetric matrices have zero determinant).</li>
+</ul>
+<p><strong>P21.</strong> Find A⁻¹ for A = diag(2, 4).</p>
+<ul>
+<li><em>Answer:</em> diag(1/2, 1/4).</li>
+</ul></section><section class="video-notes"><h3>Video notes: Matrices, Determinants and Matrix Method (Book 1 one-shot)</h3>
+<p><strong>Source:</strong> Deepak Sir, Class 12 Maths Book 1 one-shot (NCERT Wallah, YouTube nbruaXpyTjk), chunks 0-50. Items marked Not verified come from garbled transcript fragments or general knowledge and must be checked before use.</p>
+<h4>6. Matrices (chunks 18-22)</h4>
+<h4>Basics</h4>
+<ul>
+<li>A matrix has rows and columns. Order m x n means m rows and n columns. Total number of elements = m x n.</li>
+</ul>
+<ul>
+<li>Address a_ij: row i, column j. Example: a_23 = element in row 2, column 3.</li>
+</ul>
+<ul>
+<li><strong>Count of possible orders for 36 elements:</strong> the orders are the factor pairs of 36: (1,36), (2,18), (3,12), (4,9), (6,6), (9,4), (12,3), (18,2), (36,1). That is <strong>9 orders</strong> (option D).</li>
+</ul>
+<h4>Types of matrix</h4>
+<ul>
+<li><strong>Row matrix:</strong> 1 x n. <strong>Column matrix:</strong> m x 1.</li>
+</ul>
+<ul>
+<li><strong>Zero (null) matrix:</strong> all elements 0; any order; need not be square.</li>
+</ul>
+<ul>
+<li><strong>Square matrix:</strong> rows = columns (n x n).</li>
+</ul>
+<ul>
+<li><strong>Rectangular matrix:</strong> rows != columns.</li>
+</ul>
+<ul>
+<li><strong>Diagonal matrix:</strong> square, all non-diagonal elements are 0 (diagonal entries may or may not be 0).</li>
+</ul>
+<ul>
+<li><strong>Scalar matrix:</strong> diagonal matrix with all diagonal entries equal.</li>
+</ul>
+<ul>
+<li><strong>Identity matrix I:</strong> scalar matrix with all diagonal entries 1.</li>
+</ul>
+<ul>
+<li><strong>Equal matrices:</strong> same order AND every corresponding element equal.</li>
+</ul>
+<ul>
+<li><strong>Scalar MCQ (lecturer):</strong> for a scalar matrix, all diagonal entries equal and all non-diagonal entries 0. The lecturer's answer: option 2 (value of y^x = 1, so x = 0 makes the off-diagonal zero; re-check the matrix in the transcript before publishing).</li>
+</ul>
+<h4>Constructing a matrix from a rule</h4>
+<ul>
+<li>Example: a_ij = (1/2) |-3i + j| for a 2 x 2 matrix:</li>
+<ul>
+<li>a_11 = (1/2)|-2| = 1; a_12 = (1/2)|-1| = 1/2; a_21 = (1/2)|-5| = 5/2; a_22 = (1/2)|-4| = 2.</li>
+</ul>
+<ul>
+<li>So A = [[1, 1/2], [5/2, 2]].</li>
+</ul>
+</ul>
+<h4>Equal matrices: worked MCQ</h4>
+<ul>
+<li>If [[24/x + 24/y, ...]] = [[6, ...]] style equality with x + y = 6 and xy = 8: 24/x + 24/y = 24(x + y)/(xy) = 24 x 6 / 8 = <strong>18</strong> (option D).</li>
+</ul>
+<h4>Transpose</h4>
+<ul>
+<li>A^T: rows of A become columns of A^T.</li>
+</ul>
+<ul>
+<li>(A^T)^T = A.</li>
+</ul>
+<ul>
+<li><strong>Symmetric:</strong> A^T = A (square matrices only).</li>
+</ul>
+<ul>
+<li><strong>Skew-symmetric:</strong> A^T = -A. Diagonal entries of a skew-symmetric matrix are 0.</li>
+</ul>
+<ul>
+<li><strong>Decomposition theorem:</strong> every square matrix A = (1/2)(A + A^T) + (1/2)(A - A^T). First part symmetric; second part skew-symmetric.</li>
+</ul>
+<ul>
+<li>Worked example (lecturer): a matrix whose transpose is its negative, e.g. [[0, 5, 12],[-5, 0, ... ]]: lecturer shows (A^T = -A) gives a skew-symmetric matrix.</li>
+</ul>
+<h4>Alpha equation (lecturer's 1-mark pattern)</h4>
+<ul>
+<li>A = [[cos alpha, -sin alpha], [sin alpha, cos alpha]].</li>
+</ul>
+<ul>
+<li>A + A^T = [[2 cos alpha, 0], [0, 2 cos alpha]].</li>
+</ul>
+<ul>
+<li>If A + A^T = I, then 2 cos alpha = 1, cos alpha = 1/2, so <strong>alpha = pi/3</strong> (option 2).</li>
+</ul>
+<h4>Matrix multiplication</h4>
+<ul>
+<li>AB is defined only when the number of columns of A = number of rows of B.</li>
+</ul>
+<ul>
+<li>Order rule: (m x n)(n x p) = m x p.</li>
+<ul>
+<li>Example: (3 x 2) times (2 x 4) gives (3 x 4). But (3 x 2) times (4 x 3) is NOT defined.</li>
+</ul>
+</ul>
+<ul>
+<li>Multiplication is NOT commutative: AB != BA in general.</li>
+</ul>
+<ul>
+<li>AB = 0 does NOT imply A = 0 or B = 0 (two non-zero matrices can multiply to zero).</li>
+</ul>
+<ul>
+<li>Distributive: A(B + C) = AB + AC.</li>
+</ul>
+<ul>
+<li>(AB)^T = B^T A^T; (A^T)^T = A.</li>
+</ul>
+<ul>
+<li><strong>Inverse:</strong> if AB = BA = I, then B = A^(-1) (and A = B^(-1)).</li>
+</ul>
+<h4>Proof (lecturer's functional-equation example)</h4>
+<ul>
+<li>f(x) = [[cos x, -sin x], [sin x, cos x]]. Then f(x) f(y) = f(x + y), using cos x cos y - sin x sin y = cos(x + y) and sin x cos y + cos x sin y = sin(x + y).</li>
+</ul>
+<h4>Not verified (chunks 17-22)</h4>
+<ul>
+<li>tan^(-1) addition formula: lecturer omits the xy &lt; 1 condition.</li>
+</ul>
+<ul>
+<li>Identity proof (tan^(-1) with cos^(-1)): transcript garbled at the middle steps.</li>
+</ul>
+<ul>
+<li>Scalar-matrix MCQ and the skew-symmetric example: exact entries not clean in the transcript.</li>
+</ul>
+<ul>
+<li>Matrix example for a_ij = (1/2)|-3i + j|: formula inferred from the lecturer's computed entries (1, 1/2, 5/2, 2); check the source before publishing.</li>
+</ul>
+<h4>7. Matrix problems and determinants (chunks 23-28)</h4>
+<h4>Matrix algebra MCQs</h4>
+<ul>
+<li><strong>a^2 = I with a = [[alpha, beta],[gamma, -alpha]]:</strong> a^2 = [[alpha^2 + beta gamma, 0],[0, beta gamma + alpha^2]]. Setting a^2 = I gives alpha^2 + beta gamma = 1. Lecturer's answer: option C ("1 - alpha^2 - beta gamma = 0").</li>
+</ul>
+<ul>
+<li><strong>Matrix both symmetric and skew-symmetric:</strong> only the <strong>zero matrix</strong> satisfies both (A^T = A and A^T = -A give A = 0). Lecturer's answer: option 2 (zero matrix).</li>
+</ul>
+<ul>
+<li><strong>(a + b)^2 = a^2 + b^2</strong> (a, b square, same order): expand (a+b)^2 = a^2 + ab + ba + b^2. Holds iff ab + ba = 0, i.e. <strong>ab = -ba</strong>. Lecturer's answer: option B.</li>
+</ul>
+<ul>
+<li><strong>Idempotent check:</strong> if a^2 = a, the lecturer's answer is option 3 (verify from source).</li>
+</ul>
+<ul>
+<li><strong>Solving for x, y, z:</strong> the lecturer compares matrix entries; the entries were partly garbled in the transcript. Method: equate corresponding entries after simplifying. Final values not captured cleanly; re-check before publishing.</li>
+</ul>
+<h4>Determinant basics</h4>
+<ul>
+<li>Determinant is defined only for SQUARE matrices.</li>
+</ul>
+<ul>
+<li>1 x 1: |a| = a. 2 x 2: |[[a, b],[c, d]]| = ad - bc. Example: [[1,2],[3,4]] gives 4 - 6 = -2.</li>
+</ul>
+<ul>
+<li><strong>Singular matrix:</strong> determinant = 0. <strong>Non-singular:</strong> determinant != 0.</li>
+</ul>
+<h4>3 x 3 determinant: expansion</h4>
+<ul>
+<li>Expand along any row or column. Cofactor sign: (-1)^(i+j).</li>
+</ul>
+<ul>
+<li><strong>Minor M_ij:</strong> determinant after deleting row i and column j.</li>
+</ul>
+<ul>
+<li><strong>Cofactor A_ij = (-1)^(i+j) M_ij.</strong></li>
+</ul>
+<ul>
+<li><strong>Determinant = sum over one row (or column) of a_ij x A_ij.</strong> The result is the same whichever row or column is chosen.</li>
+</ul>
+<ul>
+<li><strong>Key property (lecturer, MCQ):</strong> the sum of products of elements of one row with cofactors of a DIFFERENT row (e.g. row 1 elements with row 3 cofactors) is <strong>0</strong>. The same for columns.</li>
+</ul>
+<h4>Area of a triangle and collinearity</h4>
+<ul>
+<li>Area of triangle with vertices (x1, y1), (x2, y2), (x3, y3) = (1/2) |det [[x1, y1, 1],[x2, y2, 1],[x3, y3, 1]]|. Area is taken as positive.</li>
+</ul>
+<ul>
+<li><strong>Collinear points:</strong> the determinant = 0 (area zero). Equation of a line through (1,2) and (3,4): take a general point (x, y); det [[1, 2, 1],[3, 4, 1],[x, y, 1]] = 0 gives the line equation.</li>
+</ul>
+<h4>Adjoint and inverse</h4>
+<ul>
+<li><strong>Adjoint of A (adj A):</strong> transpose of the matrix of cofactors.</li>
+</ul>
+<ul>
+<li><strong>A (adj A) = (adj A) A = |A| I.</strong></li>
+</ul>
+<ul>
+<li><strong>Inverse:</strong> A^(-1) = (1/|A|) adj A, exists only when |A| != 0.</li>
+</ul>
+<ul>
+<li>Quick method used by the lecturer: check determinant first, then cofactor matrix, then transpose.</li>
+</ul>
+<h4>Determinant properties (lecturer's list)</h4>
+<ul>
+<li>|A^T| = |A|.</li>
+</ul>
+<ul>
+<li>|kA| = k^n |A| for an n x n matrix.</li>
+</ul>
+<ul>
+<li>|AB| = |A| |B|.</li>
+</ul>
+<ul>
+<li>|A^(-1)| = 1/|A|.</li>
+</ul>
+<ul>
+<li>|adj A| = |A|^(n - 1). For 3 x 3: |adj A| = |A|^2.</li>
+</ul>
+<ul>
+<li>|A^3| = |A|^3.</li>
+</ul>
+<h4>Worked MCQs (lecturer's answers)</h4>
+<ul>
+<li>Given |A| = 5 for a 3 x 3 matrix A:</li>
+<ul>
+<li>|3A| = 3^3 x 5 = <strong>135</strong> (option).</li>
+</ul>
+<ul>
+<li>|-2 A^T| = (-2)^3 x 5 = <strong>-40</strong>.</li>
+</ul>
+<ul>
+<li>|4 A^(-1)| = 4^3 x (1/5) = <strong>64/5</strong>.</li>
+</ul>
+<ul>
+<li>|adj A| = 5^(3 - 1) = <strong>25</strong>.</li>
+</ul>
+<ul>
+<li>A (adj A) = 5 I (for the 3 x 3 case, scalar matrix 5 I).</li>
+</ul>
+<ul>
+<li>|A^3| = 5^3 = <strong>125</strong>.</li>
+</ul>
+<ul>
+<li>|A^3| and |A|^3 are equal (both 125).</li>
+</ul>
+</ul>
+<ul>
+<li>Sum of products of row 1 elements with cofactors of row 2: 0 (lecturer's example MCQ).</li>
+</ul>
+<h4>Matrix-with-variables MCQ</h4>
+<h4>Lecturer's homework (chunk 25-28)</h4>
+<ul>
+<li>Matrix problem on AB and solving for x, y (2025 pattern): compute AB first, then solve. Exact matrices not captured reliably.</li>
+</ul>
+<h4>Not verified (chunks 23-28)</h4>
+<ul>
+<li>Scalar matrix MCQ for y^x: exact entries garbled.</li>
+</ul>
+<ul>
+<li>Idempotent matrix MCQ answer (option 3) not checked.</li>
+</ul>
+<ul>
+<li>Solve-with-matrix-equation worked numbers not captured cleanly.</li>
+</ul>
+<ul>
+<li>Adjoint worked example (2 x 2 or 3 x 3) was not captured reliably; re-check the source.</li>
+</ul>
+<ul>
+<li>The lecturer's answer to the 2025 A*B equation was not stated clearly.</li>
+</ul>
+<h4>8. Matrix method for linear systems and inverse via matrix equation (chunks 29-30)</h4>
+<ul>
+<li><strong>System AX = B:</strong> write A (coefficients), X (variables), B (constants). Then X = A^(-1) B, provided |A| != 0.</li>
+</ul>
+<ul>
+<li><strong>Worked MCQ (lecturer), method only:</strong> the lecturer forms the coefficient matrix B, computes AB = 8I (so B^(-1) = A/8), then X = B^(-1) C = (1/8) A C.</li>
+<ul>
+<li>The exact matrices read from the transcript do NOT multiply to 8I when checked, so the numerical answer is NOT reported here. Re-check against the source before using numbers.</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Three-equation system (homework from lecture):</strong> x + y + z = 6; y + 3z = 11; x - 2y + z = 0.</li>
+<ul>
+<li>Check solution: x = 1, y = 2, z = 3. Verify: 1+2+3 = 6; 2+9 = 11; 1-4+3 = 0. So the answer is <strong>(x, y, z) = (1, 2, 3)</strong>.</li>
+</ul>
+<ul>
+<li>Method: coefficient matrix A, constant matrix B, X = A^(-1) B.</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Consistency rule (lecturer):</strong> if |A| != 0, the system has a UNIQUE solution.</li>
+<ul>
+<li>If |A| = 0: compute adj(A) B.</li>
+<ul>
+<li>If adj(A) B != 0, the system is INCONSISTENT (no solution).</li>
+</ul>
+<ul>
+<li>If adj(A) B = 0, the system may be consistent or inconsistent (depends on the system); not decided by the determinant alone.</li>
+</ul>
+</ul>
+</ul>
+<ul>
+<li><strong>Inverse from a matrix equation (lecturer's example):</strong> a^3 - 6a^2 + 5a + 11I = 0.</li>
+<ul>
+<li>Factor: a(a^2 - 6a + 5I) = -11I, so a^(-1) = -(1/11)(a^2 - 6a + 5I) = <strong>(1/11)(6a - a^2 - 5I)</strong>.</li>
+</ul>
+<ul>
+<li>Used to avoid computing the inverse directly. The lecturer's hand-computed form is consistent with this.</li>
+</ul>
+</ul>
+</section>
+</main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

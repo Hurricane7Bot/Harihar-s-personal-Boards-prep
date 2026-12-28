@@ -1,0 +1,174 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maths · Ch 5 Linear Programming</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab " href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab on" href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Maths units</div><ul><li><a href="ch01.html">Unit 1. Relations and Functions</a></li><li><a href="ch02.html">Unit 2. Algebra</a></li><li><a href="ch03.html">Unit 3. Calculus</a></li><li><a href="ch04.html">Unit 4. Vectors and 3D Geometry</a></li><li><a href="ch05.html" class="on">Unit 5. Linear Programming</a></li><li><a href="ch06.html">Unit 6. Probability</a></li></ul></aside><main><div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Maths</a> / Unit 5</div><h1>Unit 5: Linear Programming</h1><div class="weight"><b>Marks and focus:</b> 5 marks (syllabus map in your source).</div><section class="notes"><h4>Syllabus topics covered (from your source, Unit V)</h4>
+<ul>
+<li>Formulation: objective function, constraints, feasible region <span class="imp tiny blue">Little less important</span> </li>
+<li>Graphical method: corner points, bounded and unbounded regions <span class="imp tiny green">Must learn</span> </li>
+<li>Maximisation and minimisation; existence of optimal solutions <span class="imp tiny red">Lesser importance</span> </li>
+</ul>
+<h4>Core concepts</h4>
+<ul>
+<li><strong>Feasible region:</strong> the set of points that satisfy every constraint, including x ≥ 0, y ≥ 0.</li>
+<li><strong>Corner point method:</strong> the optimal value (if it exists) occurs at a corner point of the feasible region.</li>
+<li><strong>Bounded region:</strong> both a maximum and a minimum exist.</li>
+<li><strong>Unbounded region:</strong> the maximum or minimum may not exist. Check the direction in which Z keeps increasing or decreasing.</li>
+<li><strong>Test:</strong> evaluate Z at every corner point. If the region is unbounded, also check the direction of the unbounded ray.</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">Z = ax + by is evaluated at each corner point.
+If the region is bounded: max and min both exist.</pre>
+<h4>Traps (from your source)</h4>
+<ul>
+<li>✕ A corner point being a maximum does not mean the region is bounded.</li>
+<li>✕ Check the inequality direction when you shade the feasible region.</li>
+<li>✕ Include x ≥ 0 and y ≥ 0 in the constraints.</li>
+</ul>
+<h4>Worked example</h4>
+<p><strong>Example 1.</strong> Corner points (2, 72), (15, 20), (40, 15) of a feasible region, and Z = 18x + 9y. Values: Z(2, 72) = 684; Z(15, 20) = 450; Z(40, 15) = 855. Maximum at (40, 15), minimum at (15, 20).</p>
+<h4>Method (write this first)</h4>
+<ol>
+<li>Write the objective function and the constraints.</li>
+<li>Draw the lines, shade the feasible region, and find the corner points.</li>
+<li>Evaluate Z at each corner. If the region is unbounded, check whether Z can increase without limit.</li>
+</ol>
+<h4>Practice questions (own, not from a board paper)</h4>
+<p><strong>Q1.</strong> Maximise Z = 3x + 2y, subject to x + y ≤ 4, x ≥ 0, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corner points (0,0), (4,0), (0,4). Z = 0, 12, 8. Maximum 12 at (4, 0).</li>
+</ul>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p>Source: official CBSE question papers (cbse.gov.in). 2025 = Set 65/1/1 (80 marks); 2022 = Set 65/1/1 (40 marks). Question text was read from the official PDFs (visually, the 2022 and 2025 PDFs have no text layer). Keys are worked out from the question text and marked "by reasoning"; check them against the printed marking schemes.</p>
+<p><strong>PYQ 5.1 · 2025 · Q14 · 1 M (MCQ).</strong> Corner points (2, 72), (15, 20), (40, 15) and Z = 18x + 9y. Correct? (A) max at (2, 72), min at (15, 20) (B) max at (15, 20), min at (40, 15) (C) max at (40, 15), min at (15, 20) (D) max at (40, 15), min at (2, 72).</p>
+<ul>
+<li><em>Working:</em> Z = 684, 450, 855.</li>
+<li><em>Answer:</em> <strong>(C).</strong></li>
+</ul>
+<p><strong>PYQ 5.2 · 2025 · Q16 · 1 M (MCQ).</strong> If the feasible region is bounded, which is correct? (A) only max (B) only min (C) both max and min (D) neither.</p>
+<ul>
+<li><em>Answer:</em> <strong>(C).</strong></li>
+</ul>
+<p><strong>PYQ 5.3 · 2025 · Q27 · 3 M.</strong> Maximise Z = x + 2y subject to x − y ≥ 0, x − 2y ≥ −2, x ≥ 0, y ≥ 0. Solve graphically.</p>
+<ul>
+<li><em>Working:</em> the corners are (0, 0) and (2, 2). The region is unbounded along the x-axis, and Z = t at (t, 0) grows without limit.</li>
+<li><em>Answer:</em> <strong>no maximum (Z is unbounded).</strong></li>
+</ul>
+<p><strong>PYQ 5.4 · 2024 · Q30 · 3 M.</strong> Maximise z = 500x + 300y subject to x + 2y ≤ 12, 2x + y ≤ 12, 4x + 5y ≥ 20, x, y ≥ 0.</p>
+<ul>
+<li><em>Working:</em> Z at (0, 6), (4, 4), (6, 0) is 1800, 3200, 3000.</li>
+<li><em>Answer:</em> <strong>maximum 3200 at (4, 4).</strong></li>
+</ul>
+<p><strong>PYQ 5.5 · 2023 · Q29 · 5 M.</strong> Maximise z = 6x + 3y subject to 4x + y ≤ 80, 3x + 2y ≤ 150, x + 5y ≤ 115, x, y ≥ 0.</p>
+<ul>
+<li><em>Working:</em> corners (0, 0), (20, 0), (15, 20), (0, 23); Z = 0, 120, 150, 69.</li>
+<li><em>Answer:</em> <strong>maximum 150 at (15, 20).</strong></li>
+</ul>
+<p><strong>PYQ 5.6 · 2023 · Q18 · 1 M (MCQ).</strong> Number of corner points of x − y ≥ 0, x − 2y + 2 ≥ 0, x ≥ 0, y ≥ 0.</p>
+<ul>
+<li><em>Working:</em> corners (0, 0), (2, 2), (0, 1).</li>
+<li><em>Answer:</em> <strong>(b) 3.</strong></li>
+</ul>
+<p><strong>PYQ 5.7 · 2023 · Q17 · 1 M (MCQ).</strong> Corner points (2, 72), (15, 20), (40, 15), Z = 18x + 9y.</p>
+<ul>
+<li><em>Answer:</em> <strong>max at (40, 15), min at (15, 20)</strong> (option letter to check against the printed paper).</li>
+</ul>
+</div>
+<h4>Practice bank (own questions, with answers)</h4>
+<p>These are written for practice. They are not board questions.</p>
+<p><strong>P1.</strong> Maximise Z = 3x + 4y subject to x + y ≤ 4, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corners (0,0), (4,0), (0,4). Z = 0, 12, 16. Max 16 at (0, 4).</li>
+</ul>
+<p><strong>P2.</strong> Minimise Z = 2x + 3y subject to x + y ≥ 5, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corners (5,0), (0,5). Z = 10, 15. Min 10 at (5, 0).</li>
+</ul>
+<p><strong>P3.</strong> Maximise Z = x + y subject to x ≤ 3, y ≤ 2, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Max 5 at (3, 2).</li>
+</ul>
+<p><strong>P4.</strong> Find the corner points of 2x + y ≤ 8, x + 2y ≤ 10, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> (0,0), (4,0), (2,4), (0,5).</li>
+</ul>
+<p><strong>P5.</strong> Maximise Z = 5x + 3y subject to 2x + y ≤ 10, x + y ≤ 8, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corners (0,0), (5,0), (2,6), (0,8). Z = 0, 25, 28, 24. Max 28 at (2, 6).</li>
+</ul>
+<p><strong>P6.</strong> Solve graphically: x + y ≥ 10 and x + y ≤ 5, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> No feasible region (the constraints contradict each other).</li>
+</ul>
+<p><strong>P7.</strong> Maximise Z = x + y subject to x − y ≤ 1, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> The region is unbounded and Z can grow without limit, so there is no maximum.</li>
+</ul>
+<p><strong>P8.</strong> Diet problem: minimise Z = 2x + 3y subject to x + y ≥ 4, x ≥ 1, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corners (4,0) and (1,3) (the region is unbounded above). Z = 8 and 11. Min 8 at (4, 0).</li>
+</ul>
+<p><strong>P9.</strong> A factory makes x and y units. Maximise 40x + 30y subject to x + y ≤ 40, 2x + y ≤ 60, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corners (0,0), (30,0), (20,20), (0,40). Z = 0, 1200, 1400, 1200. Max 1400 at (20, 20).</li>
+</ul>
+<p><strong>P10.</strong> Minimise Z = x + y subject to x + 2y ≥ 8, 3x + y ≥ 9, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corners (0,9), (2,3), (8,0). Z = 9, 5, 8. Min 5 at (2, 3).</li>
+</ul>
+<p><strong>P11.</strong> If a feasible region is bounded, must the LPP have a maximum and a minimum?</p>
+<ul>
+<li><em>Answer:</em> Yes. Every LPP with a bounded feasible region has both a maximum and a minimum.</li>
+</ul>
+<p><strong>P12.</strong> Maximise Z = 2x + 5y subject to y ≤ 4, x + y ≤ 6, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corners (0,0), (6,0), (2,4), (0,4). Z = 0, 12, 24, 20. Max 24 at (2, 4).</li>
+</ul>
+<p><strong>P13.</strong> Minimise Z = 4x + 6y subject to 2x + 3y ≥ 12, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corners (6,0) and (0,4), both give Z = 24. Minimum 24, attained at every point on the segment joining them.</li>
+</ul>
+<p><strong>P14.</strong> Maximise Z = 3x + 2y subject to x + 2y ≤ 14, 3x − y ≥ 0, x − y ≤ 2, x, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corners (0,0), (2,0), (6,4), (2,6). Z = 0, 6, 26, 18. Max 26 at (6, 4).</li>
+</ul>
+<p><strong>P15.</strong> Maximise Z = x + 2y subject to x + y ≤ 4, x ≥ 0, y ≥ 0, and y ≥ 5.</p>
+<ul>
+<li><em>Answer:</em> Infeasible: y ≥ 5 contradicts x + y ≤ 4 with x, y ≥ 0. No solution.</li>
+</ul>
+<p><strong>P16.</strong> Minimise Z = 6x + 4y subject to x + y ≥ 3, x ≥ 2, y ≥ 0.</p>
+<ul>
+<li><em>Answer:</em> Corners (3,0) and (2,1). Z = 18 and 16. Min 16 at (2, 1).</li>
+</ul></section><section class="video-notes"><h3>Video notes: Linear Programming (Book 2 one-shot)</h3>
+<h4>30. Linear programming (LPP) (chunks 36-40)</h4>
+<ul>
+<li>Definition: LPP maximises or minimises a linear objective function Z = ax + by, called the objective function, subject to linear constraints (linear inequalities). x and y are the decision variables. The non-negativity constraints are x &gt;= 0, y &gt;= 0.</li>
+<li>Graphical method steps (lecturer's procedure):</li>
+</ul>
+<p>  1. Convert each inequality to an equation and draw the line by finding two points (put x = 0 and y = 0).</p>
+<p>  2. Shade the side that satisfies the inequality (use the origin test: put (0, 0) into the inequality).</p>
+<p>  3. The region satisfying all constraints is the feasible region. A point in it is a feasible solution.</p>
+<p>  4. Find the corner points (vertices) of the feasible region (intersection of two boundary lines).</p>
+<p>  5. Evaluate Z at each corner point. The largest value gives the maximum; the smallest gives the minimum (for a bounded region).</p>
+<ul>
+<li>Optimal value and optimal solution: the largest or smallest value of Z is the optimal value; the point giving it is the optimal solution.</li>
+<li>Worked (minimise): minimise Z = 5x + 7y, subject to 2x + y &gt;= 8, x + 2y &gt;= 10, x &gt;= 0, y &gt;= 0. Corners: (0, 8) gives Z = 56; (2, 4) gives Z = 38; (10, 0) gives Z = 50. Minimum Z = <strong>38 at (2, 4)</strong>. (Checked by a linear-programming solver.) The region is unbounded, so the lecturer's extra test applies: check whether a smaller value is possible in the unbounded direction. The solver result confirms no smaller value exists, so 38 is the minimum.</li>
+<li>Worked (maximise): maximise Z = 4x + y, subject to x + y &lt;= 50, 3x + y &lt;= 90, x &gt;= 0, y &gt;= 0. Corners: (0, 50): Z = 50; (20, 30): Z = 110; (30, 0): Z = 120. (The corner (20, 30) is where x + y = 50 meets 3x + y = 90: x = 20, y = 30.) Maximum Z = <strong>120 at (30, 0)</strong>. (Checked by a solver.) The lecturer's corner (20, 30) and final answer 120 at (30, 0) match the solver.</li>
+<li>Multiple optima (lecturer, 2023 MCQ type): if two corner points give the same optimal value, every point on the segment joining them gives that value, so there are infinitely many optimal solutions. Lecturer's example: Z = 3x + 9y; the corners (0, 20), (15, 15) and (60, 0) all lie on x + 3y = 60, and Z = 3(x + 3y) = 180 on that line. The lecturer said the optimum is 180 at infinitely many points. (The full constraint set was not captured; the line identity is checked, the feasible segment is not.)</li>
+<li>Unbounded region (lecturer's test): if the region has no upper boundary, the corner test alone is not enough. Test whether a point beyond the last corner gives a smaller (for minimum) or larger (for maximum) value of Z. The lecturer's worked minimum above is unbounded, and the test shows 38 is still the minimum.</li>
+<li>Infeasible problem: if the constraints have no common region, there is no feasible solution. The lecturer's example (exact constraints garbled in the transcript) ended with "no feasible region", so no optimum exists.</li>
+</ul>
+<h4>31. Remarks from the lecturer (chunks 35-40)</h4>
+<ul>
+<li>Lecturer's advice: LPP questions come as 3-mark or MCQ questions. Learn the corner-point method, the origin test, and the multiple-optima and infeasible cases.</li>
+</ul>
+<h4>Not verified (LP, chunks 35-40)</h4>
+<ul>
+<li>The max Z = 3x + 9y example in §30: the exact constraint set was not captured; only the line x + 3y = 60 and the corner values are recorded.</li>
+<li>The infeasible-region example in §30: the exact constraints were garbled.</li>
+<li>The 2023 MCQ and the 2025 3-mark LPP question: the lecturer said they were on the paper but the exact problem statements were not captured.</li>
+</ul>
+</section>
+</main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

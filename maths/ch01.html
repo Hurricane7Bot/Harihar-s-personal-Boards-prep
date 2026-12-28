@@ -1,0 +1,582 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maths · Ch 1 Relations and Functions</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab " href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab on" href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Maths units</div><ul><li><a href="ch01.html" class="on">Unit 1. Relations and Functions</a></li><li><a href="ch02.html">Unit 2. Algebra</a></li><li><a href="ch03.html">Unit 3. Calculus</a></li><li><a href="ch04.html">Unit 4. Vectors and 3D Geometry</a></li><li><a href="ch05.html">Unit 5. Linear Programming</a></li><li><a href="ch06.html">Unit 6. Probability</a></li></ul></aside><main><div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Maths</a> / Unit 1</div><h1>Unit 1: Relations and Functions</h1><div class="weight"><b>Marks and focus:</b> 8 marks (syllabus map in your source).</div><section class="notes"><h4>Syllabus topics covered (from your source)</h4>
+<ul>
+<li>Relations: subset of A×B; reflexive, symmetric, transitive; equivalence relations <span class="imp tiny blue">Little less important</span> </li>
+<li>Functions: one-one (injective), onto (surjective), bijective <span class="imp tiny green">Must learn</span> </li>
+<li>Inverse of a function; exists only for bijective functions <span class="imp tiny red">Lesser importance</span> </li>
+<li>Composition of functions; inverse of a composition <span class="imp tiny red">Lesser importance</span> </li>
+<li>Counting relations and functions on finite sets <span class="imp tiny blue">Little less important</span> </li>
+</ul>
+<h4>Core concepts</h4>
+<ul>
+<li><strong>Relation:</strong> a subset of A×B. <strong>Function:</strong> every input has exactly one output.</li>
+<li><strong>One-one (injective):</strong> f(a) = f(b) ⇒ a = b. Horizontal line test.</li>
+<li><strong>Onto (surjective):</strong> range = codomain. For finite sets, onto needs n(A) ≥ n(B) (necessary, not sufficient).</li>
+<li><strong>Bijective</strong> = one-one + onto. Only a bijection has an inverse.</li>
+<li><strong>Equivalence relation:</strong> reflexive + symmetric + transitive. It splits the set into disjoint classes; [a] = {x : aRx}.</li>
+<li><strong>Composition:</strong> (f∘g)(x) = f(g(x)). Work from the inside out. Composition is not commutative.</li>
+<li><strong>Inverse of a composition:</strong> (f∘g)⁻¹ = g⁻¹∘f⁻¹ (order reverses).</li>
+<li><strong>Counting:</strong> |A×B| = |A|·|B|; number of relations on A = 2^(n(A)·n(B)); number of functions A→B = |B|^|A|.</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">Equivalence test: reflexive (a,a)∈R; symmetric (a,b)⇒(b,a); transitive (a,b),(b,c)⇒(a,c)
+f⁻¹ exists ⇔ f is bijective
+(f∘g)⁻¹ = g⁻¹∘f⁻¹
+Finite sets: # functions A→B = |B|^|A|; # relations on A = 2^(n²) for A→A</pre>
+<h4>Traps (from your source)</h4>
+<ul>
+<li>✕ One-one ≠ onto. Test them separately.</li>
+<li>✕ Composition is not commutative: f∘g ≠ g∘f in general.</li>
+<li>✕ The empty relation is symmetric and transitive but not reflexive on a non-empty set.</li>
+<li>✕ Writing f⁻¹ for a function that is only one-one is wrong.</li>
+<li>✕ Range ⊆ codomain; onto means range = codomain.</li>
+<li>✕ The same formula can change its status with the domain: x² on ℝ is not one-one, but on [0, ∞) it is bijective.</li>
+</ul>
+<h4>Worked examples (from your source)</h4>
+<p><strong>Example 1.</strong> On ℤ, aRb iff a − b is even. Show R is an equivalence relation and find the classes.</p>
+<ul>
+<li>Reflexive: a − a = 0 (even). Symmetric: b − a = −(a − b). Transitive: (a−b) + (b−c) is even.</li>
+<li>Classes: the even integers and the odd integers (2 classes).</li>
+</ul>
+<p><strong>Example 2.</strong> On A = {1, 2, 3, 4}, aRb iff a | b. Classify R.</p>
+<ul>
+<li>Reflexive ✓, transitive ✓, symmetric ✗ (1 | 2 but 2 ∤ 1).</li>
+<li>Answer: reflexive and transitive, not an equivalence relation.</li>
+</ul>
+<p><strong>Example 3.</strong> f : ℝ → ℝ, f(x) = 2x + 3. Show f is bijective and find f⁻¹.</p>
+<ul>
+<li>One-one: 2x₁ + 3 = 2x₂ + 3 ⇒ x₁ = x₂. Onto: x = (y − 3)/2 ∈ ℝ.</li>
+<li>Answer: f⁻¹(x) = (x − 3)/2.</li>
+</ul>
+<p><strong>Example 4.</strong> f(x) = x². (a) On ℝ → ℝ: neither one-one nor onto (f(−2) = f(2); negatives are missed). (b) On [0, ∞) → [0, ∞): bijective, and f⁻¹(x) = √x.</p>
+<h4>Method (write this first)</h4>
+<ol>
+<li>Check the relation type: list the pairs, then search for a counterexample for each property.</li>
+<li>Prove one-one: assume f(x₁) = f(x₂), simplify, get x₁ = x₂. For onto, solve y = f(x) for x and check that x lies in the domain.</li>
+<li>Composition: evaluate the inner function first, then feed the result into the outer function.</li>
+<li>Equivalence classes: [a] = {x : (a, x) ∈ R}.</li>
+</ol>
+<h4 class="diagrams">Diagrams</h4>
+<p>Draw a mapping diagram (arrows from A to B). Mark each element of B that has an arrow into it (onto) and any element of B that receives two arrows (not one-one).</p>
+<h4>Practice questions (own, not from a board paper)</h4>
+<p><strong>Q1.</strong> Show that f : ℝ → ℝ, f(x) = 3x − 5 is bijective, and find f⁻¹.</p>
+<ul>
+<li><em>Answer:</em> f⁻¹(x) = (x + 5)/3.</li>
+</ul>
+<p><strong>Q2.</strong> Is the relation "a divides b" on ℤ an equivalence relation? Give the reason.</p>
+<ul>
+<li><em>Answer:</em> No. It is reflexive and transitive, but not symmetric.</li>
+</ul>
+<p><strong>Q3.</strong> If f(x) = x + 1 and g(x) = 2x, find (f∘g)(x) and (g∘f)(x). Are they equal?</p>
+<ul>
+<li><em>Answer:</em> (f∘g)(x) = 2x + 1; (g∘f)(x) = 2x + 2. They are not equal.</li>
+</ul>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p>Source: official CBSE question papers from cbse.gov.in (Previous Years' Question Papers page), Set 65/1/1 for each year. Question text is taken from the official PDFs. Official marking schemes are not in our files, so each key is worked out from the question text and marked "by reasoning".</p>
+<ul>
+<li><strong>2025 and 2022:</strong> Set 65/1/1 papers are image-only (no text layer). They were read page by page from rendered images, and the rows listed here are the ones checked against those pages.</li>
+<li><strong>2022:</strong> the zip link Math.zip on the CBSE page works. The guessed name MATHEMATICS.zip returned 404. Set 65/1/1 was read from its page images.</li>
+</ul>
+<p><strong>PYQ 1.1 · 2026 (Set 65/1/1) · Q32(a) · 5 M · question verified (official PDF); key by reasoning.</strong> A relation R on Z: x R y iff |x − y| is divisible by a prime number p. Check whether R is an equivalence relation.</p>
+<ul>
+<li><em>Key:</em> <strong>Not an equivalence relation.</strong> Reflexive (0 is divisible by every prime) and symmetric. Not transitive: (0, 3) and (3, 1) are related (|0−3| = 3 and |3−1| = 2 are both divisible by a prime), but |0−1| = 1 has no prime divisor.</li>
+</ul>
+<p><strong>PYQ 1.2 · 2026 (Set 65/1/1) · Q32(b) (OR) · 5 M · question verified; key by reasoning.</strong> f : R − {3/5} → R − {3/5}, f(x) = (3x + 2)/(5x − 3). Show that f is one-one and onto.</p>
+<ul>
+<li><em>Key:</em> <strong>one-one:</strong> f(x) = f(y) reduces to 19x = 19y, so x = y. <strong>onto:</strong> solving y = f(x) gives x = (3y + 2)/(5y − 3), which is defined for every y ≠ 3/5. So f is bijective.</li>
+</ul>
+<p><strong>PYQ 1.3 · 2024 (Set 65/1/1) · Q1 (MCQ, 1 M) · question verified; key by reasoning.</strong> f : R⁺ → R (R⁺ = non-negative reals), f(x) = 4x + 3. Options: (A) one-one but not onto (B) onto but not one-one (C) both one-one and onto (D) neither.</p>
+<ul>
+<li><em>Key:</em> <strong>(A).</strong> f is strictly increasing, so it is one-one. Its range is [3, ∞), which is not all of R, so it is not onto.</li>
+</ul>
+<p><strong>PYQ 1.4 · 2024 (Set 65/1/1) · Q26(a) · 3 M · question verified; key by reasoning.</strong> A relation R on A = {1, 2, 3, 4, 5} with (x, y) ∈ R iff |x² − y²| &lt; 8. Check reflexive, symmetric, transitive.</p>
+<ul>
+<li><em>Key:</em> <strong>Reflexive and symmetric; not transitive.</strong> Counterexample: (2, 3) and (3, 4) are in R (|4 − 9| = 5, |9 − 16| = 7), but (2, 4) is not (|4 − 16| = 12).</li>
+</ul>
+<p><strong>PYQ 1.5 · 2024 (Set 65/1/1) · Q26(b) (OR) · 3 M · question verified; key by reasoning.</strong> f : R → R, f(x) = ax + b, with f(1) = 1 and f(2) = 3. Find f(x), and check whether f is one-one and onto.</p>
+<ul>
+<li><em>Key:</em> <strong>f(x) = 2x − 1.</strong> It is one-one and onto (a non-constant linear function on R).</li>
+</ul>
+<p><strong>PYQ 1.6 · 2023 (Set 65/1/1) · Q21(a) · 2 M · question verified; key by reasoning.</strong> f : A → B, f(x) = 2x, is both one-one and onto, with A = {1, 2, 3, 4}. Find B.</p>
+<ul>
+<li><em>Key:</em> <strong>B = {2, 4, 6, 8}.</strong></li>
+</ul>
+<p><strong>PYQ 1.7 · 2023 (Set 65/1/1) · Q32 · 5 M · question verified; key by reasoning.</strong> A relation R on the reals: (x, y) ∈ R iff x · y is an irrational number. Check reflexive, symmetric, transitive.</p>
+<ul>
+<li><em>Key:</em> <strong>Not reflexive</strong> (for x = 1, x·x = 1 is rational). <strong>Symmetric</strong> (x·y = y·x). <strong>Not transitive</strong> (x = √2, y = 1, z = √2: x·y and y·z are irrational, but x·z = 2 is rational).</li>
+</ul>
+<p><strong>PYQ 1.8 · 2025 · Q18 · 1 M (MCQ, inverse trig graph).</strong> Graph of a trigonometric function is shown; which graph represents its inverse? Options (A)–(D) are graphs.</p>
+<ul>
+<li><em>Status:</em> the answer is <strong>not determined</strong> here. The graph in the extract is hard to read; check against the printed key.</li>
+</ul>
+<p><strong>PYQ 1.9 · 2025 · Q19 · 1 M (Assertion–Reason).</strong> A: f: Z → Z, f(x) = 3x − 5, is a bijection. R: a function is a bijection if it is injective and surjective.</p>
+<ul>
+<li><em>Working:</em> f is injective, not surjective (3x = y + 5 has no integer solution for y = 2).</li>
+<li><em>Answer:</em> <strong>(D)</strong> (A false, R true).</li>
+</ul>
+<p><strong>PYQ 1.10 · 2025 · Q22 · 2 M.</strong> Evaluate tan⁻¹[2 sin(2 cos⁻¹(√3/2))].</p>
+<ul>
+<li><em>Working:</em> cos⁻¹(√3/2) = π/6; 2·π/6 = π/3; 2 sin(π/3) = √3; tan⁻¹√3 = π/3.</li>
+<li><em>Answer:</em> <strong>π/3.</strong></li>
+</ul>
+<p><strong>PYQ 1.11 · 2025 · Q37 · case study (relations on A = {1, 2, 3}) · 4 M.</strong> R₁ = {(2,3),(3,2)}; R₂ = {(1,2),(1,3),(3,2)}; R₃ = {(1,2),(2,1),(1,1)}; R₄ = {(1,1),(1,2),(3,3),(2,2)}; R₅ = {(1,1),(1,2),(3,3),(2,2),(2,1),(2,3),(3,2)}.</p>
+<ul>
+<li><em>(i)</em> Reflexive, transitive, not symmetric: <strong>R₄</strong> (reflexive; not symmetric since (1,2) has no (2,1); transitive).</li>
+<li><em>(ii)</em> Reflexive and symmetric, not transitive: <strong>R₅</strong> (symmetric; (1,2),(2,3) give (1,3), which is missing).</li>
+<li><em>(iii)(a)</em> Symmetric but neither reflexive nor transitive: <strong>R₁ and R₃.</strong></li>
+<li><em>(iii)(b)</em> Pairs to add to R₂ for an equivalence relation: <strong>(1,1), (2,2), (3,3), (2,1), (3,1), (2,3).</strong></li>
+</ul>
+</div>
+<h4>Practice bank (own questions, with answers)</h4>
+<p>These are written for practice. They are not board questions.</p>
+<p><strong>P1.</strong> Is the relation R = {(1,1),(2,2),(3,3),(1,2)} on {1,2,3} symmetric?</p>
+<ul>
+<li><em>Answer:</em> No. (1,2) is in R but (2,1) is not.</li>
+</ul>
+<p><strong>P2.</strong> f: R → R, f(x) = 2x + 3. Find f⁻¹(x).</p>
+<ul>
+<li><em>Answer:</em> f⁻¹(x) = (x − 3)/2.</li>
+</ul>
+<p><strong>P3.</strong> Is f(x) = x² from R to R one-one?</p>
+<ul>
+<li><em>Answer:</em> No. f(−2) = f(2) = 4.</li>
+</ul>
+<p><strong>P4.</strong> How many relations can be defined on a set with 3 elements?</p>
+<ul>
+<li><em>Answer:</em> 2⁹ = 512 (a set with n elements has 2ⁿ² relations).</li>
+</ul>
+<p><strong>P5.</strong> Show that aRb iff a − b is divisible by 3 on Z is an equivalence relation.</p>
+<ul>
+<li><em>Answer:</em> Reflexive (a − a = 0), symmetric (if 3 | a−b then 3 | b−a), transitive (if 3 | a−b and 3 | b−c then 3 | a−c). So it is an equivalence relation.</li>
+</ul>
+<p><strong>P6.</strong> Find the domain of f(x) = 1/(x − 2).</p>
+<ul>
+<li><em>Answer:</em> R − {2}.</li>
+</ul>
+<p><strong>P7.</strong> Find the domain of g(x) = √(x − 1).</p>
+<ul>
+<li><em>Answer:</em> [1, ∞).</li>
+</ul>
+<p><strong>P8.</strong> Is 'x divides y' on N reflexive, symmetric, transitive?</p>
+<ul>
+<li><em>Answer:</em> Reflexive yes, symmetric no (2 | 4 but 4 ∤ 2), transitive yes.</li>
+</ul>
+<p><strong>P9.</strong> How many one-one functions are there from {1,2,3} to {a,b,c,d}?</p>
+<ul>
+<li><em>Answer:</em> 4 × 3 × 2 = 24.</li>
+</ul>
+<p><strong>P10.</strong> For f(x) = x + |x|, find f(−2) and f(3).</p>
+<ul>
+<li><em>Answer:</em> f(−2) = 0; f(3) = 6.</li>
+</ul>
+<p><strong>P11.</strong> If f(x) = x² and g(x) = x + 1, find f∘g and g∘f.</p>
+<ul>
+<li><em>Answer:</em> (f∘g)(x) = (x + 1)²; (g∘f)(x) = x² + 1.</li>
+</ul>
+<p><strong>P12.</strong> Is f: Z → Z, f(x) = x + 1 a bijection? Find its inverse.</p>
+<ul>
+<li><em>Answer:</em> Yes. Inverse f⁻¹(x) = x − 1.</li>
+</ul>
+<p><strong>P13.</strong> Is aRb iff |a| = |b| on R an equivalence relation?</p>
+<ul>
+<li><em>Answer:</em> Yes. It is reflexive, symmetric and transitive.</li>
+</ul>
+<p><strong>P14.</strong> Find [2.7] and [−1.2] for the greatest integer function.</p>
+<ul>
+<li><em>Answer:</em> [2.7] = 2; [−1.2] = −2.</li>
+</ul>
+<p><strong>P15.</strong> Is f(x) = x³ − x from R to R one-one?</p>
+<ul>
+<li><em>Answer:</em> No. f(−1) = f(0) = f(1) = 0.</li>
+</ul>
+<p><strong>P16.</strong> Show that aRb iff a + b is even on {1,2,3,4,5} is an equivalence relation. Find its classes.</p>
+<ul>
+<li><em>Answer:</em> Reflexive (2a even), symmetric, transitive (sum of two even-sum pairs). Classes: {1,3,5} and {2,4}.</li>
+</ul>
+<p><strong>P17.</strong> A function f: A → B is onto with |A| = 4 and |B| = 2. How many such functions are there?</p>
+<ul>
+<li><em>Answer:</em> 2⁴ − 2 = 14 (exclude the two constant functions).</li>
+</ul>
+<p><strong>P18.</strong> Find the inverse of f(x) = 3x − 4.</p>
+<ul>
+<li><em>Answer:</em> f⁻¹(x) = (x + 4)/3.</li>
+</ul>
+<p><strong>P19.</strong> Find the domain of sin⁻¹(2x − 1).</p>
+<ul>
+<li><em>Answer:</em> 0 ≤ x ≤ 1, i.e. [0, 1].</li>
+</ul>
+<p><strong>P20.</strong> Find the principal value of sec⁻¹(2).</p>
+<ul>
+<li><em>Answer:</em> π/3.</li>
+</ul></section><section class="video-notes"><h3>Video notes: Relations, Functions and Inverse Trig (Book 1 one-shot)</h3>
+<p><strong>Source:</strong> Deepak Sir, Class 12 Maths Book 1 one-shot (NCERT Wallah, YouTube nbruaXpyTjk), chunks 0-50. Items marked Not verified come from garbled transcript fragments or general knowledge and must be checked before use.</p>
+<h4>1. Relations (chunks 1-9)</h4>
+<h4>Basics</h4>
+<ul>
+<li>A relation R on set A is a set of ordered pairs (a, b) with a, b from A.</li>
+</ul>
+<ul>
+<li>Relation FROM A TO B: first element from A, second from B. Relation ON A: both from A.</li>
+</ul>
+<ul>
+<li>Relations on a set with m elements: 2^(m x m) = 2^(m^2). Example: m = 3 gives 2^9 = 512.</li>
+</ul>
+<ul>
+<li>Relations from A (m elements) to B (n elements): 2^(m x n). Example: m = 3, n = 2 gives 2^6 = 64.</li>
+</ul>
+<h4>Types of relation</h4>
+<p>1. <strong>Empty (void) relation</strong>: no pair is related; R = phi.</p>
+<p>2. <strong>Universal relation</strong>: every element of A is related to every element of A; R = A x A.</p>
+<ul>
+<li>Lecturer's example: a + b &gt; 0 for every pair, so all pairs are included.</li>
+</ul>
+<p>3. <strong>Identity relation</strong>: R = {(a, a) : a in A}. Only diagonal pairs.</p>
+<p>4. <strong>Reflexive</strong>: (a, a) in R for every a in A. Extra pairs do not matter; every diagonal pair must be present.</p>
+<ul>
+<li>Number of reflexive relations on an n-element set = 2^(n^2 - n). Example: n = 2 gives 2^2 = 4.</li>
+</ul>
+<p>5. <strong>Symmetric</strong>: if (a, b) in R then (b, a) in R.</p>
+<ul>
+<li>Diagonal pairs never break symmetry.</li>
+</ul>
+<ul>
+<li>Number of symmetric relations on n elements = 2^(n(n+1)/2). Example: n = 3 gives 2^6 = 64.</li>
+</ul>
+<p>6. <strong>Transitive</strong>: if (a, b) and (b, c) are in R then (a, c) must be in R.</p>
+<ul>
+<li>If there is no pair starting with b, the condition holds (the lecturer says "transitive" in this case).</li>
+</ul>
+<ul>
+<li>One counter-example is enough to say "not transitive".</li>
+</ul>
+<p>7. <strong>Equivalence</strong>: reflexive + symmetric + transitive.</p>
+<ul>
+<li>Number of equivalence relations on n elements = Bell number B(n). Lecturer's sequence for n = 1, 2, 3, 4, 5 is 1, 2, 5, 15, 52.</li>
+</ul>
+<ul>
+<li>The lecturer shows a row-by-row method (each new row starts with the last value of the previous row and adds successive partial sums). Result for 5 elements: <strong>52</strong>.</li>
+</ul>
+<h4>Making a relation an equivalence relation</h4>
+<ul>
+<li>Add the missing diagonal pairs first (for reflexive).</li>
+</ul>
+<ul>
+<li>Add the reverse of each present pair (for symmetric).</li>
+</ul>
+<ul>
+<li>Re-check transitivity and add any missing pair it requires.</li>
+</ul>
+<ul>
+<li>Lecturer's example: R on {1,2,3} with (1,2) and (2,3) present. Add (1,1), (2,2), (3,3), then (2,1), (3,2), then (1,3), (3,1). The result contains all 9 pairs, which is A x A, so it becomes a universal (and equivalence) relation.</li>
+</ul>
+<h4>Worked examples from the lecture</h4>
+<ul>
+<li><strong>Relation from sets A and B where pairs satisfy a sum condition:</strong> the lecturer treats the lists of pairs by checking each property one at a time.</li>
+</ul>
+<ul>
+<li><strong>Test for "reflexive, transitive, but not symmetric" (A = {1,2,3,4}):</strong> the lecturer shows that R1 = {(1,1),(2,2),(3,3),(1,2),(2,3),(1,3)}-type sets satisfy reflexive and transitive but fail symmetric.</li>
+</ul>
+<ul>
+<li><strong>Railway lines (CBSE case study, 2025 pattern):</strong> L1 parallel to L2 defines R on the set of lines L.</li>
+<ul>
+<li>Reflexive: every line is parallel to itself. Yes.</li>
+</ul>
+<ul>
+<li>Symmetric: if L1 || L2 then L2 || L1. Yes.</li>
+</ul>
+<ul>
+<li>Transitive: if L1 || L2 and L2 || L3 then L1 || L3. Yes.</li>
+</ul>
+<ul>
+<li>So it is an equivalence relation.</li>
+</ul>
+<ul>
+<li>Lines related to y = 3x + 2 are all lines y = 3x + c, because parallel lines have equal slope m = 3.</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Real numbers: a R b iff a &lt;= b^2</strong> (as checked in the lecture):</li>
+<ul>
+<li>Not reflexive: 1/2 &lt;= (1/2)^2 = 1/4 is false. One failing element is enough.</li>
+</ul>
+<ul>
+<li>Not symmetric: 1 R 2 holds (1 &lt;= 4) but 2 R 1 fails (2 &lt;= 1 is false).</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Real numbers: a R b iff a x b is irrational:</strong> the lecturer asks for reflexive/symmetric/transitive. Points made: a x a = a^2 can be rational (e.g. 4 x 4 = 16), so it is NOT reflexive. Multiplication is commutative, so it is symmetric. Transitivity fails by a counter-example. Exact pairs were not captured cleanly in the transcript; verify before publishing.</li>
+</ul>
+<ul>
+<li><strong>Homework set by lecturer:</strong> R on real numbers, x R y iff (x - y + sqrt(2)) is irrational (or the 2024/2023 variant). Lecturer asks students to check reflexive, symmetric, transitive and post answers.</li>
+</ul>
+<h4>Quick rules</h4>
+<ul>
+<li>Reflexive: diagonal pair (a, a) must be present for EVERY element.</li>
+</ul>
+<ul>
+<li>Symmetric: if (a, b) present, (b, a) must be present. Diagonal pairs are never a problem.</li>
+</ul>
+<ul>
+<li>Transitive: for every (a, b), (b, c) present, check (a, c). Missing (a, c) means NOT transitive.</li>
+</ul>
+<ul>
+<li>Equivalence = reflexive + symmetric + transitive.</li>
+</ul>
+<h4>2. Functions (chunks 9-10)</h4>
+<ul>
+<li>A function from A to B: every element of A has exactly ONE image in B.</li>
+<ul>
+<li>Test: the same first element with two different second elements means NOT a function.</li>
+</ul>
+<ul>
+<li>Two different elements of A may share an image (allowed).</li>
+</ul>
+</ul>
+<ul>
+<li>Domain = first elements (from A). Co-domain = B. Range = set of actual second elements (range is a subset of co-domain).</li>
+</ul>
+<ul>
+<li>Example: f(x) = x^2 + 3. f(-2) = 7 and f(2) = 7. Allowed.</li>
+</ul>
+<h4>3. Types of functions (started, chunk 10)</h4>
+<ul>
+<li><strong>One-one (injective):</strong> different elements of A always have different images.</li>
+<ul>
+<li>Test: f(x1) = f(x2) implies x1 = x2.</li>
+</ul>
+<ul>
+<li>Number of one-one functions from A (m elements) to B (n elements): P(n, m) = n!/(n - m)! when m &lt;= n; zero when m &gt; n.</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Many-one:</strong> not one-one.</li>
+</ul>
+<ul>
+<li><strong>Onto (surjective):</strong> every element of B has at least one pre-image in A. Range = co-domain.</li>
+<ul>
+<li>Test: check every element of B has a pre-image. One missing element breaks it.</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Bijective:</strong> both one-one and onto.</li>
+</ul>
+<h4>Not verified</h4>
+<ul>
+<li>Relations lecture on irrational product: exact example pairs were garbled in the transcript.</li>
+</ul>
+<ul>
+<li>Bell number method: the lecturer gives the row-by-row method but the transcript is partly garbled; the final values 1, 2, 5, 15, 52 are standard results.</li>
+</ul>
+<ul>
+<li>Onto-function count (inclusion-exclusion) is not yet covered in the chunks read so far.</li>
+</ul>
+<h4>3b. Types of functions (chunks 11-14)</h4>
+<ul>
+<li><strong>Bijective</strong>: both one-one and onto. Number of bijections between sets with m and n elements: if m = n it is n!; if m != n there are none.</li>
+</ul>
+<ul>
+<li><strong>Testing one-one</strong>: set f(x1) = f(x2) and simplify. If the only solution is x1 = x2, the function is one-one.</li>
+<ul>
+<li>Example: f(x) = 7x - 5 gives 7x1 = 7x2, so x1 = x2. One-one.</li>
+</ul>
+<ul>
+<li>Example: f(x) = x^2 + x + 1: f(x1) = f(x2) gives (x1 - x2)(x1 + x2 + 1) = 0. Since x1 + x2 = -1 is possible, NOT one-one.</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Testing onto</strong>: put y = f(x) and express x in terms of y. Find the range (all y for which x is defined). If the range equals the co-domain, the function is onto.</li>
+<ul>
+<li>Example: f(x) = 7x - 5 gives x = (y + 5)/7, defined for all real y, so range = R = co-domain. Onto.</li>
+</ul>
+<ul>
+<li>Example: f(x) = x^2 + x + 1: x is not solvable as a single expression in y. Use the discriminant: x^2 + x + (1 - y) = 0 has real roots only when 1 - 4(1 - y) &gt;= 0, i.e. y &gt;= 3/4. Range = [3/4, infinity) != R, so NOT onto.</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Function f(x) = (x - 2)/(x - 3)</strong> (lecturer's sets were partly garbled; co-domain appears to be R - {1}):</li>
+<ul>
+<li>One-one: cross-multiplication gives x1 = x2. One-one.</li>
+</ul>
+<ul>
+<li>Onto: y = (x-2)/(x-3) gives x = (3y - 2)/(y - 1), defined for all y except y = 1. Range = R - {1} = co-domain, so onto.</li>
+</ul>
+<ul>
+<li>Result: bijective (one-one and onto).</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Composition of functions is NOT in the syllabus</strong> (lecturer says it is in NCERT only as a small section and has not been used for CBSE questions in 2024/2025). Skip it.</li>
+</ul>
+<h4>Worked question (2024 pattern, f: R -&gt; R)</h4>
+<ul>
+<li>f(x) = ax + b with f(1) = 1 and f(2) = 3.</li>
+<ul>
+<li>a + b = 1 and 2a + b = 3 give a = 2, b = -1.</li>
+</ul>
+<ul>
+<li>f(x) = 2x - 1. Bijective (one-one and onto).</li>
+</ul>
+</ul>
+<h4>4. Inverse trigonometric functions (chunks 13-16)</h4>
+<h4>Why restrict the domain</h4>
+<ul>
+<li>sin x is not one-one on R (sin 0 = sin pi = 0), so it has no inverse on all of R.</li>
+</ul>
+<ul>
+<li>Restrict the domain of sin x to [-pi/2, pi/2]. On that interval sin x is one-one and onto [-1, 1]. Its inverse is sin^(-1) x with domain [-1, 1] and range [-pi/2, pi/2].</li>
+</ul>
+<ul>
+<li>The range [-pi/2, pi/2] is called the <strong>principal value branch</strong> (principal range).</li>
+</ul>
+<h4>Principal value branches (standard NCERT table; lecturer says to memorise)</h4>
+<p>| Function | Domain | Principal range |</p>
+<p>|---|---|---|</p>
+<p>| sin^(-1) x | [-1, 1] | [-pi/2, pi/2] |</p>
+<p>| cos^(-1) x | [-1, 1] | [0, pi] |</p>
+<p>| tan^(-1) x | R | (-pi/2, pi/2) |</p>
+<p>| cot^(-1) x | R | (0, pi) |</p>
+<p>| sec^(-1) x | R - (-1, 1) = (-inf, -1] U [1, inf) | [0, pi] - {pi/2} |</p>
+<p>| cosec^(-1) x | (-inf, -1] U [1, inf) | [-pi/2, pi/2] - {0} |</p>
+<ul>
+<li>Domain and range swap between the function and its inverse. The lecturer says "range of f = domain of f^(-1)".</li>
+</ul>
+<h4>Sign and negative-argument rules (lecturer's list)</h4>
+<ul>
+<li>sin^(-1)(-x) = -sin^(-1) x</li>
+</ul>
+<ul>
+<li>tan^(-1)(-x) = -tan^(-1) x</li>
+</ul>
+<ul>
+<li>cosec^(-1)(-x) = -cosec^(-1) x</li>
+</ul>
+<ul>
+<li>cos^(-1)(-x) = pi - cos^(-1) x</li>
+</ul>
+<ul>
+<li>cot^(-1)(-x) = pi - cot^(-1) x</li>
+</ul>
+<ul>
+<li>sec^(-1)(-x) = pi - sec^(-1) x</li>
+</ul>
+<h4>Graphs</h4>
+<ul>
+<li>Know the shapes of all six inverse trigonometric graphs. The lecturer says graphs appear in exams (sin^(-1) and tan^(-1) in particular).</li>
+</ul>
+<ul>
+<li>sin^(-1) x: passes through (-1, -pi/2), (0, 0), (1, pi/2); increasing.</li>
+</ul>
+<ul>
+<li>Method: draw the original trig graph on the principal branch, then reflect in y = x.</li>
+</ul>
+<h4>Standard values used in the lecture</h4>
+<ul>
+<li>tan^(-1) 1 = pi/4; cos^(-1)(1/2) = pi/3; sin^(-1)(1/2) = pi/6; sin^(-1)(-1/2) = -pi/6; cos^(-1)(-1/2) = 2pi/3; cot^(-1)(sqrt(3)) = pi/6 (verify).</li>
+</ul>
+<h4>Solved MCQ from the lecture</h4>
+<ul>
+<li>tan^(-1) 1 + cos^(-1)(-1/2) + sin^(-1)(-1/2) = pi/4 + 2pi/3 - pi/6 = <strong>3pi/4</strong> (the lecturer's answer, confirmed).</li>
+</ul>
+<ul>
+<li>sin(pi/3 + sin^(-1)(1/2)) = sin(pi/3 + pi/6) = sin(pi/2) = <strong>1</strong>. Option A is correct.</li>
+</ul>
+<ul>
+<li>cot^(-1)... (MCQ with tan^(-1) 3 / cot^(-1)): the transcript's option list was partly garbled, so the answer in the lecture (option B: -pi/2 type) should be re-verified.</li>
+</ul>
+<h4>Assertion-Reason (2024/2025 pattern)</h4>
+<ul>
+<li>Given f(x) = 2 sin^(-1) x + 3pi/2. Assertion: range of f is [pi/2, 5pi/2] (true, since sin^(-1) x in [-pi/2, pi/2]).</li>
+</ul>
+<ul>
+<li>Reason: "range of the principal value branch of this function is [-pi/2, pi/2]" (false: the principal branch of sin^(-1) is [-pi/2, pi/2] for sin^(-1) itself, not for the given f).</li>
+</ul>
+<ul>
+<li>Lecturer's answer: <strong>Assertion true, Reason false (option C)</strong>.</li>
+</ul>
+<h4>Principal value, domain and range (exam pattern)</h4>
+<ul>
+<li>sin^(-1) x: domain is [-1, 1]. For sin^(-1)(expression), solve -1 &lt;= expression &lt;= 1.</li>
+</ul>
+<ul>
+<li>Range of 2 sin^(-1) x + 3pi/2: multiply the principal range by the coefficient and shift. Example: 2 sin^(-1) x + 3pi/2 gives [2(-pi/2) + 3pi/2, 2(pi/2) + 3pi/2] = [pi/2, 5pi/2].</li>
+</ul>
+<h4>Simplification by substitution (lecturer's example)</h4>
+<ul>
+<li>tan^(-1)( (sqrt(1 + x^2) - 1)/x ): put x = tan theta. Then sqrt(1 + x^2) = sec theta, and (sec theta - 1)/tan theta = (1 - cos theta)/sin theta = tan(theta/2). So the expression = theta/2 = (1/2) tan^(-1) x.</li>
+</ul>
+<ul>
+<li>Useful identities from the lecture:</li>
+<ul>
+<li>1 - cos theta = 2 sin^2(theta/2); 1 + cos theta = 2 cos^2(theta/2); sin theta = 2 sin(theta/2) cos(theta/2).</li>
+</ul>
+<ul>
+<li>sin 2theta = 2 tan theta / (1 + tan^2 theta); cos 2theta = (1 - tan^2 theta)/(1 + tan^2 theta); tan 2theta = 2 tan theta / (1 - tan^2 theta).</li>
+</ul>
+</ul>
+<h4>Domain and range pattern from the lecture</h4>
+<ul>
+<li>For sin^(-1)(something), the answer always lies in [-pi/2, pi/2] regardless of the argument. Range is found from the principal range only.</li>
+</ul>
+<ul>
+<li>For the expression sin^(-1)(x) + ... , the range is found by the argument's constraints and the shift.</li>
+</ul>
+<h4>Not verified (chunks 11-16)</h4>
+<ul>
+<li>Set definitions for f(x) = (x-2)/(x-3) are partly garbled in the transcript. Co-domain assumed R - {1}.</li>
+</ul>
+<ul>
+<li>The "equivalence class" example (odd difference on {1,...,5}) was not stated cleanly. Standard result for "a - b is even" on {1,...,5} gives {1,3,5} and {2,4}; not captured from the lecture.</li>
+</ul>
+<ul>
+<li>The cot^(-1) MCQ answer (option B) in the transcript is partly garbled.</li>
+</ul>
+<ul>
+<li>The sin^(-1)(2x/(1+x^2)) equation and the final x value were not captured cleanly; the lecture uses x = tan theta.</li>
+</ul>
+<h4>5. Inverse trig equations and identities (chunks 17-18)</h4>
+<ul>
+<li><strong>Key formula (lecturer):</strong> tan^(-1) x + tan^(-1) y = tan^(-1)((x + y)/(1 - xy)). The lecturer does not state the condition; in NCERT it holds for xy &lt; 1 (add pi when xy &gt; 1 and x, y &gt; 0). Add this condition in the notes.</li>
+</ul>
+<ul>
+<li><strong>Equation solved (lecturer's MCQ):</strong> 3 sin^(-1)(2x/(1+x^2)) - 4 cos^(-1)((1-x^2)/(1+x^2)) + 2 tan^(-1)(2x/(1-x^2)) = pi/3.</li>
+<ul>
+<li>Substitute x = tan theta (theta in (-pi/4, pi/4)). Then the three terms become 2 theta, 2 theta and 2 theta.</li>
+</ul>
+<ul>
+<li>Equation: 6 theta - 8 theta + 4 theta = pi/3, so 2 theta = pi/3, theta = pi/6, x = tan(pi/6) = <strong>1/sqrt(3)</strong>. Option A.</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Identity proof (chunk 17-18):</strong> tan^(-1)[(sqrt(1+x) - sqrt(1-x))/(sqrt(1+x) + sqrt(1-x))] = pi/4 - (1/2) cos^(-1) x.</li>
+<ul>
+<li>Substitute x = cos 2 theta; simplify to tan(pi/4 - theta); theta = (1/2) cos^(-1) x.</li>
+</ul>
+<ul>
+<li>Transcript is partly garbled; the final statement is the standard NCERT result. Verify before publishing.</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Simplification by substitution (chunk 15-16):</strong> tan^(-1)(sqrt(1+x^2) - 1)/x = (1/2) tan^(-1) x (via x = tan theta, see earlier).</li>
+</ul>
+<ul>
+<li><strong>Useful identities to memorise</strong> (lecturer):</li>
+<ul>
+<li>1 - cos theta = 2 sin^2(theta/2); 1 + cos theta = 2 cos^2(theta/2); sin theta = 2 sin(theta/2) cos(theta/2).</li>
+</ul>
+<ul>
+<li>When sin and cos appear as sin/cos in a ratio, divide top and bottom by cos (lecturer's rule).</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Graph MCQ (2025 pattern):</strong> the given graph passes through (0, 1), (pi/2, 0), (pi, -1), so it is the graph of cos x. Its inverse cos^(-1) x passes through (1, 0), (0, pi/2), (-1, pi). Option C is the lecturer's answer.</li>
+</ul>
+<ul>
+<li><strong>sin(tan^(-1) x) = x / sqrt(1 + x^2)</strong> (via right triangle with p = x, b = 1, h = sqrt(1 + x^2)).</li>
+</ul>
+</section>
+</main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

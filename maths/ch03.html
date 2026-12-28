@@ -1,0 +1,971 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maths · Ch 3 Calculus</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab " href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab on" href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Maths units</div><ul><li><a href="ch01.html">Unit 1. Relations and Functions</a></li><li><a href="ch02.html">Unit 2. Algebra</a></li><li><a href="ch03.html" class="on">Unit 3. Calculus</a></li><li><a href="ch04.html">Unit 4. Vectors and 3D Geometry</a></li><li><a href="ch05.html">Unit 5. Linear Programming</a></li><li><a href="ch06.html">Unit 6. Probability</a></li></ul></aside><main><div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Maths</a> / Unit 3</div><h1>Unit 3: Calculus</h1><div class="weight"><b>Marks and focus:</b> 35 marks (syllabus map in your source).</div><section class="notes"><h4>Syllabus topics covered (from your source, Unit III)</h4>
+<ul>
+<li>Continuity and differentiability; chain, product and quotient rules; implicit and parametric differentiation <span class="imp tiny blue">Little less important</span> </li>
+<li>Second-order derivatives; log differentiation <span class="imp tiny green">Must learn</span> </li>
+<li>Mean value ideas; increasing and decreasing functions; maxima and minima; absolute extrema on a closed interval <span class="imp tiny red">Lesser importance</span> </li>
+<li>Rate of change and related rates <span class="imp tiny red">Lesser importance</span> </li>
+<li>Indefinite integrals: standard forms, substitution, by parts, partial fractions <span class="imp tiny green">Must learn</span> </li>
+<li>Definite integrals and their properties <span class="imp tiny blue">Little less important</span> </li>
+<li>Area under curves and between curves <span class="imp tiny red">Lesser importance</span> </li>
+<li>Differential equations: order and degree; variable separable; homogeneous; linear (integrating factor) <span class="imp tiny red">Lesser importance</span> </li>
+</ul>
+<h4>Core concepts</h4>
+<ul>
+<li><strong>Continuous does not imply differentiable.</strong> |x| is continuous at 0 but not differentiable there. Check the left and right derivatives separately.</li>
+<li><strong>Chain rule:</strong> keep the inner derivative. d/dx sin(3x) = 3cos(3x).</li>
+<li><strong>Log differentiation</strong> turns products and powers into sums.</li>
+<li><strong>Increasing / decreasing:</strong> f′ &gt; 0 on the whole interval means increasing. Use sign changes of f′.</li>
+<li><strong>Maxima and minima:</strong> f′(c) = 0 is not enough. Use the second derivative test (f″ &lt; 0 gives a maximum), or check the sign change of f′.</li>
+<li><strong>Absolute extrema on [a, b]:</strong> compare f(a), f(b) and the critical points inside.</li>
+<li><strong>Related rates:</strong> differentiate first, then substitute the numbers.</li>
+<li><strong>Integration:</strong> add +C. ∫ dx/x = ln|x| + C.</li>
+<li><strong>By parts:</strong> ∫uv dx = u∫v dx − ∫(u′∫v dx) dx. Use ILATE to choose u.</li>
+<li><strong>Definite integrals:</strong> change the limits when you change the variable. ∫ₐᵇ with a &gt; b flips the sign. The integral of an odd function over [−a, a] is 0.</li>
+<li><strong>Area:</strong> use |f(x)|. A negative integral is not a negative area. Split at the points where the curve crosses the axis.</li>
+<li><strong>Linear DE:</strong> dy/dx + Py = Q has IF = e^(∫P dx). For dx/dy + P x = Q, IF = e^(∫P dy).</li>
+<li><strong>Homogeneous DE:</strong> substitute y = vx, so dy/dx = v + x dv/dx.</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">d/dx(xⁿ) = nxⁿ⁻¹;  d/dx(eˣ) = eˣ;  d/dx(ln x) = 1/x;  d/dx(aˣ) = aˣ ln a
+∫ 1/x dx = ln|x| + C;  ∫ eˣ dx = eˣ + C;  ∫ sec²x dx = tan x + C
+Second derivative test: f′(c) = 0 and f″(c) &lt; 0 ⇒ maximum; f″(c) &gt; 0 ⇒ minimum
+IF for dy/dx + Py = Q: e^(∫P dx)
+Rate of area of an equilateral triangle: A = (√3/4)s²; dA/dt = (√3/2)·s·ds/dt</pre>
+<h4>Traps (from your source)</h4>
+<ul>
+<li>✕ Missing +C, or |x| in ln|x|.</li>
+<li>✕ Chain rule with the inner derivative dropped.</li>
+<li>✕ f′(c) = 0 does not guarantee an extremum.</li>
+<li>✕ Absolute extrema: forgetting the endpoints is the most common error.</li>
+<li>✕ IF sign: IF = e^(+∫P dx), not with a minus.</li>
+<li>✕ Degree vs order: (dy/dx)³ has degree 3, and order 1.</li>
+<li>✕ Area: check the region, and whether the curve lies above or below the x-axis.</li>
+</ul>
+<h4>Worked examples</h4>
+<p><strong>Example 1.</strong> Maximum and minimum of f(x) = 2x³ − 15x² + 36x + 1 on [1, 5]. f′(x) = 6(x − 2)(x − 3). Critical points 2 and 3. f(1) = 24, f(2) = 29, f(3) = 28, f(5) = 56. Absolute maximum 56 at x = 5; absolute minimum 24 at x = 1.</p>
+<p><strong>Example 2.</strong> Area between y = |x + 3|, the x-axis, x = −6 and x = 0. The area is the two triangles ∫₋₆⁻³ −(x+3) dx + ∫₋₃⁰ (x+3) dx = 4.5 + 4.5 = 9.</p>
+<h4>Method (write this first)</h4>
+<ol>
+<li>Identify the type: derivative, integral, area, extremum, or differential equation.</li>
+<li>Check continuity and the domain before you differentiate or integrate.</li>
+<li>For an ODE, find the order and degree, then the type (separable, homogeneous, linear).</li>
+</ol>
+<h4>Practice questions (own, not from a board paper)</h4>
+<p><strong>Q1.</strong> Find ∫ x eˣ dx.</p>
+<ul>
+<li><em>Answer:</em> xeˣ − eˣ + C.</li>
+</ul>
+<p><strong>Q2.</strong> The side of a square increases at 2 cm/s. How fast does the area increase when the side is 5 cm?</p>
+<ul>
+<li><em>Answer:</em> dA/dt = 2s·ds/dt = 2·5·2 = 20 cm²/s.</li>
+</ul>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p>Source: official CBSE question papers (cbse.gov.in). 2025 = Set 65/1/1 (80 marks); 2022 = Set 65/1/1 (40 marks). Question text was read from the official PDFs (visually, the 2022 and 2025 PDFs have no text layer). Keys are worked out from the question text and marked "by reasoning"; check them against the printed marking schemes.</p>
+<p><strong>PYQ 3.1 · 2025 · Q3 · 1 M (MCQ).</strong> ∫_{−1}^{1} |x|/x dx (x ≠ 0) = ? (A) −1 (B) 0 (C) 1 (D) 2.</p>
+<ul>
+<li><em>Answer:</em> <strong>(B) 0.</strong> The integrand is odd.</li>
+</ul>
+<p><strong>PYQ 3.2 · 2025 · Q4 · 1 M (MCQ).</strong> Which is NOT a homogeneous function of x and y? (A) y² − xy (B) x − 3y (C) sin²(y/x) + y/x (D) tan x − sec y.</p>
+<ul>
+<li><em>Answer:</em> <strong>(D).</strong> tan x − sec y mixes unlike degrees.</li>
+</ul>
+<p><strong>PYQ 3.3 · 2025 · Q5 · 1 M (MCQ).</strong> f(x) = |x| + |x − 1|. At x = 0 and x = 1: (A) continuous and differentiable (B) differentiable, not continuous (C) continuous, not differentiable (D) neither.</p>
+<ul>
+<li><em>Answer:</em> <strong>(C).</strong></li>
+</ul>
+<p><strong>PYQ 3.4 · 2025 · Q8 · 1 M (MCQ).</strong> Absolute maximum of f(x) = x³ − 3x + 2 on [0, 2]: (A) 0 (B) 2 (C) 4 (D) 5.</p>
+<ul>
+<li><em>Working:</em> f(0) = 2, f(1) = 0, f(2) = 4.</li>
+<li><em>Answer:</em> <strong>(C) 4.</strong></li>
+</ul>
+<p><strong>PYQ 3.5 · 2025 · Q10 · 1 M (MCQ).</strong> ∫ 2^{1/x}/x² dx = k·2^{1/x} + C. k = ?  (A) −1/log 2 (B) −log 2 (C) −1 (D) 1/2.</p>
+<ul>
+<li><em>Working:</em> d/dx 2^{1/x} = −(2^{1/x} log 2)/x².</li>
+<li><em>Answer:</em> <strong>(A) −1/log 2.</strong></li>
+</ul>
+<p><strong>PYQ 3.6 · 2025 · Q12 · 1 M (MCQ).</strong> Integrating factor of (x + 2y³) dy/dx = 2y: (A) e^{y²/2} (B) 1/√y (C) 1/y² (D) e^{−1/y²}.</p>
+<ul>
+<li><em>Working:</em> dx/dy − x/(2y) = y², so IF = e^{∫−dy/(2y)} = y^{−1/2}.</li>
+<li><em>Answer:</em> <strong>(B) 1/√y.</strong></li>
+</ul>
+<p><strong>PYQ 3.7 · 2025 · Q17 · 1 M (MCQ).</strong> Shaded region between the curve y² = x, the line x = 4 and the x-axis (figure). Area = ? (A) ∫₀⁴ x dx (B) ∫₀² y² dy (C) 2∫₀⁴ √x dx (D) ∫₀⁴ √x dx.</p>
+<ul>
+<li><em>Working:</em> the shaded area lies above the x-axis only, so the area is ∫₀⁴ √x dx.</li>
+<li><em>Answer:</em> <strong>(D).</strong></li>
+</ul>
+<p><strong>PYQ 3.8 · 2025 · Q20 · 1 M (Assertion–Reason).</strong> A: f(x) = 3x − 8 for x ≤ 5, 2k for x &gt; 5, is continuous at x = 5 for k = 5/2. R: f is continuous at a iff left limit = right limit = f(a).</p>
+<ul>
+<li><em>Working:</em> the left limit at 5 is 7, so 2k = 7, k = 7/2. A is false; R is true.</li>
+<li><em>Answer:</em> <strong>(D).</strong></li>
+</ul>
+<p><strong>PYQ 3.9 · 2025 · Q21(a) · 2 M.</strong> Differentiate 2^{cos²x} w.r.t. cos²x.</p>
+<ul>
+<li><em>Answer:</em> <strong>2^{cos²x} · log 2.</strong></li>
+</ul>
+<p><strong>PYQ 3.10 · 2025 · Q21(b) (OR) · 2 M.</strong> If tan⁻¹(x² + y²) = a², find dy/dx.</p>
+<ul>
+<li><em>Working:</em> x² + y² = tan a² is constant, so 2x + 2y dy/dx = 0.</li>
+<li><em>Answer:</em> <strong>dy/dx = −x/y.</strong></li>
+</ul>
+<p><strong>PYQ 3.11 · 2025 · Q24 · 2 M.</strong> Intervals where f(x) = 5x^{3/2} − 3x^{5/2} is (i) increasing (ii) decreasing.</p>
+<ul>
+<li><em>Working:</em> f′(x) = (15/2)√x (1 − x).</li>
+<li><em>Answer:</em> <strong>(i) increasing on (0, 1); (ii) decreasing on (1, ∞).</strong></li>
+</ul>
+<p><strong>PYQ 3.12 · 2025 · Q26 · 3 M.</strong> Side of an equilateral triangle increases at 3 cm/s. Rate of change of area at side 15 cm?</p>
+<ul>
+<li><em>Answer:</em> <strong>dA/dt = (√3/2)(15)(3) = 45√3/2 ≈ 38.97 cm²/s.</strong></li>
+</ul>
+<p><strong>PYQ 3.13 · 2025 · Q28(a) · 3 M.</strong> Find ∫ (x + sin x)/(1 + cos x) dx.</p>
+<ul>
+<li><em>Working:</em> ∫x/(1+cos x) = x tan(x/2) + 2 ln|cos(x/2)|; ∫sin x/(1+cos x) = −ln(1+cos x) = −ln 2 − 2 ln|cos(x/2)|. The logs cancel up to a constant.</li>
+<li><em>Answer:</em> <strong>x tan(x/2) + C.</strong></li>
+</ul>
+<p><strong>PYQ 3.14 · 2025 · Q28(b) (OR) · 3 M.</strong> Evaluate ∫₀^{π/4} dx/(cos³x √(2 sin 2x)).</p>
+<ul>
+<li><em>Working:</em> put t = tan x. The integrand becomes ½(1 + t²) t^{−1/2} dt on [0, 1]. The integral is ½(2 + 2/5) = 6/5.</li>
+<li><em>Answer:</em> <strong>6/5.</strong></li>
+</ul>
+<p><strong>PYQ 3.15 · 2025 · Q31 · 3 M.</strong> Sketch y = |x + 3| and find the area between the curve, the x-axis, x = −6 and x = 0.</p>
+<ul>
+<li><em>Working:</em> ∫₋₆⁻³ −(x+3) dx + ∫₋₃⁰ (x+3) dx = 4.5 + 4.5.</li>
+<li><em>Answer:</em> <strong>9 square units.</strong></li>
+</ul>
+<p><strong>PYQ 3.16 · 2025 · Q32(b) (OR) · 5 M.</strong> x = a(cos θ + log tan(θ/2)), y = sin θ. Find d²y/dx² at θ = π/4.</p>
+<ul>
+<li><em>Working:</em> dy/dx = tan θ / a; d²y/dx² = sin θ/(a² cos⁴θ).</li>
+<li><em>Answer:</em> <strong>2√2 / a²</strong> at θ = π/4.</li>
+</ul>
+<p><strong>PYQ 3.17 · 2025 · Q33 · 5 M.</strong> Absolute maximum and minimum of f(x) = 2x³ − 15x² + 36x + 1 on [1, 5].</p>
+<ul>
+<li><em>Working:</em> f′ = 6(x − 2)(x − 3). f(1) = 24, f(2) = 29, f(3) = 28, f(5) = 56.</li>
+<li><em>Answer:</em> <strong>absolute max 56 at x = 5; absolute min 24 at x = 1.</strong></li>
+</ul>
+<p><strong>PYQ 3.18 · 2025 · Q36 · case study (solar panel) · 4 M.</strong> Material 300 m; partition parallel to the y-side; x perpendicular to it; y parallel.</p>
+<ul>
+<li><em>(i)</em> Material parallel to the partition: <strong>2x + 3y = 300</strong> (2x for the two outer sides perpendicular to the partition, 3y for the two outer sides parallel to it plus the partition). Check this reading against the printed answer.</li>
+<li><em>(ii)</em> Area: <strong>A = x(300 − 2x)/3.</strong></li>
+<li><em>(iii)(a)</em> A′ = 0 gives x = 75; A″ = −4/3 &lt; 0. Max area <strong>3750 m²</strong> (y = 50).</li>
+<li><em>(iii)(b)</em> First derivative test: maximum <strong>3750 m²</strong>.</li>
+</ul>
+<p><strong>PYQ 3.19 · 2023 · Q35 · 4 M.</strong> Area bounded by y = x², y = x + 2 and the x-axis, by integration.</p>
+<ul>
+<li><em>Working:</em> the curves meet at x = −1 and x = 2. Area between the line (above) and the parabola (below) over [−1, 2] = ∫₋₁² (x + 2 − x²) dx = 9/2.</li>
+<li><em>Answer:</em> <strong>9/2 square units.</strong> Check the region against the printed figure.</li>
+</ul>
+<p><strong>PYQ 3.20 · 2022 · Q1 · 2 M.</strong> Find the sum of the order and degree of (x + dy/dx)² = (dy/dx)² + 1.</p>
+<ul>
+<li><em>Working:</em> expanding gives 2x·dy/dx = 1 − x². Order 1; degree 1 after clearing. Sum 2.</li>
+<li><em>Answer:</em> <strong>2.</strong> (Degree is read after the equation is written as a polynomial in the derivatives.)</li>
+</ul>
+<p><strong>PYQ 3.21 · 2022 · Q3(a) · 2 M.</strong> d/dx F(x) = sec⁴x / cosec⁴x; F(π/4) = π/4. Find F(x).</p>
+<ul>
+<li><em>Working:</em> d/dx F = tan⁴x, so F = tan³x/3 − tan x + x + C; C = 2/3.</li>
+<li><em>Answer:</em> <strong>F(x) = tan³x/3 − tan x + x + 2/3.</strong></li>
+</ul>
+<p><strong>PYQ 3.22 · 2022 · Q3(b) (OR) · 2 M.</strong> Find ∫ (log x − 3)/(log x)⁴ dx.</p>
+<ul>
+<li><em>Working:</em> d/dx[x/(log x)³] = (log x − 3)/(log x)⁴.</li>
+<li><em>Answer:</em> <strong>x/(log x)³ + C.</strong></li>
+</ul>
+<p><strong>PYQ 3.23 · 2022 · Q9(a) · 3 M.</strong> Find ∫ dx/(√x + ∛x).</p>
+<ul>
+<li><em>Working:</em> x = t⁶ gives ∫ 6t³/(t+1) dt.</li>
+<li><em>Answer:</em> <strong>2t³ − 3t² + 6t − 6 ln|t + 1| + C, with t = x^{1/6}.</strong></li>
+</ul>
+<p><strong>PYQ 3.24 · 2022 · Q9(b) (OR) · 3 M.</strong> Evaluate ∫₀^{π/2} cos x/((1 + sin x)(4 + sin x)) dx.</p>
+<ul>
+<li><em>Working:</em> u = sin x gives (1/3)∫₀¹ [1/(1+u) − 1/(4+u)] du.</li>
+<li><em>Answer:</em> <strong>(1/3) ln(8/5).</strong></li>
+</ul>
+<p><strong>PYQ 3.25 · 2022 · Q10 · 3 M.</strong> Particular solution of x dy/dx + x cos²(y/x) = y, with y = π/4 at x = 1.</p>
+<ul>
+<li><em>Working:</em> y = vx gives sec²v dv = −dx/x, so tan v = 1 − ln x.</li>
+<li><em>Answer:</em> <strong>y = x tan⁻¹(1 − ln x).</strong></li>
+</ul>
+<p><strong>PYQ 3.26 · 2022 · Q11(a) · 4 M.</strong> Area of {4x² + 9y² ≤ 36, 2x + 3y ≥ 6} by integration.</p>
+<ul>
+<li><em>Working:</em> scale X = x/3, Y = y/2 to the unit disk; the line becomes X + Y = 1, a segment of area π/4 − 1/2. Multiply by 6.</li>
+<li><em>Answer:</em> <strong>3π/2 − 3 square units.</strong></li>
+</ul>
+<p><strong>PYQ 3.27 · 2022 · Q11(b) (OR) · 4 M.</strong> Area bounded by x − y + 1 = 0, x = −2, x = 3 and the x-axis.</p>
+<ul>
+<li><em>Working:</em> ∫₋₂⁻¹ −(x+1) dx + ∫₋₁³ (x+1) dx = ½ + 8.</li>
+<li><em>Answer:</em> <strong>17/2 square units.</strong></li>
+</ul>
+<p><strong>PYQ 3.28 · 2022 · Q13 · 4 M.</strong> Evaluate ∫₀^π x/(1 + sin x) dx.</p>
+<ul>
+<li><em>Working:</em> ∫₀^π x f(sin x) dx = (π/2)∫₀^π f(sin x) dx; ∫₀^π dx/(1 + sin x) = 2.</li>
+<li><em>Answer:</em> <strong>π.</strong></li>
+</ul>
+</div>
+<h4>Practice bank (own questions, with answers)</h4>
+<p>These are written for practice. They are not board questions.</p>
+<p><strong>P1.</strong> Differentiate x² sin x.</p>
+<ul>
+<li><em>Answer:</em> 2x sin x + x² cos x.</li>
+</ul>
+<p><strong>P2.</strong> Differentiate e^(3x).</p>
+<ul>
+<li><em>Answer:</em> 3e^(3x).</li>
+</ul>
+<p><strong>P3.</strong> Differentiate log(sec x).</p>
+<ul>
+<li><em>Answer:</em> tan x.</li>
+</ul>
+<p><strong>P4.</strong> Differentiate √(1 + x²).</p>
+<ul>
+<li><em>Answer:</em> x / √(1 + x²).</li>
+</ul>
+<p><strong>P5.</strong> If y = xˣ, find dy/dx.</p>
+<ul>
+<li><em>Answer:</em> xˣ(1 + log x).</li>
+</ul>
+<p><strong>P6.</strong> Check continuity and differentiability of f(x) = |x − 2| at x = 2.</p>
+<ul>
+<li><em>Answer:</em> Continuous (f(2) = 0 and both limits are 0). Not differentiable (left slope −1, right slope +1).</li>
+</ul>
+<p><strong>P7.</strong> Evaluate ∫ x eˣ dx.</p>
+<ul>
+<li><em>Answer:</em> (x − 1)eˣ + C.</li>
+</ul>
+<p><strong>P8.</strong> Evaluate ∫ dx/(x² − 1).</p>
+<ul>
+<li><em>Answer:</em> ½ log|(x − 1)/(x + 1)| + C.</li>
+</ul>
+<p><strong>P9.</strong> Evaluate ∫₀^(π/2) sin² x dx.</p>
+<ul>
+<li><em>Answer:</em> π/4.</li>
+</ul>
+<p><strong>P10.</strong> Evaluate ∫ dx/(1 + cos x).</p>
+<ul>
+<li><em>Answer:</em> tan(x/2) + C.</li>
+</ul>
+<p><strong>P11.</strong> Find the area under y = x² from x = 0 to x = 3.</p>
+<ul>
+<li><em>Answer:</em> 9 square units.</li>
+</ul>
+<p><strong>P12.</strong> Find the absolute max and min of f(x) = x³ − 3x on [−2, 2].</p>
+<ul>
+<li><em>Answer:</em> f(−2) = −2, f(−1) = 2, f(1) = −2, f(2) = 2. Max 2, min −2.</li>
+</ul>
+<p><strong>P13.</strong> Find the intervals where f(x) = x³ − 3x is increasing.</p>
+<ul>
+<li><em>Answer:</em> f′ = 3(x² − 1) &gt; 0 for |x| &gt; 1. Increasing on (−∞, −1) and (1, ∞).</li>
+</ul>
+<p><strong>P14.</strong> The radius of a sphere increases at 0.5 cm/s. Find dV/dt when r = 2 cm.</p>
+<ul>
+<li><em>Answer:</em> dV/dt = 4πr²(dr/dt) = 4π × 4 × 0.5 = 8π cm³/s.</li>
+</ul>
+<p><strong>P15.</strong> Solve dy/dx = xy with y(0) = 1.</p>
+<ul>
+<li><em>Answer:</em> y = e^(x²/2).</li>
+</ul>
+<p><strong>P16.</strong> Find the order and degree of y'' + (y')³ = 0.</p>
+<ul>
+<li><em>Answer:</em> Order 2, degree 1.</li>
+</ul>
+<p><strong>P17.</strong> Find the integrating factor of dy/dx + y = x.</p>
+<ul>
+<li><em>Answer:</em> eˣ.</li>
+</ul>
+<p><strong>P18.</strong> Find the area between y = x and y = x² from 0 to 1.</p>
+<ul>
+<li><em>Answer:</em> ∫₀¹ (x − x²) dx = 1/6.</li>
+</ul>
+<p><strong>P19.</strong> Find the minimum value of f(x) = x + 4/x for x &gt; 0.</p>
+<ul>
+<li><em>Answer:</em> f′ = 1 − 4/x² = 0 at x = 2; f″ &gt; 0, so minimum value f(2) = 4.</li>
+</ul>
+<p><strong>P20.</strong> Evaluate ∫₀¹ x dx using the limit of a sum (or directly).</p>
+<ul>
+<li><em>Answer:</em> 1/2.</li>
+</ul></section><section class="video-notes"><h3>Video notes: Continuity, Differentiability, Derivatives and Applications (Book 1 one-shot)</h3>
+<p><strong>Source:</strong> Deepak Sir, Class 12 Maths Book 1 one-shot (NCERT Wallah, YouTube nbruaXpyTjk), chunks 0-50. Items marked Not verified come from garbled transcript fragments or general knowledge and must be checked before use.</p>
+<h4>9. Continuity (chapter 5, chunks 30-34)</h4>
+<h4>Definition</h4>
+<ul>
+<li>f is continuous at x = c if: LHL (left-hand limit) = RHL (right-hand limit) = f(c), and f(c) is defined.</li>
+</ul>
+<ul>
+<li>Method (lecturer's three-step test):</li>
+</ul>
+<p>1. Find LHL: lim (x -&gt; c-) f(x), using the formula just to the left of c.</p>
+<p>2. Find RHL: lim (x -&gt; c+) f(x), using the formula just to the right of c.</p>
+<p>3. Compare both with f(c).</p>
+<ul>
+<li>If all three are equal, f is continuous at c. If not, f is discontinuous at c.</li>
+</ul>
+<h4>Worked examples (lecturer)</h4>
+<ul>
+<li>f piecewise: f(x) = 2x + 3 for x &lt; 2 and 2x - 3 for x &gt;= 2 (with f(2) per definition). LHL at 2 = 2(2) + 3 = 7; RHL at 2 = 2(2) - 3 = 1. LHL != RHL, so <strong>discontinuous at x = 2</strong>.</li>
+</ul>
+<ul>
+<li>Continuity at x = 1 for f(x) = 5x - 4 (x &lt;= 1) and 4x - 3 (x &gt; 1): LHL = 5 - 4 = 1, RHL = 4 - 3 = 1, f(1) = 5 - 4 = 1. All equal, so <strong>continuous at x = 1</strong>.</li>
+</ul>
+<ul>
+<li>Finding a and b: f(x) = 5 for x &lt;= 2; ax + b for 2 &lt; x &lt; 10; 21 for x &gt;= 10; continuous everywhere.</li>
+<ul>
+<li>At x = 2: LHL = 5 = 2a + b.</li>
+</ul>
+<ul>
+<li>At x = 10: RHL = 21 = 10a + b.</li>
+</ul>
+<ul>
+<li>Solve: 8a = 16, so a = 2; then b = 5 - 4 = 1. <strong>a = 2, b = 1</strong> (lecturer: option D).</li>
+</ul>
+</ul>
+<ul>
+<li>f(x) = x^2 sin(1/x) for x != 0 and f(0) = 0: LHL = RHL = f(0) = 0 (since |sin| &lt;= 1 and x^2 -&gt; 0). <strong>Continuous at 0</strong>.</li>
+</ul>
+<ul>
+<li>f(x) = k cos x / (pi - 2x) for x != pi/2 and f(pi/2) = 3: limit as x -&gt; pi/2 gives k/2, so <strong>k = 6</strong>. (Use cos x = sin(pi/2 - x) and then sin(t)/t -&gt; 1 with t = pi/2 - x.)</li>
+</ul>
+<ul>
+<li>Greatest integer function [x]: discontinuous at every integer; continuous at all non-integers.</li>
+</ul>
+<ul>
+<li>Continuity at x = pi for f(x) = x^2 - sin x + 5: f(pi) = pi^2 + 5 (since sin pi = 0), so <strong>continuous</strong>.</li>
+</ul>
+<h4>Quick facts (lecturer)</h4>
+<ul>
+<li>Polynomial functions: continuous everywhere.</li>
+</ul>
+<ul>
+<li>Trigonometric functions: continuous on their domains.</li>
+</ul>
+<ul>
+<li>Exponential functions: continuous on R.</li>
+</ul>
+<ul>
+<li>Modulus function: continuous everywhere.</li>
+</ul>
+<ul>
+<li>Sum, difference, product of continuous functions are continuous. Quotient is continuous where the denominator is non-zero.</li>
+</ul>
+<ul>
+<li>L'Hopital's rule is NOT in the syllabus (lecturer says so); use the standard limit sin x / x -&gt; 1 instead.</li>
+</ul>
+<h4>10. Differentiability (chapter 5, chunk 34, started)</h4>
+<h4>Definition</h4>
+<ul>
+<li>LHD at c: lim (h -&gt; 0) [f(c - h) - f(c)] / (-h).</li>
+</ul>
+<ul>
+<li>RHD at c: lim (h -&gt; 0) [f(c + h) - f(c)] / h.</li>
+</ul>
+<ul>
+<li>f is differentiable at c iff LHD = RHD (finite). Differentiable implies continuous, but continuous does NOT imply differentiable.</li>
+</ul>
+<h4>Worked example (lecturer)</h4>
+<ul>
+<li>f(x) = x - 1 for x &lt; 2 and 2x - 3 for x &gt;= 2. At x = 2: f(2) = 1.</li>
+<ul>
+<li>LHD = 1 (from x - 1). RHD = 2 (from 2x - 3). LHD != RHD, so <strong>not differentiable at x = 2</strong>.</li>
+</ul>
+<ul>
+<li>Note: the function IS continuous at 2 (both limits = 1), but not differentiable.</li>
+</ul>
+</ul>
+<h4>11. Differentiation: formulas, rules, log, implicit, parametric, second derivative (chunks 35-40)</h4>
+<h4>Standard derivatives (lecturer)</h4>
+<ul>
+<li>d/dx x^n = n x^(n-1); d/dx sqrt(x) = 1/(2 sqrt x); d/dx log x = 1/x; constant -&gt; 0.</li>
+</ul>
+<ul>
+<li>d/dx a^x = a^x log a (so d/dx 2^x = 2^x log 2).</li>
+</ul>
+<ul>
+<li>d/dx sin x = cos x; cos x -&gt; -sin x; tan x -&gt; sec^2 x; cot x -&gt; -cosec^2 x; sec x -&gt; sec x tan x; cosec x -&gt; -cosec x cot x.</li>
+</ul>
+<h4>Rules</h4>
+<ul>
+<li>Sum/difference: differentiate term by term.</li>
+</ul>
+<ul>
+<li>Product rule: (uv)' = u'v + uv'. (Example: d/dx(x sin x) = sin x + x cos x.)</li>
+</ul>
+<ul>
+<li>Quotient rule: (u/v)' = (u'v - uv')/v^2. (Example: d/dx(x / sin x) = (sin x - x cos x)/sin^2 x.)</li>
+</ul>
+<ul>
+<li>Chain rule (lecturer's method): differentiate the outside function first, then multiply by the derivative of the inside.</li>
+</ul>
+<h4>Logarithm properties (lecturer)</h4>
+<ul>
+<li>log(ab) = log a + log b; log(a/b) = log a - log b (same base); log(a^m) = m log a.</li>
+</ul>
+<ul>
+<li>Base change: log_b x = log x / log b; log_b b = 1; log 1 = 0.</li>
+</ul>
+<ul>
+<li>In this chapter, plain "log" means natural log (base e), also written ln.</li>
+</ul>
+<h4>Second-order derivative</h4>
+<ul>
+<li>d^2y/dx^2 is the derivative of dy/dx. Example: f = x + sin x gives f' = 1 + cos x, f'' = -sin x.</li>
+</ul>
+<h4>Implicit differentiation (lecturer)</h4>
+<ul>
+<li>sin(xy) = 1: differentiate with product rule; result dy/dx = -y/x (lecturer: option D).</li>
+</ul>
+<ul>
+<li>Equation x^3 + x^2 y + x y^2 + y^3 = 0 (as reconstructed from the transcript): dy/dx = -(3x^2 + 2xy + y^2) / (x^2 + 2xy + 3y^2).</li>
+</ul>
+<ul>
+<li>Rule: when differentiating a term in y, multiply by dy/dx.</li>
+</ul>
+<h4>Log differentiation (lecturer's method)</h4>
+<ul>
+<li>For y = u + v with u = (log x)^x and v = x^(log x), differentiate u and v separately:</li>
+<ul>
+<li>log u = x log(log x), so du/dx = u (log log x + 1/log x).</li>
+</ul>
+<ul>
+<li>log v = (log x)^2, so dv/dx = v * 2 log x / x = 2 x^(log x - 1) log x.</li>
+</ul>
+<ul>
+<li>Hence dy/dx = (log x)^x (log log x + 1/log x) + 2 x^(log x - 1) log x.</li>
+</ul>
+<ul>
+<li>Note: the lecturer said answers may look different but be equivalent; check by substitution.</li>
+</ul>
+</ul>
+<h4>Derivative from an inverse trig identity (lecturer)</h4>
+<ul>
+<li>y = sin^(-1)(2^x / (1 + 4^x)): put 2^x = tan theta, so y = 2 tan^(-1)(2^x); dy/dx = 2 * 2^x log 2 / (1 + 4^x).</li>
+</ul>
+<h4>Parametric differentiation (lecturer)</h4>
+<ul>
+<li>If x = f(theta), y = g(theta): dy/dx = (dy/dtheta)/(dx/dtheta).</li>
+</ul>
+<ul>
+<li>Example: x = a(cos theta + theta sin theta), y = a(sin theta - theta cos theta). dy/dtheta = a theta sin theta; dx/dtheta = a theta cos theta; dy/dx = tan theta.</li>
+<ul>
+<li>The lecturer first wrote -tan theta and then corrected it to +tan theta after checking the signs. The final value is tan theta.</li>
+</ul>
+</ul>
+<h4>Worked MCQ-type results (lecturer)</h4>
+<ul>
+<li>y = sin^(-1)x + sin^(-1)sqrt(1 - x^2) = pi/2, so dy/dx = 0 (lecturer's result).</li>
+</ul>
+<ul>
+<li>The equation cos y = x cos(a + y) gives dy/dx = cos^2(a + y) / sin a. The lecturer's proof is "hence proved".</li>
+</ul>
+<ul>
+<li>Equation x sqrt(1 + y) + y sqrt(1 + x) = 0: square both sides, then x^2(1 + y) = y^2(1 + x). Factor (x - y)(x + y + xy) = 0. Excluding x = y gives y = -x/(1 + x), so <strong>dy/dx = -1/(1 + x)^2</strong>.</li>
+<ul>
+<li>Correction: the lecturer reached "-1/(1 + x^2)" on screen; the correct value is -1/(1 + x)^2 (derived above).</li>
+</ul>
+</ul>
+<ul>
+<li>Second-derivative proof: y = sin^(-1)x gives (1 - x^2) y'' - x y' = 0 (lecturer's proof).</li>
+</ul>
+<ul>
+<li>d/dx of a parametric pair with v = sin^2 x and u = e^(cos x): dv/du = 2 sin x cos x / (-e^(cos x) sin x) = -2 cos x / e^(cos x). The lecturer's numerator/denominator layout was garbled in the transcript; this is the cleaned result.</li>
+</ul>
+<h4>Not verified (chunks 35-40)</h4>
+<ul>
+<li>The implicit equation for the x^3 + x^2 y + x y^2 + y^3 example is reconstructed from fragments; check the source before publishing the exact equation.</li>
+</ul>
+<ul>
+<li>The log-differentiation example (log x)^x + x^(log x) is reconstructed from fragments; the final form is the method result, not a transcript-verified answer.</li>
+</ul>
+<ul>
+<li>The sin^(-1) forms in the 2^x example are read from the lecture; the final values match the method.</li>
+</ul>
+<ul>
+<li>The sign in the parametric example is corrected in the lecture itself (-tan to +tan). The final answer tan theta is standard.</li>
+</ul>
+<h4>Not verified (chunks 29-34)</h4>
+<ul>
+<li>The a^(-1) algebra in chunk 30: the transcript is partly garbled; re-derive from a^3 - 6a^2 + 5a + 11I = 0 before publishing.</li>
+</ul>
+<ul>
+<li>The AB = 8I worked MCQ: the matrices captured from the transcript fail the check AB = 8I, so no numerical answer is given.</li>
+</ul>
+<ul>
+<li>Piecewise definitions in the continuity examples are partly garbled (the exact breakpoints for the a, b problem). Check the source.</li>
+</ul>
+<h4>12. Application of derivatives: rate of change (chunks 41-46)</h4>
+<h4>Method (lecturer)</h4>
+<ul>
+<li>Write the relation between the quantities, differentiate with respect to time t, then substitute the given values.</li>
+</ul>
+<ul>
+<li>Use the sign convention: increasing quantity -&gt; positive rate; decreasing -&gt; negative rate.</li>
+</ul>
+<h4>Worked examples (lecturer)</h4>
+<ul>
+<li><strong>Point on a curve:</strong> 6y = x^3 + 2 (as reconstructed), with dy/dt = 8 dx/dt (lecturer: "y changes 8 times as fast as x").</li>
+<ul>
+<li>Differentiate: 6 dy/dt = 3x^2 dx/dt, so 48 = 3x^2 gives x^2 = 16, x = 4 or -4.</li>
+</ul>
+<ul>
+<li>x = 4 gives 6y = 66, so y = 11, point (4, 11). x = -4 gives 6y = -62, so y = -31/3, point (-4, -31/3).</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Rectangle:</strong> dx/dt = -3 (length shrinking), dy/dt = 2 (width growing), x = 10, y = 6.</li>
+<ul>
+<li>Area A = xy: dA/dt = x dy/dt + y dx/dt = 10(2) + 6(-3) = 2 cm^2/s (increasing).</li>
+</ul>
+<ul>
+<li>Perimeter P = 2(x + y): dP/dt = 2(-3 + 2) = -2 cm/s.</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Conical sand heap:</strong> r = 6h (the lecturer's height/radius ratio), V = (1/3) pi r^2 h = 12 pi h^3, so dV/dt = 36 pi h^2 dh/dt. At h = 4: dh/dt = (dV/dt) / (36 pi * 16) = (12) / (576 pi) = 1/(48 pi) when dV/dt = 12 (lecturer's value).</li>
+</ul>
+<ul>
+<li><strong>Ladder against a wall:</strong> length 5 m, x = base distance, y = height, x^2 + y^2 = 25.</li>
+<ul>
+<li>Differentiate: 2x dx/dt + 2y dy/dt = 0.</li>
+</ul>
+<ul>
+<li>At x = 4 (so y = 3), dx/dt = 2: 8(2) + 6 dy/dt = 0, so dy/dt = -8/3 m/s (height falls).</li>
+</ul>
+</ul>
+<ul>
+<li><strong>Marginal revenue:</strong> R(x) = 3x^2 + 36x (as reconstructed), MR = dR/dx = 6x + 36. At x = 15: MR = 126 (lecturer's option D).</li>
+</ul>
+<h4>13. Increasing and decreasing functions (chunks 43-46)</h4>
+<h4>Definitions (lecturer)</h4>
+<ul>
+<li>Increasing: f'(x) &gt;= 0. Strictly increasing: f'(x) &gt; 0.</li>
+</ul>
+<ul>
+<li>Decreasing: f'(x) &lt;= 0. Strictly decreasing: f'(x) &lt; 0.</li>
+</ul>
+<h4>Procedure (lecturer)</h4>
+<p>1. Find f'(x). 2. Set f'(x) = 0 to get critical points. 3. Mark the critical points on a number line. 4. Test the sign of f' in each interval. 5. Positive interval = increasing; negative interval = decreasing.</p>
+<h4>Worked examples (lecturer)</h4>
+<ul>
+<li>f(x) = 4x^3 - 6x^2 - 72x + 30. f'(x) = 12x^2 - 12x - 72 = 12(x - 3)(x + 2).</li>
+<ul>
+<li>Critical points: x = 3 and x = -2.</li>
+</ul>
+<ul>
+<li>Increasing on (-infinity, -2) union (3, infinity); decreasing on (-2, 3).</li>
+</ul>
+</ul>
+<ul>
+<li>f(x) = x^3 + 1/x^3 (as reconstructed), x != 0. f'(x) = 3(x^6 - 1)/x^4. Critical points: x = -1 and x = 1.</li>
+<ul>
+<li>Increasing on (-infinity, -1] union [1, infinity); decreasing on [-1, 0) union (0, 1] (x = 0 is outside the domain).</li>
+</ul>
+</ul>
+<ul>
+<li>f(x) = x^2 e^(-x). f'(x) = x e^(-x)(2 - x). Critical points: 0 and 2.</li>
+<ul>
+<li>Increasing on (0, 2); decreasing on (-infinity, 0) union (2, infinity).</li>
+</ul>
+</ul>
+<ul>
+<li>Exponential note (lecturer): e^(-x) &gt; 0 for every real x, so e^(-x) never changes sign; the factor e^(-x) can be dropped when finding critical points.</li>
+</ul>
+<ul>
+<li>Proof-type question (lecturer): to show f is increasing on [0, pi/2], show f'(theta) &gt; 0 on that interval. Lecturer's reasoning: the squared term is positive, and the sign depends on cos theta, which is positive on the first quadrant.</li>
+</ul>
+<h4>14. Maxima and minima (chunk 46, started)</h4>
+<h4>Method (lecturer)</h4>
+<ul>
+<li>Critical points are where f'(x) = 0 (or undefined).</li>
+</ul>
+<ul>
+<li>Maxima/minima occur only at critical points.</li>
+</ul>
+<ul>
+<li>Tests: first derivative test (sign change of f') and second derivative test (sign of f'').</li>
+</ul>
+<h4>Worked example (lecturer)</h4>
+<ul>
+<li>f(x) = (x - 2)^4 (x + 1)^3. f'(x) = (x - 2)^3 (x + 1)^2 (7x - 2) (checked with sympy).</li>
+<ul>
+<li>Critical points: x = -1, x = 2/7, x = 2.</li>
+</ul>
+<ul>
+<li>Sign analysis: f' changes sign at 2/7 (+ to -): <strong>local maximum at x = 2/7</strong>.</li>
+</ul>
+<ul>
+<li>f' changes sign at 2 (- to +): <strong>local minimum at x = 2</strong>.</li>
+</ul>
+<ul>
+<li>f' does NOT change sign at -1 ((x + 1)^2 &gt;= 0): <strong>point of inflection at x = -1</strong>, not an extremum.</li>
+</ul>
+</ul>
+<ul>
+<li>Lecturer's question type: "find points of local maxima, local minima and points of inflection." Answer as above.</li>
+</ul>
+<h4>Not verified (chunks 35-46)</h4>
+<ul>
+<li>The 6y = x^3 + 2 relation in the curve example is reconstructed from fragments; the numbers (x = +/-4, y = 11, -31/3) follow from it.</li>
+</ul>
+<ul>
+<li>The R(x) for marginal revenue is not captured exactly; only the result 6x + 36 and MR(15) = 126 are used.</li>
+</ul>
+<ul>
+<li>The x^3 + 1/x^3 function is reconstructed from a garbled line; the intervals follow from f' as stated.</li>
+</ul>
+<ul>
+<li>The f(theta) proof example is not captured in full; only the method is recorded.</li>
+</ul>
+<h4>15. Maxima and minima: tests, absolute extrema, word problems, trig exercise (chunks 47-50)</h4>
+<h4>First derivative test (lecturer)</h4>
+<ul>
+<li>Check the sign of f' just left and right of each critical point.</li>
+</ul>
+<ul>
+<li>f' changes + to - : local maximum. f' changes - to + : local minimum. No sign change: neither (inflection/no extremum).</li>
+</ul>
+<h4>Second derivative test (lecturer)</h4>
+<ul>
+<li>At a critical point c: if f''(c) &lt; 0, local maximum; if f''(c) &gt; 0, local minimum.</li>
+</ul>
+<ul>
+<li>If f''(c) = 0, the test fails; use the first derivative test.</li>
+</ul>
+<h4>Absolute maximum and minimum on a closed interval (lecturer)</h4>
+<ul>
+<li>Evaluate f at critical points inside the interval and at both endpoints.</li>
+</ul>
+<ul>
+<li>Largest value = absolute maximum; smallest value = absolute minimum.</li>
+</ul>
+<ul>
+<li>Example: f(x) = 2x^3 - 15x^2 + 36x on [1, 5]. f'(x) = 6(x - 2)(x - 3). Values: f(1) = 23, f(2) = 28, f(3) = 27, f(5) = 55. <strong>Absolute maximum = 55 at x = 5; absolute minimum = 23 at x = 1.</strong> (Checked by hand.)</li>
+</ul>
+<h4>Word problem: open box from an 18 cm square tin (lecturer)</h4>
+<ul>
+<li>Cut a square of side x from each corner and fold up. Base is (18 - 2x) by (18 - 2x), height x.</li>
+</ul>
+<ul>
+<li>V = x(18 - 2x)^2. dV/dx = 12(x - 3)(x - 9). Only x = 3 lies in (0, 9).</li>
+</ul>
+<ul>
+<li>d^2V/dx^2 at x = 3 = -72 &lt; 0, so x = 3 gives the maximum volume V = 432 cm^3. (Checked by hand.)</li>
+</ul>
+<h4>Word problem: largest cone inside a sphere (lecturer; statement: prove the cone volume is 8/27 of the sphere)</h4>
+<ul>
+<li>Sphere radius R; cone radius r, height h, with r^2 = 2hR - h^2 (from Pythagoras on the cross-section).</li>
+</ul>
+<ul>
+<li>Substitute r^2 to write V(h) = (1/3) pi (2hR - h^2) h. Maximise: dV/dh = 0 gives h = 4R/3.</li>
+</ul>
+<ul>
+<li>Then r^2 = 8R^2/9, and V = (32/81) pi R^3 = (8/27) * (4/3) pi R^3. <strong>Ratio 8/27</strong> (checked by hand).</li>
+</ul>
+<ul>
+<li>Second derivative test confirms maximum (lecturer).</li>
+</ul>
+<h4>Trigonometric increase/decrease exercise (lecturer, chunk 50)</h4>
+<ul>
+<li>f(x) = sin x + cos x on [0, 2pi]. f'(x) = cos x - sin x = 0 gives tan x = 1, so x = pi/4 and x = 5pi/4 (checked).</li>
+</ul>
+<ul>
+<li>Increasing on [0, pi/4] union [5pi/4, 2pi]; decreasing on [pi/4, 5pi/4].</li>
+</ul>
+<h4>Homework/other items mentioned by the lecturer (not captured in full)</h4>
+<ul>
+<li>A maxima/minima problem where f(x) must have a maximum at x = 1 on [0, 2] and the answer is a = 120 (lecturer). The function was garbled in the transcript; the answer is reported as the lecturer's, not verified.</li>
+</ul>
+<ul>
+<li>Increasing/decreasing class: problems in the PYQ series of 2023–2025 (lecturer's claim; not verified).</li>
+</ul>
+<h4>Not verified (chunks 47-50)</h4>
+<ul>
+<li>The "a = 120" problem: the function was garbled; only the lecturer's final value is recorded.</li>
+</ul>
+<ul>
+<li>The lecturer's remark that the 2025 PYQ used 5-mark absolute extrema problems is his own claim; not verified.</li>
+</ul>
+</section>
+<section class="video-notes"><h3>Video notes: Integrals, Area and Differential Equations (Book 2 one-shot)</h3>
+<h4>1. Indefinite integrals: basics (chunks 1-2)</h4>
+<ul>
+<li>Integration is the reverse of differentiation. If d/dx F(x) = f(x), then the integral of f(x) dx = F(x) + C (C = arbitrary constant).</li>
+<li>Standard results (lecturer): integral of x^n dx = x^(n+1)/(n+1) + C (n != -1); integral of cos x = sin x; integral of sin x = -cos x; integral of sec^2 x = tan x; integral of cosec^2 x = -cot x; integral of sec x tan x = sec x; integral of cosec x cot x = -cosec x; integral of 1/x = log|x|; integral of 1/(1 + x^2) = tan^(-1) x; integral of 1/sqrt(1 - x^2) = sin^(-1) x.</li>
+<li>Constants: a constant added to F(x) gives the same derivative, so the indefinite integral always carries C.</li>
+<li>Definite vs indefinite (lecturer): indefinite gives the family with C; definite (limits) gives a number. Not yet covered in these chunks.</li>
+<li>Lecturer's shortcut for 1/sqrt(x): integral of x^(-1/2) dx = 2 sqrt(x) + C.</li>
+<li>Lecturer's pattern: split the integrand into separate terms, constants come out, and each term is integrated by the power rule.</li>
+</ul>
+<p>### Worked examples (lecturer)</p>
+<ul>
+<li>Integral of (x^3 + 5x^2 - 4)/x^2 dx = x^2/2 + 5x + 4/x + C. (Checked by sympy.)</li>
+<li>Integral of (2 sec^2 x - 3 sec x tan x) dx = 2 tan x - 3 sec x + C.</li>
+<li>Integral of (1/sqrt(x)) dx = 2 sqrt(x) + C (lecturer's shortcut).</li>
+<li>Given f'(x) = 4x^3 - 3/x^4 and f(2) = 0: f(x) = x^4 + 1/x^3 + C, with C = -129/8. So <strong>f(x) = x^4 + 1/x^3 - 129/8</strong>. (Checked by sympy.) Lecturer's answer: option A.</li>
+</ul>
+<h4>2. Integration by substitution (chunks 3-6)</h4>
+<ul>
+<li>Use when the integrand contains a function and its derivative. Let t = g(x), then dt = g'(x) dx, and rewrite the integral in t.</li>
+<li>Standard pattern (lecturer): if tan and sec^2 appear together, let t = tan x, so sec^2 x dx = dt.</li>
+<li>Lecturer's rule (for tan and sec^2 together): take the tan as t. The power of sec must be 2.</li>
+<li>Worked: integral of sin(tan^(-1) x)/(1 + x^2) dx. Let t = tan^(-1) x, so dt = dx/(1 + x^2). The integral becomes integral of sin t dt = -cos t + C = <strong>-cos(tan^(-1) x) + C</strong>.</li>
+<li>Worked: integral of sin^3 x cos^2 x dx. Write sin^3 x = sin x (1 - cos^2 x) and let t = cos x (lecturer's method: keep one sin, convert the rest to cos). Result: <strong>(1/5) cos^5 x - (1/3) cos^3 x + C</strong>. (Checked by sympy.)</li>
+<li>Worked: integral of tan^4 x sec^2 x / sqrt(x) dx: lecturer sets t = tan x; the result is in terms of t^5 with a factor 2/5. The exact form after the substitution was garbled in the transcript; not verified.</li>
+<li>Worked: integral of 1/(1 + tan x) dx = <strong>x/2 + (1/2) log|cos x + sin x| + C</strong>. Method: write (cos x - sin x) above and (cos x + sin x) below by adding and subtracting. (Checked by sympy derivative.)</li>
+<li>Lecturer's rule of thumb: when cos x + sin x is in the denominator, make the numerator also a combination of cos x + sin x and cos x - sin x (adjust by multiplying and splitting).</li>
+<li>Worked: integral of sin x/sin(x + a) dx = <strong>x cos a - sin a log|sin(x + a)| + C</strong>. Method: let t = x + a, then sin x = sin t cos a - cos t sin a. (Checked by sympy.) The exact lecture steps for the cot-term are noted but the result matches.</li>
+</ul>
+<h4>Not verified (chunks 1-6)</h4>
+<ul>
+<li>The tan^4 x sec^2 x / sqrt(x) example: the lecturer's intermediate powers were garbled; only the method is recorded.</li>
+<li>The sin x/sin(x + a) example: the problem statement is reconstructed from fragments; the final formula is checked by differentiation.</li>
+<li>The 129/8 constant was read from the transcript (the lecturer's answer: option A) and verified by substituting f(2) = 0.</li>
+</ul>
+<h4>3. Integrals with e^x and log (chunk 7)</h4>
+<ul>
+<li>Rule (lecturer): e^(m log x) = x^m, so an e-power containing log cancels out and leaves a power of x. Use log properties to simplify first.</li>
+<li>Worked: integrand with e^(log) powers reduces to a polynomial in x; the lecturer integrates term by term. Exact integrand and printed answer were garbled in the transcript; method only.</li>
+<li>Pattern: when e^(ax) and e^(-ax) appear together as a ratio, convert to the form e^x + e^(-x) and put t = e^x + e^(-x) (dt = (e^x - e^(-x)) dx). Lecturer: result is log|e^x + e^(-x)| + C. (Derivative checked by sympy.)</li>
+<li>Lecturer's rule of thumb: if the exponent of e is not already the form (f(x) and -f(x)), multiply/divide by the missing e^(x) factor to make the substitution work.</li>
+</ul>
+<h4>4. Substitution with tan and sec^2 (chunk 7-8)</h4>
+<ul>
+<li>Rule: if an integrand has sqrt(tan x) with sec^2 x, put t = tan x. Lecturer's trick for a denominator with sin and cos: multiply top and bottom by cos^2 x to make tan and sec^2 appear.</li>
+<li>Worked: integral of sec^2 x / sqrt(tan x) dx = <strong>2 sqrt(tan x) + C</strong>. (Derivative checked by sympy.)</li>
+</ul>
+<h4>5. 1 - cos x / 1 + cos x (chunks 8-9)</h4>
+<ul>
+<li>Identities used (lecturer): 1 - cos x = 2 sin^2(x/2); 1 + cos x = 2 cos^2(x/2); 1 + tan^2 x = sec^2 x; cos 2x = 2cos^2 x - 1 = 1 - 2 sin^2 x.</li>
+<li>Worked: integral of (1 - cos x)/(1 + cos x) dx = integral of tan^2(x/2) dx = <strong>2 tan(x/2) - x + C</strong>. Note: the lecturer wrote "x - tan x/2". The sign is reversed. The correct result is 2 tan(x/2) - x + C, checked by numerical differentiation.</li>
+<li>Lecturer's faster method: write 1 + cos x = 2 cos^2(x/2) and split. Same result.</li>
+<li>Lecturer's MCQ method: if an integrand has 1 in the numerator (or denominator) and you need sin^2 + cos^2, insert 1 = sin^2 x + cos^2 x and split. Example: integral of 1/(sin^2 x cos^2 x) dx = <strong>tan x - cot x + C</strong> (checked by sympy). Option "B" was the correct MCQ answer per the lecturer.</li>
+</ul>
+<h4>6. Integral of cos^2 x (chunk 9-10)</h4>
+<ul>
+<li>Lecturer's method: cos^2 x is not directly integrable. Use cos 2x = 2cos^2 x - 1 to get cos^2 x = (1 + cos 2x)/2.</li>
+<li>Worked: integral of cos^2 x dx = x/2 + sin(2x)/4 + C (standard result, checked by differentiation; the lecturer's own final line for this step was partly garbled in the transcript).</li>
+</ul>
+<h4>7. Products of sin and cos (chunk 10)</h4>
+<ul>
+<li>Formulas: 2 sin A cos B = sin(A + B) + sin(A - B). Use to convert products before integrating.</li>
+<li>Worked: integral of sin 2x cos 3x dx = <strong>-cos 5x / 10 + cos x / 2 + C</strong>. (Checked by sympy.)</li>
+<li>Worked: integral of sin^3 x dx via sin 3x = 3 sin x - 4 sin^3 x. Result: <strong>-(3/4) cos x + (1/12) cos 3x + C</strong>. (Checked by sympy.)</li>
+<li>Fixed-type question (lecturer: appears in 2024 and 2025 papers): integral of 1/(cos(x - a) cos(x - b)) dx. Method: multiply top and bottom by sin(a - b), write sin(a - b) = sin((x - b) - (x - a)), then split into tan(x - b) - tan(x - a). Result (as the lecturer finishes it): <strong>(1/sin(a - b)) log|sec(x - b) / sec(x - a)| + C</strong>. Lecturer's rule: write the numerator as the sin of the difference of the two angles. The numerator sin(a - b) is a constant, so it comes out. (Exact integrand reconstructed from fragments; not checked against the printed answer.)</li>
+</ul>
+<h4>8. Completing the square, quadratic denominator (chunks 11-12)</h4>
+<ul>
+<li>Method: take the coefficient of x^2 outside. Complete the square. Use integral of 1/(x^2 - a^2) = (1/(2a)) log|(x - a)/(x + a)| + C.</li>
+<li>Worked: integral of 1/(3x^2 + 13x - 10) dx = <strong>(1/17) log|(3x - 2)/(x + 5)| + C</strong>. The lecturer wrote log|(6x - 4)/(6x + 13)|, but the denominator is wrong. Correct form: (x + 5) (x + 13/6 + 17/6). (Derivative verified numerically at three points.)</li>
+<li>Linear over quadratic (lecturer's method): write numerator as A(d/dx of denominator) + B. Example: integral of (x + 2)/(2x^2 + 6x + 5) dx: x + 2 = (1/4)(4x + 6) + 1/2, so = (1/4) log(2x^2 + 6x + 5) + (1/2) integral of dx/(2x^2 + 6x + 5). The second part is finished by completing the square (chunk 12-13; not yet read).</li>
+</ul>
+<h4>Formula list (lecturer, chunk 8-9)</h4>
+<ul>
+<li>The lecturer says there are six important integration formulas that must be memorised exactly (chunk 8). The list of six was not read in full in these chunks; only the 1/(x^2 - a^2) formula is recorded in §8. Lecturer's advice: write the formulas on a sheet and revise them before sleep.</li>
+</ul>
+<h4>Not verified (chunks 7-12)</h4>
+<ul>
+<li>The e^(m log x) example with exact powers (chunk 7): integrand garbled; only the method and the result x^3/3 + C are recorded.</li>
+<li>The 1/(sin(x - a) sin(x - b)) fixed-type problem (chunk 10-11): exact integrand reconstructed from fragments; the final formula is consistent with the sin(a - b) identity but not checked against the lecturer's printed answer.</li>
+<li>The 1 - cos vs 1 + cos MCQ option answer ("B") (chunk 9): the lecturer announced the answer but the option label was from fragments.</li>
+<li>The partial-fraction result in §8: lecturer's denominator was wrong; the corrected answer is verified by differentiation.</li>
+<li>The 2 sqrt(tan x) example: problem statement reconstructed; derivative checked.</li>
+</ul>
+<h4>9. Linear over quadratic with completing the square (chunk 13)</h4>
+<ul>
+<li>Method: when the denominator is a quadratic that does not factor, split the numerator as (d/dx of denominator) times a constant plus a constant. Then use the tan^(-1) formula.</li>
+<li>Formula used: integral of 1/(x^2 + a^2) dx = (1/a) tan^(-1)(x/a) + C.</li>
+<li>Worked: integral of 1/(x^2 + 4) dx = <strong>(1/2) tan^(-1)(x/2) + C</strong>. (Checked by sympy derivative.)</li>
+</ul>
+<h4>10. Partial fractions, linear factors (chunk 13-14)</h4>
+<ul>
+<li>Method: write the rational function as A/(x - a) + B/(x - b). Find A and B by substitution (put x = a, then x = b). Or match coefficients.</li>
+<li>Worked: integral of 1/((x + 1)(x + 2)) dx = <strong>log|(x + 1)/(x + 2)| + C</strong>. (Partial fractions: -1/(x+2) + 1/(x+1). Checked.)</li>
+<li>Lecturer's trick: choose a value of x that makes one factor zero (cover-up). Values x = -1 and x = -2 give the constants.</li>
+</ul>
+<h4>11. Partial fractions, repeated linear factor (chunk 14)</h4>
+<ul>
+<li>Form: (3x - 2)/((x + 1)^2 (x + 3)) = A/(x + 1) + B/(x + 1)^2 + C/(x + 3). Lecturer's values: A = 11/4, B = -5/2, C = -11/4. (Checked by sympy apart; the transcript's sign for C was read as positive by one step and corrected to -11/4.)</li>
+<li>Integral: <strong>(11/4) log|x + 1| + 5/(2(x + 1)) - (11/4) log|x + 3| + C</strong>. Equivalent: (11/4) log|(x+1)/(x+3)| + 5/(2(x+1)) + C.</li>
+<li>Lecturer's "wedding" analogy: each denominator factor gets one share. Use three values of x (e.g. -1, -3, 0) to solve for A, B, C. Check: the three equations are consistent.</li>
+</ul>
+<h4>12. Improper rational function, long division (chunk 14-16)</h4>
+<ul>
+<li>Rule: if the degree of numerator is not less than the degree of the denominator, first divide (long division). The quotient is integrated as a polynomial and the remainder over the denominator is split into partial fractions.</li>
+<li>Worked: integral of (x^2 + 1)/(x^2 - 5x + 6) dx = <strong>x - 5 log|x - 2| + 10 log|x - 3| + C</strong>. Decomposition: 1 - 5/(x - 2) + 10/(x - 3). (Checked by sympy apart and by differentiation.)</li>
+<li>Note: the lecturer's first step is to factor out 5 from (5x - 5)/..., then split (x - 1)/((x - 2)(x - 3)) = -1/(x - 2) + 2/(x - 3). Then multiply back by 5.</li>
+<li>Lecturer said there was an MCQ (2024 and 2025 papers) on this type. The MCQ options were not captured.</li>
+</ul>
+<h4>13. Partial fractions with an irreducible quadratic factor (chunk 16)</h4>
+<ul>
+<li>Rule: if the quadratic factor does not split into linear factors, use (Bx + C)/(quadratic) in the partial-fraction form.</li>
+<li>Worked (lecturer, integrand not recoverable from the garbled transcript): the lecturer's coefficient equations were A + B = 1, 2B + C = 1, A + 2C = 1, with solution A = 3/5, B = 2/5, C = 1/5 for the form A/(x + 2) + (Bx + C)/(x^2 + 1). The final integral was not captured reliably, so no integral result is recorded here.</li>
+<li>The lecturer's solution satisfies all three equations: A + B = 1, 2B + C = 1, A + 2C = 1.</li>
+</ul>
+<h4>Not verified (chunks 13-16)</h4>
+<ul>
+<li>The 1/(x^2 + 4) tan^(-1) example in §9: the transcript's constant factor is garbled; the standard result (1/2) tan^(-1)(x/2) is the checked answer.</li>
+<li>The irreducible-quadratic example in §13: the original integrand was not recovered. The coefficients (3/5, 2/5, 1/5) are the lecturer's values and satisfy his equations, but they are not checked against the integrand.</li>
+<li>Lecturer's MCQ answers in §12 and §13 were not captured.</li>
+</ul>
+<h4>14. Integration by parts (chunks 17-19)</h4>
+<ul>
+<li>Rule (lecturer): choose the first function (u) and second function (v) using the ILATE order: Inverse trig, Logarithm, Algebraic, Trig, Exponential. The earlier one in the list is the first function. Formula: integral of u v dx = u(integral of v) - integral of [u' (integral of v)] dx.</li>
+<li>Worked: integral of x cos x dx = <strong>x sin x + cos x + C</strong>. (Checked by differentiation.)</li>
+<li>Worked: integral of sin^(-1) x dx = <strong>x sin^(-1) x + sqrt(1 - x^2) + C</strong>. (Checked. Lecturer's method: put t = sin^(-1) x, so x = sin t and the integral becomes t sin t + cos t form, which is then rewritten.)</li>
+<li>Worked: integral of tan^(-1) x dx = <strong>x tan^(-1) x - (1/2) log(1 + x^2) + C</strong>. (Checked. Method: take 1 as the second function.)</li>
+<li>Worked: integral of x/(1 + x^2) dx by substitution t = 1 + x^2 gives (1/2) log(1 + x^2) (lecturer's step, checked).</li>
+<li>Worked: integral of e^x sin x dx = <strong>(1/2) e^x (sin x - cos x) + C</strong>. (Checked by differentiation.) Lecturer's method: integrate by parts twice and solve for the original integral I.</li>
+<li>Sign warning (lecturer's own slip): the derivative of cos x is -sin x (the lecturer wrote the sign wrong once and corrected it on screen).</li>
+</ul>
+<h4>15. Integrals of the form integral of e^x [f(x) + f'(x)] dx (chunk 19)</h4>
+<ul>
+<li>Rule: integral of e^x [f(x) + f'(x)] dx = e^x f(x) + C.</li>
+<li>Worked: integral of e^x [tan(x/2) + (1/2) sec^2(x/2)] dx = <strong>e^x tan(x/2) + C</strong>. (Checked.)</li>
+<li>Lecturer's test for this type: look for f and f' together in the bracket. Also, e^x (x-1 type) examples: the lecturer rewrote the integrand as e^x [f + f'] with f = 1/(x-1) (exact expression garbled in transcript; method only).</li>
+<li>Lecturer's exponential example: integral of e^x (1 + sin x)/(1 + cos x) dx is handled by writing (1 + sin x)/(1 + cos x) as tan(x/2)-type form (not fully captured).</li>
+</ul>
+<h4>16. Inverse trig via substitution x = tan theta (chunk 19)</h4>
+<ul>
+<li>Worked: integral of sin^(-1)(2x/(1 + x^2)) dx. Substitute x = tan theta. Then 2x/(1 + x^2) = sin 2 theta, so sin^(-1)(2x/(1 + x^2)) = 2 tan^(-1) x (valid for |x| &lt;= 1 only; the identity fails outside this range). The integral is 2 x tan^(-1) x - log(1 + x^2) + C. (Checked by differentiation on the valid range.)</li>
+<li>Lecturer's note: "2x tan^(-1) x - log(1 + x^2)" is the final answer.</li>
+<li>Lecturer's extra example: integral of sqrt(x^2 + 2x + 5) dx: complete the square to (x + 1)^2 + 4, then use the formula for sqrt(x^2 + a^2). Not finished in the chunk; the completed-square step is recorded: x^2 + 2x + 5 = (x + 1)^2 + 4.</li>
+</ul>
+<h4>17. Definite integrals (chunks 19-22)</h4>
+<ul>
+<li>Two types (lecturer): (a) solve as an indefinite integral and then apply limits; (b) use properties.</li>
+<li>Substitution in a definite integral: change the limits with the new variable. Lecturer's rule: do not go back to x; compute the new limits.</li>
+<li>Worked: integral from -1 to 1 of 5x^4 sqrt(x^5 + 1) dx. Let t = x^5 + 1. Limits: x = -1 gives t = 0; x = 1 gives t = 2. Integral = integral from 0 to 2 of sqrt(t) dt = (2/3) t^(3/2) from 0 to 2 = <strong>4 sqrt(2)/3</strong>. (Checked numerically: 1.8856.)</li>
+<li>Worked: integral from 0 to pi/2 of sin x / (1 + cos^2 x) dx. Let t = cos x. Limits: x = 0 gives t = 1; x = pi/2 gives t = 0. Integral = integral from 0 to 1 of dt/(1 + t^2) = <strong>pi/4</strong>. (Checked numerically.)</li>
+<li>Worked: integral from 0 to pi/2 of sin^4 x / (sin^4 x + cos^4 x) dx. Using the king property: I = integral from 0 to pi/2 of cos^4 x/(sin^4 x + cos^4 x) dx, so 2I = pi/2, giving <strong>I = pi/4</strong>. (Checked numerically.)</li>
+<li>Worked: integral from 0 to pi/4 of sin^2 x dx = <strong>pi/8 - 1/4</strong>. (Checked.)</li>
+<li>Worked: integral from 0 to pi/2 of sin^4 x dx = <strong>3 pi/16</strong>. (Checked with sympy.)</li>
+</ul>
+<h4>18. Properties of definite integrals (chunks 21-22)</h4>
+<ul>
+<li>P1 (variable name does not matter): integral from a to b of f(x) dx = integral from a to b of f(t) dt.</li>
+<li>P2 (reverse limits): integral from a to b = - integral from b to a.</li>
+<li>P3 (split at c): integral from a to b = integral from a to c + integral from c to b.</li>
+<li>P4 (odd function on symmetric limits): integral from -a to a of f(x) dx = 0 if f(-x) = -f(x).</li>
+<li>P5 (even/odd on symmetric limits, lecturer's P7): integral from -a to a = 2 integral from 0 to a if f(-x) = f(x); integral from -a to a = 0 if f(-x) = -f(x).</li>
+<li>P6 (king property): integral from 0 to a of f(x) dx = integral from 0 to a of f(a - x) dx.</li>
+<li>P7 (doubling): integral from 0 to 2a of f(x) dx = integral from 0 to a of f(x) dx + integral from 0 to a of f(2a - x) dx. If f(2a - x) = f(x), the integral is 2 integral from 0 to a of f(x). If f(2a - x) = -f(x), the integral is 0.</li>
+<li>Lecturer counts eight properties in total. The P-numbering here is the notes' numbering; the lecturer's numbering in the transcript was not consistent.</li>
+<li>Worked (odd): integral from -pi/4 to pi/4 of sin^5 x cos^4 x dx = <strong>0</strong> (sin^5 is odd, cos^4 is even, so the product is odd).</li>
+<li>Worked (MCQ-type): integral from -pi/4 to pi/4 of sin^2 x dx = 2 integral from 0 to pi/4 of sin^2 x dx = 2(pi/8 - 1/4) = <strong>pi/4 - 1/2</strong>. (Checked.)</li>
+</ul>
+<h4>Not verified (chunks 17-22)</h4>
+<ul>
+<li>The sin^(-1)(2x/(1+x^2)) worked example: the lecturer's intermediate steps were partly garbled; the final result is checked.</li>
+<li>The e^x (1 + sin x)/(1 + cos x) example: integrand and the exact decomposition were not captured.</li>
+<li>The e^x(x-1 type) example in §15: exact integrand garbled; method only.</li>
+<li>The sqrt(x^2 + 2x + 5) example in §16: the lecturer did not finish it in these chunks.</li>
+<li>The lecturer's P-numbering in §18 was inconsistent in the transcript; the notes use a single consistent numbering.</li>
+<li>Chunks 19-22: the lecturer's MCQ answers were not captured in full.</li>
+</ul>
+<h4>19. Integral of log sin x and similar (chunk 23)</h4>
+<ul>
+<li>Result (lecturer): integral from 0 to pi/2 of log(sin x) dx = <strong>-(pi/2) log 2</strong>. (Checked numerically: -1.08879.)</li>
+<li>Method (lecturer): use the king property (x -&gt; pi/2 - x) to write i = integral of log(cos x). Add the two forms: 2i = integral of log(sin x cos x) = integral of [log(sin 2x) - log 2]. Then use integral of log(sin 2x) = -(pi/2) log 2 type results.</li>
+<li>Worked: integral from 0 to pi/4 of log(1 + tan x) dx = <strong>(pi/8) log 2</strong>. (Checked numerically: 0.27220.) Method: king property gives log(1+tan x) -&gt; log(2/(1+tan x)); add the two forms.</li>
+<li>Worked: integral from pi/6 to pi/3 of dx/(1 + sqrt(tan x)) = <strong>pi/12</strong>. (Checked numerically: 0.26180.) Method: king property with a + b = pi/2 (so x -&gt; pi/2 - x); add the two forms, the integrand becomes 1 (after cancelling).</li>
+<li>Rule: for the king property on [a, b], replace f(x) by f(a + b - x). For [0, pi/2], a + b = pi/2.</li>
+</ul>
+<h4>20. Piecewise / modulus integrals (chunk 23-24)</h4>
+<ul>
+<li>Method (lecturer): find the points where the expression inside a modulus changes sign (e.g., x = 1, 2, 3). Split the integral at those points. On each interval, decide the sign of the inside, and remove the modulus with the right sign.</li>
+<li>The worked example (f(x) = |x-1| + ... style on [1, 4]) is not fully recoverable from the transcript; method only.</li>
+</ul>
+<h4>21. Differential equations: order and degree (chunk 25)</h4>
+<ul>
+<li>Order = order of the highest derivative appearing.</li>
+<li>Degree = power of the highest-order derivative, after the equation is made free of radicals and fractions in the derivatives. The degree is NOT defined if a derivative appears inside sin, cos, log, e^, or under a fractional power.</li>
+<li>Worked: for (d^2y/dx^2)^2 + sin x = 0, order = 2, degree = 2. (The lecturer's example: (d^2y/dx^2)^2 + ... type.)</li>
+<li>Worked (lecturer's MCQ): for an equation with dy/dx inside sin, the order is 1 and the degree is NOT defined (lecturer's answer: option D). The lecturer stressed: check whether the degree is defined before reading off a number.</li>
+</ul>
+<h4>22. Variable-separable method (chunk 26)</h4>
+<ul>
+<li>Method: separate the variables so that all y terms (with dy) are on one side and all x terms (with dx) on the other. Integrate both sides. Add one constant C.</li>
+<li>Worked: dy/dx = (1 + y^2)/(1 + x^2) gives <strong>tan^(-1) y = tan^(-1) x + C</strong>. (Method checked; the lecturer's full version was in the transcript.)</li>
+<li>Worked (curve through a point): dy/dx = 2x/y^2, passing through (-2, 3). Separate: y^2 dy = 2x dx. Integrate: y^3/3 = x^2 + C. Use (-2, 3): 9 = 4 + C, so C = 5. Result: <strong>y^3 = 3x^2 + 15</strong>, or y = (3x^2 + 15)^(1/3). (Checked: at x = -2 the curve gives y = 3.)</li>
+<li>Lecturer's rule on constants: the general solution of an ODE of order n has n arbitrary constants. The particular solution has no arbitrary constants. (Lecturer's answer for an MCQ on this: particular solution has zero arbitrary constants.)</li>
+</ul>
+<h4>23. Homogeneous differential equations (chunks 27-28)</h4>
+<ul>
+<li>Test: replace x by lambda x and y by lambda y. If the lambda cancels out in every term (so the dy/dx expression depends only on y/x), the equation is homogeneous.</li>
+<li>Method: put y = v x. Then dy/dx = v + x dv/dx. Substitute, cancel, and separate v and x. Then integrate and replace v by y/x.</li>
+<li>Worked: dy/dx = (y cos(y/x) + x)/(x cos(y/x)). With y = v x: x dv/dx = sec v, so cos v dv = dx/x, which gives <strong>sin(y/x) = log|x| + C</strong>. (Verified: the implicit derivative of sin(y/x) = log|x| reproduces the given dy/dx.)</li>
+<li>The lecturer said MCQs of this type are common; the option labels were not captured.</li>
+</ul>
+<h4>24. Homogeneous (variant with dx/dy) and the e^(x/y) equation (chunk 28)</h4>
+<ul>
+<li>Trick: if x/y (not y/x) appears in the exponent or as an argument, put x = v y and work with dx/dy.</li>
+<li>Worked (lecturer's example, as far as captured): the ODE with e^(x/y) reduces to v e^v type integrals. With x = v y the lecturer gets: e^v = -(1/2) log|y| + C.</li>
+<li>Lecturer's particular solution: put x = 0, y = 1. Then e^0 = 1 = -(1/2) log 1 + C, so C = 1. Resulting particular solution: <strong>e^(x/y) = 1 - (1/2) log|y|</strong> (the lecturer's final form: e^(x/y) = -(1/2) log y + 1).</li>
+<li>The original ODE (dx/dy form) was not reconstructed with full confidence from the transcript; the solution form is consistent with the lecturer's integration steps but the ODE itself is not verified.</li>
+</ul>
+<h4>Not verified (chunks 23-28)</h4>
+<ul>
+<li>The log sin x problem setup in §19: the printed problem was garbled; only the standard value -(pi/2) log 2 and the method are recorded (the result matches the lecturer's final answer).</li>
+<li>The piecewise modulus example in §20: the function was not recovered.</li>
+<li>The MCQ answer options in §21 and §23 were not captured in full.</li>
+<li>The e^(x/y) ODE in §24: the original ODE was reconstructed from fragments. The integration steps and particular solution follow the lecturer; the ODE itself is not checked.</li>
+<li>The "(d^2y/dx^2)^2 + sin x" example in §21: the lecturer's exact printed equation was partly garbled; the order and degree answers are as stated by the lecturer.</li>
+</ul>
+<h4>26. Linear differential equations (chunks 29-32)</h4>
+<ul>
+<li>Standard forms: dy/dx + P(x) y = Q(x), or dx/dy + P(y) x = Q(y).</li>
+<li>Integrating factor (IF): IF = e^(integral of P dx) (or e^(integral of P dy) for the dx/dy form).</li>
+<li>General solution: y * IF = integral of Q * IF dx (or x * IF = integral of Q * IF dy) + C.</li>
+<li>Worked (dx/dy form): y dx = (x + 2y^2) dy gives dx/dy - x/y = 2y. P = -1/y, IF = e^(-log y) = 1/y. Then x/y = integral of 2 dy = 2y + C, so <strong>x = 2y^2 + Cy</strong>. (Checked by sympy.)</li>
+<li>Worked (dy/dx form): dy/dx + y cot x = 2x + x^2 cot x. IF = e^(log sin x) = sin x. Then y sin x = integral of (2x sin x + x^2 cos x) dx = x^2 sin x + C. (Checked.)</li>
+<li>Particular solution (lecturer): the same ODE with y = 0 at x = pi/2 gives C = -pi^2/4, so <strong>y sin x = x^2 sin x - pi^2/4</strong>. (Checked: C = -pi^2/4.)</li>
+<li>Worked (MCQ, dy/dx form): the coefficient P = -1/x gives IF = e^(integral of -1/x dx) = 1/x. (Checked by sympy.) The lecturer said option C is correct; the full ODE was not captured.</li>
+<li>Worked (2025 MCQ, dx/dy form, from the transcript): the coefficient P = y/(1 - y^2) gives IF = 1/sqrt(1 - y^2) (sympy: |1 - y^2|^(-1/2)). The lecturer said option D is correct; the full ODE was not captured.</li>
+</ul>
+<h4>27. Area under curves (chunks 32-34)</h4>
+<ul>
+<li>Formula: area between the curve y = f(x), the x-axis, x = a and x = b is integral from a to b of |f(x)| dx. If f is not negative on [a, b], the area is just integral of f.</li>
+<li>Method: where the curve crosses the x-axis, split the integral at the root and take the absolute value of each part.</li>
+<li>Worked (quarter circle): area of x^2 + y^2 = 4 in the first quadrant = integral from 0 to 2 of sqrt(4 - x^2) dx = <strong>pi</strong>. (Checked.) Full circle = 4 pi, quarter = pi.</li>
+<li>Worked (cos x): area under y = cos x from 0 to 2 pi = 4 times area from 0 to pi/2 (the four quarter-humps are equal in magnitude) = <strong>4 square units</strong>. (Checked.)</li>
+<li>Worked (line): area bounded by y = 3x + 2, the x-axis, x = -1 and x = 1. The root is x = -2/3. Area = integral from -2/3 to 1 of (3x + 2) dx + integral from -1 to -2/3 of -(3x + 2) dx = 25/6 + 1/6 = <strong>13/3</strong>. (Checked by sympy with Abs.) Lecturer's note: integrating straight from -1 to 1 gives the wrong answer (cancellation).</li>
+<li>Worked (x^3 type, lecturer's example reconstructed): area under y = x^3 from -2 to 1 = |integral from -2 to 0| + integral from 0 to 1 = 4 + 1/4 = <strong>17/4</strong>. (Checked.) The exact curve in the transcript is garbled; the integrand x^3 is the reconstruction that gives the lecturer's numbers.</li>
+<li>Lecturer's statement: the area is never negative. If a computed area is negative, take its absolute value.</li>
+</ul>
+<h4>Not verified (chunks 29-34)</h4>
+<ul>
+<li>The MCQ option labels in §26 (IF = 1/x; IF = 1/sqrt(1 - y^2)) were given by the lecturer as options C and D; the labels were not checked against the printed paper.</li>
+<li>The x^3 area in §27: the integrand was reconstructed from fragments; the numerical answer 17/4 is consistent with the lecturer's pieces (16 + 1/4 style split) but is not checked against the printed curve.</li>
+<li>The 2025 MCQ in §26: the exact ODE was garbled; only the coefficient y/(1 - y^2) and the IF are recorded.</li>
+<li>The chunk-33 two-region example (y = x and the lecturer's "x = -2 to 1" case) was not finished in these chunks; only the method is recorded.</li>
+</ul>
+<h4>28. Area with piecewise and absolute-value curves (chunks 35-36)</h4>
+<ul>
+<li>Rule: area is always taken as positive. Split the region at the points where the curve changes definition or crosses the x-axis, integrate each piece, then add the absolute values.</li>
+<li>Worked (piecewise curve): y = -x^2 for x &lt; 0 and y = x^2 for x &gt;= 0, area between x = -1 and x = 1. Left piece: integral from -1 to 0 of (-x^2) dx = -1/3, so its area is 1/3. Right piece: integral from 0 to 1 of x^2 dx = 1/3. Total = <strong>2/3</strong>. (Checked by sympy.) Lecturer's answer: option C.</li>
+<li>Lecturer's warning: do not write 0 as the answer just because the two parts seem to cancel. Area is positive.</li>
+<li>Worked: area under y = x^2 between x = 1 and x = 2 = integral from 1 to 2 of x^2 dx = <strong>7/3</strong>. (Checked.) The lecturer's shortcut: for a first-quadrant curve between x = a and x = b, area = integral of y dx directly; no graph is needed.</li>
+<li>Worked: area under y = x^4 between x = 1 and x = 5 = integral from 1 to 5 of x^4 dx = <strong>3124/5</strong>. (Checked.) The lecturer's own line was garbled in the transcript; the value follows from the integrand x^4.</li>
+</ul>
+<h4>29. Area of an ellipse (chunk 36)</h4>
+<ul>
+<li>Ellipse: x^2/a^2 + y^2/b^2 = 1. Symmetry: four equal quarters. Area of the full ellipse = 4 times the first-quadrant area = 4 integral from 0 to a of y dx, with y = (b/a) sqrt(a^2 - x^2). Result: <strong>pi a b</strong>.</li>
+<li>Lecturer's note: for a question asking the area of a quarter or any region with symmetry, integrate over one part and multiply by the number of equal parts.</li>
+<li>Lecturer's example (x^2/16 + y^2/9 = 1, the four equal parts): integrate y dx from 0 to 2 (one part, taken as the first-quadrant piece as the lecturer set it), then multiply by 4.</li>
+</ul>
+<h4>Not verified (chunks 35-40)</h4>
+<ul>
+<li>The area of y = x^4 from 1 to 5 in §28: the lecturer's own calculation was garbled; the value 3124/5 is from the integrand.</li>
+</ul>
+<h4>32. Wrap-up of Integrals and the start of Probability (chunk 41)</h4>
+<ul>
+<li>Lecturer's weightage for the Integrals chapter: about 5 marks in total. He called it an easy chapter to revise for passing marks.</li>
+<li>Lecturer's advice: skip any integration that is not coming; come back after the other chapters.</li>
+<li>Next topic in the lecture: Probability, then Vectors and 3D geometry.</li>
+</ul>
+<h4>Not verified (chunk 41)</h4>
+<ul>
+<li>The 5-mark weightage is the lecturer's statement, not checked against the official paper.</li>
+</ul>
+</section>
+</main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

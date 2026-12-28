@@ -1,0 +1,164 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ch 14: Semiconductor Electronics · Physics</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab on" href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab " href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Physics chapters</div><ul><li><a href="ch01.html" class="">01. Electric Charges and Fields</a></li><li><a href="ch02.html" class="">02. Electrostatic Potential and Capacitance</a></li><li><a href="ch03.html" class="">03. Current Electricity</a></li><li><a href="ch04.html" class="">04. Moving Charges and Magnetism</a></li><li><a href="ch05.html" class="">05. Magnetism and Matter</a></li><li><a href="ch06.html" class="">06. Electromagnetic Induction</a></li><li><a href="ch07.html" class="">07. Alternating Current</a></li><li><a href="ch08.html" class="">08. Electromagnetic Waves</a></li><li><a href="ch09.html" class="">09. Ray Optics and Optical Instruments</a></li><li><a href="ch10.html" class="">10. Wave Optics</a></li><li><a href="ch11.html" class="">11. Dual Nature of Radiation and Matter</a></li><li><a href="ch12.html" class="">12. Atoms</a></li><li><a href="ch13.html" class="">13. Nuclei</a></li><li><a href="ch14.html" class="on">14. Semiconductor Electronics</a></li></ul><div class="sideh">Physics extras</div><ul><li><a href="../physics/quick-revision.html">Quick revision (PPT content)</a></li><li><a href="../physics/front.html">Exam pattern &amp; notes front</a></li><li><a href="../physics/back.html">Notes check &amp; skipped topics</a></li><li><a href="../physics/coverage.html">Syllabus coverage</a></li></ul></aside><main>
+<div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Physics</a> / Chapter 14</div>
+<h1>Chapter 14: Semiconductor Electronics</h1>
+<div class="weight"><b>Board weightage:</b> Unit IX: 7 marks in the 70-mark theory paper (shared with the other chapters in that unit).
+<br><b>Past-paper average:</b> about 6.8 marks per paper for this chapter (boardprep, 8 papers; approximate).</div>
+<section class="notes"><h4>Syllabus topics covered</h4>
+<ul>
+<li><span class="imp tiny blue">Little less important</span> Energy bands in solids: conductors, insulators, semiconductors</li>
+<li><span class="imp tiny green">Must learn</span> Intrinsic and extrinsic (n-type, p-type) semiconductors</li>
+<li><span class="imp tiny green">Must learn</span> p–n junction; depletion layer; forward and reverse bias; V–I characteristics</li>
+<li><span class="imp tiny green">Must learn</span> p–n junction diode as rectifier (half-wave and full-wave, qualitative)</li>
+<li><span class="imp tiny green">Must learn</span> Zener diode as voltage regulator</li>
+<li><span class="imp tiny blue">Little less important</span> Special diodes: LED, photodiode, solar cell (brief)</li>
+<li><span class="imp tiny green">Must learn</span> Transistor: npn, pnp; action; common-emitter (CE) characteristics; current gain</li>
+<li><span class="imp tiny blue">Little less important</span> Logic gates: OR, AND, NOT, NAND, NOR; truth tables; universal gates</li>
+</ul>
+<h4>Core concepts (NCERT wording)</h4>
+<ul>
+<li><strong>Energy bands:</strong> valence band (filled at 0 K) and conduction band. Gap E_g: large in insulators, small in semiconductors (Si ≈ 1.1 eV, Ge ≈ 0.7 eV).</li>
+<li><strong>Intrinsic semiconductor:</strong> pure Si or Ge; equal numbers of electrons and holes, n_e = n_h = n_i.</li>
+<li><strong>Extrinsic:</strong> doping with pentavalent (P, As) gives n-type (electrons majority); trivalent (B, In) gives p-type (holes majority).</li>
+<li><strong>Mass action law:</strong> n_e · n_h = n_i².</li>
+<li><strong>p–n junction:</strong> electrons from n and holes from p diffuse across the junction, forming a depletion layer and a barrier potential (Si ≈ 0.7 V, Ge ≈ 0.3 V).</li>
+<li><strong>Forward bias:</strong> p to +, n to −; depletion layer narrows; current flows once the barrier is overcome.</li>
+<li><strong>Reverse bias:</strong> depletion layer widens; only a tiny saturation current flows until breakdown.</li>
+<li><strong>Zener diode:</strong> designed to operate in reverse breakdown; maintains a nearly constant voltage across it.</li>
+<li><strong>LED:</strong> forward-biased diode emitting light (recombination energy ≈ band gap). <strong>Photodiode:</strong> reverse-biased; light creates carriers → photocurrent. <strong>Solar cell:</strong> generates EMF when illuminated.</li>
+<li><strong>Transistor:</strong> I_E = I_B + I_C; current gain β = I_C/I_B; α = I_C/I_E; β = α/(1 − α).</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">n_e · n_h = n_i² ;  I_E = I_B + I_C
+β = I_C/I_B ;  α = I_C/I_E ;  β = α/(1 − α)
+Rectification: half-wave output has one pulse per cycle ; full-wave has two.
+Zener: V_Z constant in breakdown region; diode in reverse breakdown regulates the output.
+Logic: NOT(A·B) = Ā + B̄ ;  NOT(A + B) = Ā · B̄ (De Morgan)</pre>
+<h4 class="deriv">Derivation: Current gain of a transistor in CE mode</h4>
+<ol>
+<li>Kirchhoff at the transistor: I_E = I_B + I_C.</li>
+<li>Define β = I_C/I_B. Then I_E = I_B(1 + β).</li>
+<li>Define α = I_C/I_E. Then α = β/(1 + β), so β = α/(1 − α).</li>
+</ol>
+<h4>Logic gate truth tables (2 inputs A, B)</h4>
+<div class="tbl"><table><thead><tr><th>A</th><th>B</th><th>AND</th><th>OR</th><th>NAND</th><th>NOR</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr></tbody></table></div>
+<h4 class="diagrams">Diagrams (figures, and what to draw in the exam)</h4>
+<figure><img src="../img/ch14_pn_junction.png" alt="p–n junction at equilibrium"><figcaption>p–n junction at equilibrium</figcaption></figure>
+<figure><img src="../img/ch14_diode_vi.png" alt="V–I characteristic of a silicon diode"><figcaption>V–I characteristic of a silicon diode</figcaption></figure>
+<ul>
+<li>p–n junction with depletion layer, and forward and reverse bias circuits.</li>
+<li>V–I characteristic of a p–n diode with forward and reverse regions and breakdown.</li>
+<li>Zener voltage regulator circuit.</li>
+<li>Half-wave and full-wave rectifier circuits with input and output waveforms.</li>
+<li>npn transistor in CE configuration with B, C, E labelled, and input/output waveforms.</li>
+<li>Symbols and truth tables for AND, OR, NOT, NAND, NOR.</li>
+</ul>
+<h4>Solved examples</h4>
+<div class="hw">
+<p><strong>Example 1.</strong> Si doped with donors N_d = 1.5 × 10²² m⁻³; n_i = 1.5 × 10¹⁶ m⁻³. Find the minority carrier density.</p>
+<ul>
+<li>n_e ≈ N_d. p = n_i²/n_e = (1.5×10¹⁶)²/1.5×10²² = 1.5 × 10¹⁰ m⁻³.</li>
+</ul>
+<p><strong>Example 2.</strong> CE transistor: β = 100, I_B = 20 μA. Find I_C and I_E.</p>
+<ul>
+<li>I_C = 100 × 20 μA = 2.0 mA. I_E = 2.0 + 0.02 = 2.02 mA.</li>
+</ul>
+<p><strong>Example 3.</strong> Output of a NAND gate when A = 1 and B = 0.</p>
+<ul>
+<li>NAND is 0 only if both inputs are 1. Here B = 0 → output 1.</li>
+</ul>
+</div>
+<h4>Exam practice (board format)</h4>
+<div class="hw">
+<p><strong>Q1. [1 M] Depletion layer in a forward-biased p–n junction.</strong></p>
+<ul>
+<li><em>Reason:</em> forward bias opposes the built-in field, so the barrier lowers and the layer narrows.</li>
+<li><em>Answer:</em> <strong>(b) narrows.</strong></li>
+</ul>
+<p><strong>Q2. [2 M] Why a Zener diode is used as a voltage regulator.</strong></p>
+<ul>
+<li><em>Reason:</em> in reverse breakdown the voltage across the Zener stays nearly constant over a wide range of currents.</li>
+<li><em>Answer:</em> <strong>it keeps a nearly fixed voltage across the load.</strong></li>
+</ul>
+<p><strong>Q3. [3 M] Half-wave rectifier circuit and output.</strong></p>
+<ul>
+<li><em>Circuit:</em> AC source in series with a diode and load R.</li>
+<li><em>Output:</em> the diode conducts on the positive half-cycle only; the negative half is blocked. Output is pulsating DC with frequency equal to the input.</li>
+<li><em>Answer:</em> <strong>diode and load in series across the AC source; output is only the positive half-cycles.</strong></li>
+</ul>
+<p><strong>Q4. [3 M] Gate with output 1 only when both inputs are 0.</strong></p>
+<ul>
+<li><em>Truth table:</em> A = 0, B = 0 → Y = 1; all others → Y = 0.</li>
+<li><em>Answer:</em> <strong>NOR gate</strong> (symbol: OR followed by NOT).</li>
+</ul>
+<p><strong>Q5. [5 M] Depletion layer formation; V–I of a p–n diode.</strong></p>
+<ul>
+<li><em>Formation:</em> electrons diffuse from n to p and holes from p to n. Each leaves behind an immobile ion, forming a depletion layer with a built-in field. The field makes a drift current that opposes diffusion until equilibrium.</li>
+<li><em>Forward bias:</em> barrier lowers; current rises sharply above the knee voltage (≈ 0.7 V for Si).</li>
+<li><em>Reverse bias:</em> barrier increases; only a tiny leakage current flows until breakdown.</li>
+<li><em>Answer:</em> <strong>forward: large current above ≈ 0.7 V; reverse: negligible current until breakdown.</strong></li>
+</ul>
+</div>
+<h4>Topper section (100/100)</h4>
+<ul>
+<li><strong>Keywords:</strong> "majority carriers", "minority carriers", "depletion layer", "barrier potential", "forward bias narrows", "reverse breakdown", "truth table", "universal gate".</li>
+<li><strong>Trap:</strong> doping level is small but changes conductivity by orders of magnitude.</li>
+<li><strong>Trap:</strong> reverse breakdown destroys an ordinary diode; in a Zener diode, it is the working principle.</li>
+<li><strong>Trap:</strong> NAND and NOR are universal gates; AND, OR, NOT alone are not.</li>
+<li><strong>Trap:</strong> I_E = I_B + I_C, so I_E is the largest current.</li>
+<li><strong>Trap:</strong> holes are positive carriers; their motion gives current in the direction of hole flow.</li>
+<li><strong>Gate marks:</strong> always write the 4-row truth table; this earns the marks even if the circuit is not drawn.</li>
+<li><strong>Shortcut:</strong> NAND output 0 only when both inputs 1; NOR output 1 only when both inputs 0.</li>
+<li><strong>Shortcut:</strong> De Morgan: NOT(A·B) = Ā + B̄.</li>
+</ul></section>
+<section class="pyq"><h2 class="pyqh">Previous Year Questions (PYQ) for this chapter, with year</h2>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p><strong>PYQ 14.1 · 2023 · Q14 · 1 M.</strong> Intrinsic semiconductor doped with a trivalent impurity.</p>
+<ul>
+<li><em>Reason:</em> trivalent impurities create holes, so the material becomes p-type.</li>
+<li><em>Answer:</em> <strong>(b) p-type.</strong></li>
+</ul>
+<p><strong>PYQ 14.2 · 2023 · Q15 · 1 M.</strong> n-type Si: energy gap between the conduction band E_C and donor level E_D.</p>
+<ul>
+<li><em>Answer:</em> <strong>(d) 0.01 eV</strong> (as keyed in the marking scheme). The value has not been checked against the paper. Verify before use.</li>
+</ul>
+<p><strong>PYQ 14.3 · 2024 · Q10 · 1 M.</strong> Ge doped with As: effect.</p>
+<ul>
+<li><em>Reason:</em> As is pentavalent, so it donates extra electrons.</li>
+<li><em>Answer:</em> <strong>(B) number of conduction electrons increases.</strong></li>
+</ul>
+<p><strong>PYQ 14.4 · 2024 · Q21 · 2 M.</strong> V–I graph of GaAs: mark the negative-resistance and Ohm's-law regions.</p>
+<ul>
+<li><em>Answer:</em> <strong>negative resistance on the falling part of the curve; Ohm's law at low voltage (linear part).</strong></li>
+</ul>
+<p><strong>PYQ 14.5 · 2024 · Q30 · 3 M.</strong> Full-wave rectifier: rms output; diode conduction; ripple frequency for a half-wave rectifier on 50 Hz.</p>
+<ul>
+<li><em>rms of full-wave output:</em> V_rms = V₀/√2.</li>
+<li><em>Conduction:</em> each diode conducts for half a cycle, alternately.</li>
+<li><em>Ripple (half-wave, 50 Hz):</em> 50 Hz.</li>
+<li><em>Answer:</em> <strong>V_rms = V₀/√2; each diode conducts for half a cycle; ripple frequency 50 Hz.</strong></li>
+</ul>
+<p><strong>PYQ 14.6 · 2026 · Q12 · unverified.</strong> Unbiased p–n junction at equilibrium.</p>
+<ul>
+<li><em>Answer:</em> <strong>(C) diffusion and drift currents are equal and opposite.</strong></li>
+</ul>
+<p><strong>PYQ 14.7 · 2026 · Q26 · 2 M · unverified.</strong> Two processes in forming a p–n junction.</p>
+<ul>
+<li><em>Answer:</em> <strong>diffusion of carriers across the junction; drift in the built-in field, which forms the depletion layer.</strong></li>
+</ul>
+<p><strong>PYQ 14.8 · 2023 · Q25 · unverified.</strong> How diffusion and drift currents form the potential barrier.</p>
+<ul>
+<li><em>Answer:</em> <strong>diffusion moves carriers across; the resulting field makes drift currents that oppose them; equilibrium sets the barrier height.</strong></li>
+</ul>
+<p><strong>PYQ 14.9 · 2023 · Q24(b) · unverified.</strong> Circuit to study the V–I of a p–n diode; silicon V–I plot.</p>
+<ul>
+<li><em>Answer:</em> <strong>forward bias: low resistance, current rises above ≈ 0.7 V. Reverse bias: small leakage current.</strong></li>
+</ul>
+</div></section>
+<div class="pager"><a href="ch13.html">← Ch 13</a><span></span></div>
+</main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

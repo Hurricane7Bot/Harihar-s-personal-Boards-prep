@@ -1,0 +1,167 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ch 6: Electromagnetic Induction · Physics</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab on" href="../physics/index.html">Physics</a><a class="tab " href="../chemistry/index.html">Chemistry</a><a class="tab " href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Physics chapters</div><ul><li><a href="ch01.html" class="">01. Electric Charges and Fields</a></li><li><a href="ch02.html" class="">02. Electrostatic Potential and Capacitance</a></li><li><a href="ch03.html" class="">03. Current Electricity</a></li><li><a href="ch04.html" class="">04. Moving Charges and Magnetism</a></li><li><a href="ch05.html" class="">05. Magnetism and Matter</a></li><li><a href="ch06.html" class="on">06. Electromagnetic Induction</a></li><li><a href="ch07.html" class="">07. Alternating Current</a></li><li><a href="ch08.html" class="">08. Electromagnetic Waves</a></li><li><a href="ch09.html" class="">09. Ray Optics and Optical Instruments</a></li><li><a href="ch10.html" class="">10. Wave Optics</a></li><li><a href="ch11.html" class="">11. Dual Nature of Radiation and Matter</a></li><li><a href="ch12.html" class="">12. Atoms</a></li><li><a href="ch13.html" class="">13. Nuclei</a></li><li><a href="ch14.html" class="">14. Semiconductor Electronics</a></li></ul><div class="sideh">Physics extras</div><ul><li><a href="../physics/quick-revision.html">Quick revision (PPT content)</a></li><li><a href="../physics/front.html">Exam pattern &amp; notes front</a></li><li><a href="../physics/back.html">Notes check &amp; skipped topics</a></li><li><a href="../physics/coverage.html">Syllabus coverage</a></li></ul></aside><main>
+<div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Physics</a> / Chapter 6</div>
+<h1>Chapter 6: Electromagnetic Induction</h1>
+<div class="weight"><b>Board weightage:</b> Unit III + IV: 17 marks in the 70-mark theory paper (shared with the other chapters in that unit).
+<br><b>Past-paper average:</b> about 4.9 marks per paper for this chapter (boardprep, 8 papers; approximate).</div>
+<section class="notes"><h4>Syllabus topics covered</h4>
+<ul>
+<li><span class="imp tiny green">Must learn</span> Magnetic flux; Faraday's laws of electromagnetic induction</li>
+<li><span class="imp tiny green">Must learn</span> Lenz's law and conservation of energy</li>
+<li><span class="imp tiny green">Must learn</span> Motional EMF in a moving conductor in a magnetic field</li>
+<li><span class="imp tiny red">Lesser importance</span> Eddy currents (in brief, as in the syllabus)</li>
+<li><span class="imp tiny green">Must learn</span> Self-inductance and mutual inductance</li>
+<li><span class="imp tiny green">Must learn</span> AC generator (principle and EMF equation)</li>
+<li><span class="imp tiny green">Must learn</span> Transformer (principle and step-up / step-down)</li>
+<li><span class="imp tiny blue">Little less important</span> Energy stored in an inductor (in the magnetic field)</li>
+</ul>
+<h4>Core concepts (NCERT wording)</h4>
+<ul>
+<li><strong>Magnetic flux</strong> Φ_B = B·A = BA cosθ, where θ is the angle between B and the normal to the area.</li>
+<li><strong>Faraday's law:</strong> the induced EMF in a circuit is equal to the negative of the rate of change of magnetic flux linked with the circuit: ε = −dΦ/dt.</li>
+<li><strong>Lenz's law:</strong> the polarity of induced EMF is such that it opposes the change in flux that produced it. This is energy conservation.</li>
+<li><strong>Self-inductance</strong> L: ε = −L dI/dt; SI unit henry (H). <strong>Mutual inductance</strong> M: ε₂ = −M dI₁/dt.</li>
+<li><strong>Transformer:</strong> works on mutual induction for AC: V_s/V_p = N_s/N_p; with ideal transformer, I_p V_p = I_s V_s.</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">ε = −dΦ/dt ;  Φ = BA cosθ
+ε = −N dΦ/dt (N turns)
+Motional EMF: ε = Blv (B, l, v mutually ⊥)
+ε = −L dI/dt ;  U = ½LI² ;  L = μ₀n²Al (solenoid)
+ε₂ = −M dI₁/dt
+AC generator: ε = NBAω sinωt ;  ε₀ = NBAω ;  ω = 2πf
+Transformer: V_s/V_p = N_s/N_p ;  I_p/I_s = N_s/N_p (ideal)
+RL circuit: I = I₀(1 − e^(−Rt/L)) on closing ;  time constant τ = L/R</pre>
+<h4 class="deriv">Derivation 1: EMF in a rotating coil</h4>
+<ol>
+<li>Coil with N turns, area A, rotating at ω in uniform field B. At time t, θ = ωt.</li>
+<li>Φ = NBA cos ωt.</li>
+<li>ε = −dΦ/dt = NBAω sin ωt. Maximum ε₀ = NBAω when the coil plane is parallel to B (flux zero, rate maximum).</li>
+</ol>
+<h4 class="deriv">Derivation 2: Motional EMF</h4>
+<ol>
+<li>Rod of length l moving at v ⊥ B on rails.</li>
+<li>Area swept per unit time = lv. Flux rate = Blv.</li>
+<li>ε = Blv, with the magnetic force on free electrons making one end positive. Lenz: the braking force opposes the motion.</li>
+</ol>
+<h4 class="diagrams">Diagrams (figures, and what to draw in the exam)</h4>
+<figure><img src="../img/ch06_ac_generator.png" alt="AC generator and its EMF"><figcaption>AC generator and its EMF</figcaption></figure>
+<figure><img src="../img/ch06_transformer.png" alt="Transformer on an iron core"><figcaption>Transformer on an iron core</figcaption></figure>
+<figure><img src="../img/anim_ac_generator.gif" alt="Animation: rotating coil and the EMF sine wave, EMF = NBAω sin ωt"><figcaption>Animation: rotating coil and the EMF sine wave, EMF = NBAω sin ωt</figcaption></figure>
+<ul>
+<li>Bar magnet moving into a coil with induced-current arrows (Lenz).</li>
+<li>Rod sliding on rails in a field into the page; force and induced current arrows.</li>
+<li>AC generator with slip rings and brushes; sine EMF graph.</li>
+<li>Step-up and step-down transformer with primary and secondary coils.</li>
+<li>RL circuit with a switch, and the current–time graph.</li>
+</ul>
+<h4>Solved examples</h4>
+<div class="hw">
+<p><strong>Example 1.</strong> 100-turn coil; flux per turn falls from 0.04 Wb to 0.02 Wb in 0.1 s. Find ε.</p>
+<ul>
+<li>ε = N × ΔΦ/Δt = 100 × 0.02/0.1 = 20 V.</li>
+</ul>
+<p><strong>Example 2.</strong> Rod of 0.5 m moves at 5 m/s ⊥ to 0.4 T. Find ε.</p>
+<ul>
+<li>ε = Blv = 0.4 × 0.5 × 5 = 1.0 V.</li>
+</ul>
+<p><strong>Example 3.</strong> Transformer: 220 V primary with N_p = 2200 turns and N_s = 110 turns. Find the secondary voltage.</p>
+<ul>
+<li>V_s = V_p × N_s/N_p = 220 × 110/2200 = 11 V (step-down).</li>
+</ul>
+</div>
+<h4>Exam practice (board format)</h4>
+<div class="hw">
+<p><strong>Q1. [1 M] Induced EMF depends on:</strong></p>
+<ul>
+<li><em>Faraday's law:</em> ε = −dΦ/dt.</li>
+<li><em>Answer:</em> <strong>(b) the rate of change of flux.</strong></li>
+</ul>
+<p><strong>Q2. [2 M] Lenz's law and conservation of energy.</strong></p>
+<ul>
+<li><em>Statement:</em> the induced current opposes the change in flux that causes it.</li>
+<li><em>Energy link:</em> if the induced current aided the change, energy would be created from nothing. The opposing direction means work must be done against the force, which supplies the electrical energy.</li>
+<li><em>Answer:</em> <strong>the induced EMF opposes the change in flux, which is required by conservation of energy.</strong></li>
+</ul>
+<p><strong>Q3. [3 M] Coil of N turns, area A, rotating at ω in a uniform field B. Find ε(t).</strong></p>
+<ul>
+<li><em>Flux:</em> Φ = NBA cos ωt (θ = ωt).</li>
+<li><em>Faraday:</em> ε = −dΦ/dt = NBAω sin ωt.</li>
+<li><em>Answer:</em> <strong>ε = NBAω sin ωt; ε₀ = NBAω.</strong></li>
+</ul>
+<p><strong>Q4. [3 M] Self-inductance; energy stored in an inductor.</strong></p>
+<ul>
+<li><em>Definition:</em> ε = −L dI/dt, so L = flux per unit current (in weber per ampere, henry).</li>
+<li><em>Work to build up current:</em> dW = εI dt = LI dI, so W = ∫LI dI = ½LI².</li>
+<li><em>Answer:</em> <strong>U = ½LI².</strong></li>
+</ul>
+<p><strong>Q5. [5 M] Transformer: principle, construction, working; why laminated core?</strong></p>
+<ul>
+<li><em>Principle:</em> mutual induction. An alternating primary current produces a changing flux linked with the secondary.</li>
+<li><em>Construction:</em> two coils on a common laminated iron core.</li>
+<li><em>Working:</em> V_s/V_p = N_s/N_p (ideal). Step-up if N_s &gt; N_p; step-down if N_s &lt; N_p.</li>
+<li><em>Laminated core:</em> thin insulated sheets increase resistance across the core, so eddy currents, and hence heating and energy loss, are reduced.</li>
+<li><em>Answer:</em> <strong>laminations reduce eddy-current losses.</strong></li>
+</ul>
+</div>
+<h4>Topper section (100/100)</h4>
+<ul>
+<li><strong>Keywords:</strong> "rate of change of flux", "opposes the change", "energy conservation", "EMF induced", "turns N", "mutual induction".</li>
+<li><strong>Trap:</strong> EMF depends on the rate of change of flux, not on flux. Steady large flux gives zero EMF.</li>
+<li><strong>Trap:</strong> when the coil plane is parallel to B, flux is zero but EMF is maximum.</li>
+<li><strong>Trap:</strong> Lenz opposes the change (approach vs recession reverse the direction).</li>
+<li><strong>Trap:</strong> motional EMF uses only the component of v perpendicular to B.</li>
+<li><strong>Transformer:</strong> power input = power output (ideal); a step-up transformer lowers current on the secondary.</li>
+<li><strong>Eddy current:</strong> lamination reduces eddy-current heating. Explain in one line: thin layers increase the resistance of the path.</li>
+<li><strong>Marks:</strong> always write ε = −dΦ/dt first, then substitute.</li>
+</ul>
+<hr></section>
+<section class="pyq"><h2 class="pyqh">Previous Year Questions (PYQ) for this chapter, with year</h2>
+<h4>PYQs (board format, with year)</h4>
+<div class="hw">
+<p><strong>PYQ 6.1 · 2023 · Q6 · 1 M · CHECK.</strong> Coil: N = 40, r = 8 cm, ω = 25 rad/s, B = 3 × 10⁻² T. Maximum EMF?</p>
+<ul>
+<li><em>Formula:</em> ε₀ = NBAω = NBπr²ω.</li>
+<li><em>Solution:</em> ε₀ = 40 × 0.03 × π × (0.08)² × 25 = 0.60 V.</li>
+<li><em>Answer:</em> <strong>0.60 V.</strong> The keyed (c) 0.19 V does not match this working. See CHECK box below.</li>
+</ul>
+<div class="check"><div class="check-title">⚠️ CHECK THIS</div><p>⚠️ CHECK THIS (2023 Q6). The key gives (c) 0.19 V. With the printed data (N = 40, r = 8.0 cm, B = 3.0 × 10⁻² T, ω = 25 rad/s), ε₀ = NBAω = 0.60 V. <strong>Correct version: 0.60 V</strong>, which is not among the printed options. Check the paper.</p></div>
+<p><strong>PYQ 6.2 · 2023 · Q7 · 1 M.</strong> The motional EMF of a rod moving at velocity v does NOT depend on:</p>
+<ul>
+<li><em>Formula:</em> ε = Blv, which contains no resistance.</li>
+<li><em>Answer:</em> <strong>(c) resistance.</strong></li>
+</ul>
+<p><strong>PYQ 6.3 · 2024 · Q14 · assertion–reason.</strong> Assertion: mutual inductance is maximum when the coils are wound on each other. Reason: flux linkage is maximum then.</p>
+<ul>
+<li><em>Answer:</em> <strong>(A)</strong> both true, and the reason explains the assertion.</li>
+</ul>
+<p><strong>PYQ 6.4 · 2023 · Q28 · 3 M.</strong> Long solenoid (n turns per length, I = I₀ sin ωt). A coil of N turns with radius r wound at its centre. Find the induced EMF and the mutual inductance.</p>
+<ul>
+<li><em>Flux linkage:</em> N·(μ₀nI)·πr².</li>
+<li><em>Mutual inductance:</em> M = μ₀nNπr².</li>
+<li><em>EMF:</em> ε = −M dI/dt = −μ₀nNπr² I₀ω cos ωt.</li>
+<li><em>Answer:</em> <strong>M = μ₀nNπr²; ε = −μ₀nNπr² I₀ω cos ωt.</strong></li>
+</ul>
+<p><strong>PYQ 6.5 · 2026 · Q33(b) · 2 M · unverified.</strong> Self-inductance of an air solenoid (length l, area A, N turns).</p>
+<ul>
+<li><em>Solution:</em> L = μ₀N²A/l.</li>
+<li><em>Answer:</em> <strong>L = μ₀N²A/l.</strong></li>
+</ul>
+<p><strong>PYQ 6.6 · 2026 · Q33(c) · 3 M · unverified.</strong> Rod of length 0.5 m, pivoted at one end, 60 rpm, B = 4.0 mT perpendicular to the plane of rotation.</p>
+<ul>
+<li><em>Formula:</em> ε = ½Bωl².</li>
+<li><em>Solution:</em> ω = 60 × 2π/60 = 2π rad/s; ε = ½ × 4.0 × 10⁻³ × 2π × (0.5)² = 3.1 × 10⁻³ V.</li>
+<li><em>Answer:</em> <strong>≈ 3.1 mV.</strong></li>
+</ul>
+<p><strong>PYQ 6.7 · 2026 · Q33 OR(b) · 2 M · unverified.</strong> Ideal transformer 1:5, primary power 5 kW at 200 V.</p>
+<ul>
+<li><em>Primary current:</em> I_p = P/V_p = 5000/200 = <strong>25 A</strong>.</li>
+<li><em>Secondary voltage:</em> V_s = 5 × 200 = <strong>1000 V</strong>.</li>
+</ul>
+</div></section>
+<div class="pager"><a href="ch05.html">← Ch 5</a><a href="ch07.html">Ch 7 →</a></div>
+</main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>

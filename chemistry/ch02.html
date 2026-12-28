@@ -1,0 +1,142 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chemistry · Ch 2 Electrochemistry</title><link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="brand" href="../index.html">Harihar's Personal Board Prep</a><nav class="tabs"><a class="tab " href="../physics/index.html">Physics</a><a class="tab on" href="../chemistry/index.html">Chemistry</a><a class="tab " href="../maths/index.html">Maths</a><a class="tab " href="../english/index.html">English</a><a class="tab " href="../pe/index.html">Physical Education</a></nav></header>
+<div class="wrap"><aside><div class="sideh">Chemistry units</div><ul><li><a href="ch01.html">01. Solutions</a></li><li><a href="ch02.html">02. Electrochemistry</a></li><li><a href="ch03.html">03. Chemical Kinetics</a></li><li><a href="ch04.html">04. d- and f-Block Elements</a></li><li><a href="ch05.html">05. Coordination Compounds</a></li><li><a href="ch06.html">06. Haloalkanes and Haloarenes</a></li><li><a href="ch07.html">07. Alcohols, Phenols and Ethers</a></li><li><a href="ch08.html">08. Aldehydes, Ketones and Carboxylic Acids</a></li><li><a href="ch09.html">09. Amines</a></li><li><a href="ch10.html">10. Biomolecules</a></li></ul></aside><main><div class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Chemistry</a> / Unit 2</div><h1>Unit 2: Electrochemistry</h1><div class="weight"><b>Marks and focus:</b> 9 marks in the notes' syllabus map (not verified against CBSE). Board focus in the notes: VERY HIGH.</div><section class="notes"><h4>Syllabus topics covered (as listed in your notes)</h4>
+<ul>
+<li>Galvanic and electrolytic cells; standard EMF, E°cell = E°cathode − E°anode <span class="imp tiny green">Must learn</span> </li>
+<li>Gibbs energy and EMF: ΔG° = −nFE°cell; spontaneity <span class="imp tiny green">Must learn</span> </li>
+<li>Nernst equation and concentration cells <span class="imp tiny green">Must learn</span> </li>
+<li>Faraday's laws of electrolysis (mass deposited, equivalent mass) <span class="imp tiny green">Must learn</span> </li>
+<li>Conductance, molar conductivity, Kohlrausch's law of independent migration <span class="imp tiny blue">Little less important</span> </li>
+<li>Standard hydrogen electrode, electrochemical series, corrosion and batteries (fuel cell) <span class="imp tiny blue">Little less important</span> </li>
+</ul>
+<h4>Core concepts</h4>
+<ul>
+<li><strong>Galvanic cell:</strong> spontaneous redox produces electricity. <strong>Electrolytic cell:</strong> an external supply forces a non-spontaneous reaction.</li>
+<li><strong>Oxidation always at the anode, reduction always at the cathode,</strong> in both cell types. In a galvanic cell the anode is negative and the cathode positive. In an electrolytic cell the anode is positive and the cathode negative.</li>
+<li><strong>Salt bridge:</strong> completes the circuit, keeps the solutions electrically neutral, and stops the solutions mixing directly.</li>
+<li><strong>Standard hydrogen electrode (SHE):</strong> E° = 0 by definition. All standard reduction potentials are measured against it.</li>
+<li><strong>Faraday's first law:</strong> the mass deposited is proportional to the charge passed. Use the equivalent mass M/n, not the molar mass.</li>
+<li><strong>Kohlrausch's law:</strong> at infinite dilution each ion contributes a fixed amount to the molar conductivity, so Λ°m = λ°₊ + λ°₋. This works for weak electrolytes too, where extrapolation does not.</li>
+</ul>
+<h4>Formulas</h4>
+<pre class="formula">E°cell = E°cathode − E°anode
+ΔG° = −nFE°cell        (1 F = 96500 C mol⁻¹)
+Nernst (298 K):  E = E° − (0.0591/n)·log Q,   Q = [products]/[reactants]
+Faraday:  w = Z·I·t,  Z = M/(nF)  (equivalent-mass form)
+Λ°m = λ°₊ + λ°₋ (Kohlrausch);  κ = G × cell constant;  Λm = κ × 1000 / M</pre>
+<h4 class="diagrams">Diagrams</h4>
+<figure><img src="../img/chem02_daniell_cell.png" alt="Daniell cell"><figcaption>Figure 2.1: Daniell cell. Zn is oxidised at the anode (negative), Cu²⁺ is reduced at the cathode (positive). E°cell = 1.10 V.</figcaption></figure>
+<figure><img src="../img/chem02_kohlrausch.png" alt="Kohlrausch's law"><figcaption>Figure 2.2: Molar conductivity against √c (schematic). A strong electrolyte gives a straight line that extrapolates to Λ°m. A weak electrolyte does not, so Kohlrausch's law is used instead.</figcaption></figure>
+<h4 class="deriv">Derivation 1: Nernst equation from thermodynamics</h4>
+<ol>
+<li>Start from the Gibbs energy of reaction under non-standard conditions: ΔG = ΔG° + RT ln Q.</li>
+<li>Electrical work gives ΔG = −nFE, and at standard conditions ΔG° = −nFE°.</li>
+<li>Substitute both into step 1: −nFE = −nFE° + RT ln Q.</li>
+<li>Divide by −nF: E = E° − (RT/nF) ln Q.</li>
+<li>At 298 K, 2.303 RT/F = 0.0591 V, so E = E° − (0.0591/n) log Q.</li>
+</ol>
+<h4 class="deriv">Derivation 2: Faraday's first law, mass form</h4>
+<ol>
+<li>Charge passed: Q = I·t.</li>
+<li>Moles of electrons: Q/F.</li>
+<li>Moles of substance deposited = (moles of electrons) / n, so mass w = (Q/F)·(M/n).</li>
+<li>Therefore w = (M/nF)·I·t = Z·I·t, where Z is the electrochemical equivalent.</li>
+</ol>
+<h4>Solved examples</h4>
+<div class="hw">
+<p><strong>Example 2.1 (E° and ΔG° of the Daniell cell).</strong> E°(Cu²⁺/Cu) = +0.34 V, E°(Zn²⁺/Zn) = −0.76 V.</p>
+<ul>
+<li>E°cell = 0.34 − (−0.76) = <strong>1.10 V</strong></li>
+<li>ΔG° = −2 × 96500 × 1.10 ≈ −2.12 × 10⁵ J = <strong>−212 kJ</strong>, so the reaction is spontaneous.</li>
+</ul>
+<p><strong>Example 2.2 (Faraday).</strong> 1.5 A passed for 1930 s through CuSO₄ solution (Cu = 63.5).</p>
+<ul>
+<li>Charge Q = 1.5 × 1930 = 2895 C</li>
+<li>Moles of electrons = 2895 / 96500 = 0.030 mol</li>
+<li>Moles of Cu = 0.030 / 2 = 0.015 mol</li>
+<li>Mass = 0.015 × 63.5 ≈ <strong>0.95 g</strong></li>
+</ul>
+<p><strong>Example 2.3 (Nernst, Daniell cell).</strong> Zn | Zn²⁺ (0.1 M) || Cu²⁺ (1.0 M) | Cu, E° = 1.10 V, n = 2.</p>
+<ul>
+<li>E = 1.10 − (0.0591/2) log(0.1/1.0) = 1.10 − 0.0296 × (−1) = <strong>1.13 V</strong></li>
+<li>Raising [Zn²⁺] raises Q, so E falls.</li>
+</ul>
+</div>
+<h4>Exam practice (board format)</h4>
+<div class="hw">
+<p><strong>Q1. [2 M] Find E°cell.</strong> Mg | Mg²⁺ || Ag⁺ | Ag, with E°(Mg²⁺/Mg) = −2.37 V and E°(Ag⁺/Ag) = +0.80 V.</p>
+<ul>
+<li><em>Given:</em> E°cathode = +0.80 V; E°anode = −2.37 V</li>
+<li><em>Formula:</em> E°cell = E°cathode − E°anode</li>
+<li><em>Solution:</em> E°cell = 0.80 − (−2.37) = 3.17 V</li>
+<li><em>Answer:</em> <strong>E°cell = 3.17 V</strong></li>
+</ul>
+<p><strong>Q2. [2 M] Find ΔG°.</strong> For the cell in Q1, n = 2.</p>
+<ul>
+<li><em>Given:</em> n = 2; E°cell = 3.17 V; F = 96500 C mol⁻¹</li>
+<li><em>Formula:</em> ΔG° = −nFE°cell</li>
+<li><em>Solution:</em> ΔG° = −2 × 96500 × 3.17 = −6.12 × 10⁵ J</li>
+<li><em>Answer:</em> <strong>ΔG° ≈ −612 kJ</strong> (spontaneous)</li>
+</ul>
+<p><strong>Q3. [3 M] Find the mass of silver deposited.</strong> 2 A for 30 min; Ag = 107.9 g/mol; n = 1.</p>
+<ul>
+<li><em>Given:</em> I = 2 A; t = 1800 s; M = 107.9; n = 1</li>
+<li><em>Formula:</em> w = (M/nF) × I × t</li>
+<li><em>Solution:</em> Q = 2 × 1800 = 3600 C; w = (107.9 / 96500) × 3600 = 4.03 g</li>
+<li><em>Answer:</em> <strong>w ≈ 4.03 g of Ag</strong></li>
+</ul>
+<p><strong>Q4. [3 M] Find the cell EMF.</strong> Sn | Sn²⁺ (0.001 M) || H⁺ (0.01 M) | H₂ (1 bar) | Pt, 298 K. E°cell = 0.14 V; n = 2.</p>
+<ul>
+<li><em>Given:</em> E°cell = 0.14 V; [Sn²⁺] = 0.001; [H⁺] = 0.01; p(H₂) = 1 bar; n = 2</li>
+<li><em>Reaction:</em> Sn + 2H⁺ → Sn²⁺ + H₂</li>
+<li><em>Formula:</em> E = E° − (0.0591/n) log Q, with Q = [Sn²⁺]/[H⁺]²</li>
+<li><em>Solution:</em> Q = 0.001/(0.01)² = 10; E = 0.14 − (0.0591/2) log 10 = 0.14 − 0.0296</li>
+<li><em>Answer:</em> <strong>E ≈ 0.1105 V</strong></li>
+</ul>
+<p><strong>Q5. [5 M] Derive the Nernst equation.</strong> <em>(See Derivation 1 above.)</em></p>
+<ul>
+<li><em>Step 1:</em> ΔG = ΔG° + RT ln Q</li>
+<li><em>Step 2:</em> ΔG = −nFE and ΔG° = −nFE°</li>
+<li><em>Step 3:</em> −nFE = −nFE° + RT ln Q</li>
+<li><em>Step 4:</em> E = E° − (RT/nF) ln Q</li>
+<li><em>Step 5:</em> at 298 K, E = E° − (0.0591/n) log Q</li>
+<li><em>Answer:</em> <strong>Nernst equation derived.</strong></li>
+</ul>
+</div>
+<h4>Topper section (100/100)</h4>
+<ul>
+<li><strong>Trap: anode sign.</strong> The anode is negative in a galvanic cell and positive in an electrolytic cell. Oxidation at the anode never changes.</li>
+<li><strong>Trap: E°, ΔG° and spontaneity move together.</strong> E°cell positive means ΔG° negative, which means spontaneous.</li>
+<li><strong>Trap: mass deposited.</strong> Use the equivalent mass (M/n), not the molar mass.</li>
+<li><strong>Trap: Nernst uses Q,</strong> the reaction quotient, with products in the numerator. Do not invert it.</li>
+<li><strong>Trap: conductivity on dilution.</strong> Strong electrolytes: Λm rises slightly on dilution. Weak electrolytes: Λm rises sharply, because dissociation increases.</li>
+<li><strong>Shortcut:</strong> at 298 K, use 0.0591/n instead of RT/nF.</li>
+<li><strong>Shortcut:</strong> w = E·Q/F in one line, once the equivalent mass is known.</li>
+<li><strong>Shortcut:</strong> Λ°m of a weak electrolyte is the sum of strong-electrolyte values. No extrapolation is needed.</li>
+</ul>
+<h4>PYQs (year-tagged) with board-format solutions</h4>
+<div class="hw">
+<p><strong>PYQ 2.1 · 2022 · Set 56/1/1, Q3 (2 M).</strong> Nernst equation for the Daniell cell. How does E_cell change when [Zn²⁺] increases?</p>
+<ul>
+<li><em>Formula:</em> E = E° − (0.0591/2) log([Zn²⁺]/[Cu²⁺])</li>
+<li><em>Solution:</em> raising [Zn²⁺] raises Q, so log Q rises and E falls.</li>
+<li><em>Answer:</em> <strong>E_cell decreases as [Zn²⁺] increases.</strong></li>
+</ul>
+<p><strong>PYQ 2.2 · 2025 · Set 56/1/1, Q23 (3 M).</strong></p>
+<ul>
+<li><em>(a)(i) Kohlrausch's law:</em> at infinite dilution each ion has a fixed contribution, so Λ°m = λ°₊ + λ°₋.</li>
+<li><em>(a)(ii) Faraday's first law:</em> the mass deposited is proportional to the charge passed, w = Z·I·t.</li>
+<li><em>(b) Given:</em> E°(Fe) = −0.44 V; X = −2.36 V; Y = −0.14 V.</li>
+<li><em>Reasoning:</em> X is more negative than iron, so X is oxidised first and protects iron even when scratched (sacrificial protection). Y is less reactive than iron, so once its coating breaks, iron corrodes.</li>
+<li><em>Answer:</em> <strong>X is better.</strong></li>
+</ul>
+<p><strong>PYQ 2.3 · 2026 · Set 56/2/1, Q23 (3 M) · unverified.</strong> EMF of Sn | Sn²⁺ (0.001 M) || H⁺ (0.01 M) | H₂ (1 bar) | Pt at 298 K.</p>
+<ul>
+<li><em>Solution:</em> same as Practice Q4. E = 0.14 − 0.0296 = 0.1105 V.</li>
+<li><em>Answer:</em> <strong>0.1105 V.</strong> (Taken from a question-bank snippet; full paper not opened.)</li>
+</ul>
+<pre class="formula">**Importance tags on this page.** Green = must learn; blue = a little less important. These tags are my judgment for each topic. The unit focus in your notes is VERY HIGH, with 9 marks in the notes' syllabus map (not verified against CBSE).</pre>
+</div></section></main></div>
+<footer>Notes from your concept notes and CBSE 2026-27 syllabus. ⭐ = high-yield. Colours: <span class="imp green">green = must learn</span> <span class="imp blue">blue = little less important</span> <span class="imp red">red = lesser importance</span>. Figures marked SCHEMATIC are not to scale.</footer>
+</body></html>
